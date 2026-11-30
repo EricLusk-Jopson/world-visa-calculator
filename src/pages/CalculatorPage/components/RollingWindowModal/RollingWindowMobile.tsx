@@ -82,6 +82,16 @@ const DATE_FIELD_SX = {
   "& .MuiSvgIcon-root": { fontSize: "1.1rem" },
 } as const;
 
+// The date bar is navy like the top bar, so it reads as controls rather
+// than as another card of content.
+const CONTROL_BAR_SX = {
+  bgcolor: tokens.navy,
+  borderTop: "none",
+  borderRadius: "16px 16px 0 0",
+  boxShadow: "0 -6px 20px rgba(12,30,60,0.18)",
+  pt: "14px",
+} as const;
+
 const STEP_BUTTON_SX = {
   display: "flex",
   alignItems: "center",
@@ -90,12 +100,12 @@ const STEP_BUTTON_SX = {
   height: 40,
   flexShrink: 0,
   borderRadius: "10px",
-  border: `1px solid ${tokens.border}`,
-  bgcolor: tokens.white,
-  color: tokens.navy,
+  border: `1px solid ${alpha(tokens.white, 0.22)}`,
+  bgcolor: alpha(tokens.white, 0.08),
+  color: tokens.white,
   cursor: "pointer",
-  "&:active:not(:disabled)": { bgcolor: tokens.mist },
-  "&:disabled": { color: tokens.textGhost, cursor: "default" },
+  "&:active:not(:disabled)": { bgcolor: alpha(tokens.white, 0.18) },
+  "&:disabled": { color: alpha(tokens.white, 0.3), borderColor: alpha(tokens.white, 0.1), cursor: "default" },
 } as const;
 
 // ─── Chip ─────────────────────────────────────────────────────────────────────
@@ -238,7 +248,7 @@ export function RollingWindowMobile({ open, onClose, explorer }: RollingWindowMo
           <ChevronLeftIcon />
         </Box>
         <Box sx={{ flex: 1, minWidth: 0, textAlign: "center" }}>
-          <Typography sx={{ ...SECTION_HEADING_SX, fontSize: "0.62rem", lineHeight: 1.3 }}>
+          <Typography sx={{ ...SECTION_HEADING_SX, fontSize: "0.62rem", lineHeight: 1.3, color: alpha(tokens.white, 0.6) }}>
             Window ends
           </Typography>
           <Box
@@ -249,7 +259,7 @@ export function RollingWindowMobile({ open, onClose, explorer }: RollingWindowMo
               fontFamily: tokens.fontBody,
               fontSize: "1rem",
               fontWeight: 700,
-              color: tokens.greenText,
+              color: tokens.green,
               fontVariantNumeric: "tabular-nums",
             }}
           >
@@ -298,14 +308,14 @@ export function RollingWindowMobile({ open, onClose, explorer }: RollingWindowMo
           width: "100%",
           height: "36px",
           m: "4px 0 0",
-          accentColor: tokens.greenText,
+          accentColor: tokens.green,
         }}
       />
     </Box>
   );
 
   return (
-    <FullScreenSlider open={open} onClose={onClose} title="Rolling window" footer={scrubber}>
+    <FullScreenSlider open={open} onClose={onClose} title="Rolling window" footer={scrubber} footerSx={CONTROL_BAR_SX}>
       {/* ── Controls ─────────────────────────────────────────────────────── */}
       <Box
         sx={{
