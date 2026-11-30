@@ -1,4 +1,5 @@
 import Box from "@mui/material/Box";
+import { alpha } from "@mui/material/styles";
 import Typography from "@mui/material/Typography";
 import { tokens } from "@/styles/theme";
 import type { VisaRegion } from "@/types";
@@ -190,12 +191,25 @@ export function TravelerCard({
             <tbody>
               {trips.map(({ row, trip, counted }) => {
                 const label = trip.destination?.trim();
+                // Aged out (or not yet in): none of its days count in this window.
+                const outOfWindow = counted === 0;
+                const color = regionColors.get(row.region) ?? tokens.textGhost;
                 return (
                   <tr key={trip.id}>
                     <Box component="th" scope="row" sx={{ ...CELL_SX, textAlign: "left", fontWeight: 400 }}>
                       {/* The dot sits on the title's line, centred on it */}
-                      <Box component="span" sx={{ display: "flex", alignItems: "center", gap: "8px", fontWeight: 650 }}>
-                        <Dot color={regionColors.get(row.region) ?? tokens.textGhost} />
+                      <Box
+                        component="span"
+                        sx={{
+                          display: "flex",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontWeight: 650,
+                          color: outOfWindow ? tokens.textGhost : undefined,
+                          transition: "color 0.15s",
+                        }}
+                      >
+                        <Dot color={outOfWindow ? alpha(color, 0.35) : color} />
                         {label || VISA_REGION_LABELS[trip.region]}
                       </Box>
                       <Box component="span" sx={{ display: "block", pl: "16px", color: tokens.textSoft, fontSize: "0.7rem", mt: "1px" }}>
