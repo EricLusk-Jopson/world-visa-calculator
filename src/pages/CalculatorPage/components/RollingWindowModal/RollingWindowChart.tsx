@@ -28,6 +28,10 @@ import {
  * the shorter one reads darker. A window turns red when the traveler is over
  * the limit of a destination using it. Dragging anywhere on the plot moves
  * the shared window end date.
+ *
+ * `compact` is the phone layout: names sit above their rows instead of in a
+ * left gutter, and on touch the plot only takes horizontal drags (or a tap),
+ * so the page still scrolls vertically over it.
  */
 
 interface RollingWindowChartProps {
@@ -40,6 +44,7 @@ interface RollingWindowChartProps {
   windowEnd: string;
   today: string;
   onWindowEndChange: (date: string) => void;
+  compact?: boolean;
 }
 
 // ─── Palette (cursor matches the blog explorer) ───────────────────────────────
@@ -58,13 +63,19 @@ const AXIS_TEXT = "rgba(0,0,0,0.45)";
 
 // ─── Layout ───────────────────────────────────────────────────────────────────
 
-const M_LEFT = 140;
-const M_RIGHT = 16;
-const M_TOP = 44;
 const ROW_H = 24;
 const ROW_GAP = 20;
 const AXIS_H = 34;
-const MIN_WIDTH = 560;
+const M_TOP = 44;
+
+const LAYOUT = {
+  wide: { mLeft: 140, mRight: 16, labelH: 0, minWidth: 560 },
+  // Names go on a line of their own above each row.
+  compact: { mLeft: 2, mRight: 6, labelH: 16, minWidth: 280 },
+} as const;
+
+/** How far a touch must move before it counts as a drag (or a scroll). */
+const TOUCH_SLOP = 8;
 /** Minimum spacing between the window-start labels along the top. */
 const LABEL_GAP = 120;
 
@@ -90,10 +101,15 @@ export function RollingWindowChart({
   windowEnd,
   today,
   onWindowEndChange,
+  compact = false,
 }: RollingWindowChartProps) {
+  const { mLeft: M_LEFT, mRight: M_RIGHT, labelH: LABEL_H, minWidth: MIN_WIDTH } =
+    LAYOUT[compact ? "compact" : "wide"];
   const outerRef = useRef<HTMLDivElement>(null);
-  const [width, setWidth] = useState(900);
+  const [width, setWidth] = useState(compact ? 340 : 900);
   const dragging = useRef(false);
+  // A touch that hasn't yet moved far enough to be a drag (or a scroll).
+  const pendingTouch = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
     const el = outerRef.current;
@@ -103,7 +119,7 @@ export function RollingWindowChart({
     );
     ro.observe(el);
     return () => ro.disconnect();
-  }, []);
+  }, [MIN_WIDTH]);
 
   const start = parseDate(bounds.start);
   // Plot spans whole days, bounds.end included.
@@ -115,14 +131,14 @@ export function RollingWindowChart({
   const xAfter = (iso: string) => xOf(formatDate(addDays(parseDate(iso), 1)));
   const clampX = (x: number) => Math.min(Math.max(x, M_LEFT), width - M_RIGHT);
 
-  const rowY = (i: number) => M_TOP + i * (ROW_H + ROW_GAP);
-  const axisY = rowY(timelines.length) - ROW_GAP + 14;
+  const rowY = (i: number) => M_TOP + LABEL_H + i * (LABEL_H + ROW_H + ROW_GAP);
+  const axisY = rowY(timelines.length) - LABEL_H - ROW_GAP + 14;
   const height = axisY + AXIS_H;
 
   // ── Month grid ──────────────────────────────────────────────────────────────
   const months: { iso: string; x: number; label: string; year?: string }[] = [];
   const pxPerMonth = (plotW / total) * 30.44;
-  const labelStep = pxPerMonth < 22 ? 3 : pxPerMonth < 36 ? 2 : 1;
+  const labelStep = pxPerMonth < 11 ? 6 : pxPerMonth < 22 ? 3 : pxPerMonth < 36 ? 2 : 1;
   {
     const cur = new Date(start.getFullYear(), start.getMonth(), 1);
     const endDate = parseDate(bounds.end);
@@ -184,17 +200,47 @@ export function RollingWindowChart({
         viewBox={`0 0 ${width} ${height}`}
         role="img"
         aria-label={`Timeline from ${fmtLong(bounds.start)} to ${fmtLong(bounds.end)}, window ending ${fmtLong(windowEnd)}`}
-        style={{ display: "block", fontFamily: tokens.fontBody, touchAction: "none", userSelect: "none" }}
+        style={{
+          display: "block",
+          fontFamily: tokens.fontBody,
+          // Vertical swipes scroll the page; horizontal ones are ours.
+          touchAction: "pan-y",
+          userSelect: "none",
+          WebkitUserSelect: "none",
+        }}
         onPointerDown={(e) => {
+          if (e.pointerType === "touch") {
+            // Wait to see whether this is a tap, a drag or a scroll.
+            pendingTouch.current = { x: e.clientX, y: e.clientY };
+            return;
+          }
           dragging.current = true;
           e.currentTarget.setPointerCapture(e.pointerId);
           onWindowEndChange(dateAt(e.clientX, e.currentTarget));
         }}
         onPointerMove={(e) => {
+          const touch = pendingTouch.current;
+          if (touch) {
+            const dx = Math.abs(e.clientX - touch.x);
+            const dy = Math.abs(e.clientY - touch.y);
+            if (Math.max(dx, dy) < TOUCH_SLOP) return;
+            pendingTouch.current = null;
+            if (dx <= dy) return; // a scroll: the browser takes it from here
+            dragging.current = true;
+            e.currentTarget.setPointerCapture(e.pointerId);
+          }
           if (dragging.current) onWindowEndChange(dateAt(e.clientX, e.currentTarget));
         }}
-        onPointerUp={() => (dragging.current = false)}
-        onPointerCancel={() => (dragging.current = false)}
+        onPointerUp={(e) => {
+          // A tap that never moved: jump there.
+          if (pendingTouch.current) onWindowEndChange(dateAt(e.clientX, e.currentTarget));
+          pendingTouch.current = null;
+          dragging.current = false;
+        }}
+        onPointerCancel={() => {
+          pendingTouch.current = null;
+          dragging.current = false;
+        }}
       >
         {/* Plot area: the cursor hints that it can be dragged */}
         <rect x={M_LEFT} y={0} width={plotW} height={height} fill="transparent" style={{ cursor: "ew-resize" }} />
@@ -238,9 +284,18 @@ export function RollingWindowChart({
             .map((j) => `${VISA_REGION_LABELS[j.region]}: ${j.noLimitReason}`);
           return (
             <g key={timeline.travelerId} pointerEvents="none">
-              {/* Traveler label */}
-              <text x={0} y={y + ROW_H / 2 + 4} fontSize={12} fontWeight={600} fill={tokens.navy}>
-                {truncate(timeline.travelerName, 18)}
+              {/* Traveler label: in the left gutter, or above the row when compact */}
+              <text
+                x={compact ? M_LEFT : 0}
+                y={compact ? y - 10 : y + ROW_H / 2 + 4}
+                fontSize={compact ? 11 : 12}
+                fontWeight={600}
+                fill={tokens.navy}
+                stroke={compact ? tokens.white : undefined}
+                strokeWidth={compact ? 3 : undefined}
+                paintOrder="stroke"
+              >
+                {truncate(timeline.travelerName, compact ? 32 : 18)}
                 <title>{[timeline.travelerName, ...reasons].join("\n")}</title>
               </text>
 
@@ -292,6 +347,7 @@ export function RollingWindowChart({
                       xOf={xOf}
                       xAfter={xAfter}
                       clampX={clampX}
+                      plotLeft={M_LEFT}
                       plotRight={width - M_RIGHT}
                     />
                   );
@@ -333,6 +389,7 @@ function TripBar({
   xOf,
   xAfter,
   clampX,
+  plotLeft,
   plotRight,
 }: {
   trip: Trip;
@@ -347,12 +404,13 @@ function TripBar({
   xOf: (iso: string) => number;
   xAfter: (iso: string) => number;
   clampX: (x: number) => number;
+  plotLeft: number;
   plotRight: number;
 }) {
   const end = tripEnd(trip);
   const x0 = xOf(trip.entryDate);
   const x1 = xAfter(end);
-  if (x1 < M_LEFT || x0 > plotRight) return null;
+  if (x1 < plotLeft || x0 > plotRight) return null;
   const cx0 = clampX(x0);
   const cw = Math.max(clampX(x1) - cx0, 2);
 

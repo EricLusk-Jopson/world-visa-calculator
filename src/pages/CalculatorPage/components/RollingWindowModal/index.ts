@@ -1,1 +1,1 @@
-export { RollingWindowModal } from "./RollingWindowModal";
+export { RollingWindowExplorer } from "./RollingWindowExplorer";
