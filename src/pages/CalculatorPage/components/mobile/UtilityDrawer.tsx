@@ -2,6 +2,7 @@ import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import IosShareIcon from "@mui/icons-material/IosShare";
 import DeleteOutlineIcon from "@mui/icons-material/DeleteOutline";
+import ViewTimelineOutlinedIcon from "@mui/icons-material/ViewTimelineOutlined";
 import { alpha } from "@mui/material/styles";
 import { tokens } from "@/styles/theme";
 import { BottomDrawer } from "@/components/ui/BottomDrawer";
@@ -13,6 +14,9 @@ interface UtilityDrawerProps {
   onClose: () => void;
   onShare: () => void;
   onClearAll: () => void;
+  onOpenRollingWindow: () => void;
+  /** No trips to a destination with a rolling window yet. */
+  rollingWindowDisabled: boolean;
   travelerCount: number;
 }
 
@@ -106,8 +110,15 @@ export function UtilityDrawer({
   onClose,
   onShare,
   onClearAll,
+  onOpenRollingWindow,
+  rollingWindowDisabled,
   travelerCount,
 }: UtilityDrawerProps) {
+  const handleRollingWindow = () => {
+    onOpenRollingWindow();
+    onClose();
+  };
+
   const handleShare = () => {
     onShare();
     onClose();
@@ -121,6 +132,12 @@ export function UtilityDrawer({
   return (
     <BottomDrawer open={open} onClose={onClose}>
       <Box sx={{ pb: "12px" }}>
+        <UtilityRow
+          icon={<ViewTimelineOutlinedIcon sx={{ fontSize: "1.15rem" }} />}
+          label="Rolling window explorer"
+          onClick={handleRollingWindow}
+          disabled={rollingWindowDisabled}
+        />
         <UtilityRow
           icon={<IosShareIcon sx={{ fontSize: "1.15rem" }} />}
           label="Share link"

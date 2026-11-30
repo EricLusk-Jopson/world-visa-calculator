@@ -16,7 +16,7 @@ import {
   ClearAllModal,
 } from "./components";
 import { ShareModal } from "./components/ShareModal";
-import { RollingWindowModal } from "./components/RollingWindowModal";
+import { RollingWindowExplorer } from "./components/RollingWindowModal";
 import { listExplorerDestinations } from "@/features/calculator/utils/rollingWindowExplorer";
 import { todayISO } from "@/features/calculator/utils/dates";
 import { LoadingScreen } from "./components/LoadingScreen";
@@ -35,6 +35,9 @@ import { useMutedTrips } from "./components/timeline/useMutedTrips";
 
 const MIN_LOAD_MS = 650;
 const MOBILE_QUERY = "(max-width:599.95px)";
+// Below this the nav collapses to the overflow menu and the explorer's
+// sidebar layout no longer fits, so it opens full screen instead.
+const COMPACT_EXPLORER_QUERY = "(max-width:779.95px)";
 const FADE_MS = 300;
 
 const fadeIn = keyframes`from { opacity: 0; } to { opacity: 1; }`;
@@ -65,20 +68,16 @@ function makeTraveler(name: string, passportCode: string | null = null): Travele
 
 export function CalculatorPage() {
   const isMobile = useMediaQuery(MOBILE_QUERY);
+  const compactExplorer = useMediaQuery(COMPACT_EXPLORER_QUERY);
 
   const [travelers, setTravelers] = useState<Traveler[]>([]);
   const [modal, setModal] = useState<ModalState>(CLOSED_MODAL);
   const [shareModalOpen, setShareModalOpen] = useState(false);
-  // Opens straight away from a shared link carrying `rw`, but never on mobile:
-  // there the link lands on the timeline (and the flag drops from the URL).
-  // matchMedia is read directly because useMediaQuery reports false on the
-  // first render, which would flash the explorer open on a phone.
-  const [rollingWindowOpen, setRollingWindowOpen] = useState(
-    () =>
-      hasRollingWindowParam(window.location.search) &&
-      !window.matchMedia(MOBILE_QUERY).matches,
+  // Opens straight away from a shared link carrying `rw` (full screen on a phone).
+  const [rollingWindowOpen, setRollingWindowOpen] = useState(() =>
+    hasRollingWindowParam(window.location.search),
   );
-  const explorerOpen = rollingWindowOpen && !isMobile;
+  const explorerOpen = rollingWindowOpen;
   const [hiddenTravelerIds, setHiddenTravelerIds] = useState<string[]>([]);
   const [clearAllConfirmOpen, setClearAllConfirmOpen] = useState(false);
 
@@ -545,14 +544,13 @@ export function CalculatorPage() {
         travelerCount={travelers.length}
       />
 
-      {/* Rolling window explorer — desktop only (wide horizontal timeline) */}
-      {!isMobile && (
-        <RollingWindowModal
-          open={explorerOpen && hydrationDone}
-          onClose={() => setRollingWindowOpen(false)}
-          travelers={travelers}
-        />
-      )}
+      {/* Rolling window explorer — dialog on desktop, full screen on narrow screens */}
+      <RollingWindowExplorer
+        open={explorerOpen && hydrationDone}
+        onClose={() => setRollingWindowOpen(false)}
+        travelers={travelers}
+        compact={compactExplorer}
+      />
 
       {/* Mobile share frame — full-screen, opened from the utility drawer */}
       <ShareFrame
@@ -607,6 +605,8 @@ export function CalculatorPage() {
         onClose={() => setUtilityDrawerOpen(false)}
         onShare={() => setShareFrameOpen(true)}
         onClearAll={() => setClearAllConfirmOpen(true)}
+        onOpenRollingWindow={handleOpenRollingWindow}
+        rollingWindowDisabled={!hasRollingWindowTrips}
         travelerCount={travelers.length}
       />
 

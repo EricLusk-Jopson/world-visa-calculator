@@ -6,6 +6,7 @@ import Typography from "@mui/material/Typography";
 import IconButton from "@mui/material/IconButton";
 import ArrowBackIosNewIcon from "@mui/icons-material/ArrowBackIosNew";
 import type { TransitionProps } from "@mui/material/transitions";
+import type { SxProps, Theme } from "@mui/material/styles";
 import { tokens } from "@/styles/theme";
 
 const SlideTransition = forwardRef(function Transition(
@@ -22,6 +23,8 @@ interface FullScreenSliderProps {
   title: string;
   children: React.ReactNode;
   footer?: React.ReactNode;
+  /** Restyle the pinned footer, e.g. to set a control bar apart from the content. */
+  footerSx?: SxProps<Theme>;
   rightAction?: React.ReactNode;
   /** Override the Dialog's stacking context — e.g. to render above a BottomDrawer (z-index 1400). */
   zIndex?: number;
@@ -33,6 +36,7 @@ export function FullScreenSlider({
   title,
   children,
   footer,
+  footerSx,
   rightAction,
   zIndex,
 }: FullScreenSliderProps) {
@@ -101,14 +105,17 @@ export function FullScreenSlider({
       {/* Pinned footer */}
       {footer && (
         <Box
-          sx={{
-            flexShrink: 0,
-            borderTop: `1px solid ${tokens.border}`,
-            bgcolor: tokens.white,
-            px: "16px",
-            py: "12px",
-            paddingBottom: "calc(env(safe-area-inset-bottom) + 12px)",
-          }}
+          sx={[
+            {
+              flexShrink: 0,
+              borderTop: `1px solid ${tokens.border}`,
+              bgcolor: tokens.white,
+              px: "16px",
+              py: "12px",
+              paddingBottom: "calc(env(safe-area-inset-bottom) + 12px)",
+            },
+            ...(Array.isArray(footerSx) ? footerSx : [footerSx]),
+          ]}
         >
           {footer}
         </Box>
