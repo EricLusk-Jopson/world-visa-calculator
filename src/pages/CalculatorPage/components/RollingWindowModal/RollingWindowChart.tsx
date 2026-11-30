@@ -76,8 +76,14 @@ const LAYOUT = {
 
 /** How far a touch must move before it counts as a drag (or a scroll). */
 const TOUCH_SLOP = 8;
-/** Minimum spacing between the window-start labels along the top. */
-const LABEL_GAP = 120;
+/** Space kept between labels along the top. */
+const LABEL_PAD = 8;
+
+/**
+ * Rough rendered width of a label: SVG text can't be measured before it's
+ * drawn, and these are short, so an average glyph width is close enough.
+ */
+const textWidth = (text: string, fontSize: number) => text.length * fontSize * 0.56;
 
 const fmtShort = (iso: string) =>
   parseDate(iso).toLocaleDateString("en-GB", { day: "2-digit", month: "short" });
@@ -161,18 +167,25 @@ export function RollingWindowChart({
   const rows = timelines.map((timeline) => ({ timeline, bands: windowBands(timeline, windowEnd) }));
   const xEnd = clampX(xAfter(windowEnd));
   const endLabelX = Math.min(Math.max(xEnd, M_LEFT + 30), width - M_RIGHT - 30);
+  // The end date label is centred on endLabelX.
+  const endLabelLeft = endLabelX - textWidth(fmtShort(windowEnd), 11) / 2;
 
+  // Each window's start, labelled only where the text fits: clear of the end
+  // date's label and of the label before it. Phones get the short form.
   const startLabels: { x: number; text: string }[] = [];
   {
     const lengths = new Map<number, string>();
     for (const { bands } of rows) for (const b of bands) lengths.set(b.windowDays, b.windowStart);
     const sorted = [...lengths.entries()]
-      .map(([days, iso]) => ({ x: xOf(iso), text: `${fmtShort(iso)} · ${days}-day window` }))
-      .filter((l) => l.x > M_LEFT && xEnd - l.x > LABEL_GAP)
+      .map(([days, iso]) => ({
+        x: xOf(iso),
+        text: compact ? `${fmtShort(iso)} · ${days}d` : `${fmtShort(iso)} · ${days}-day window`,
+      }))
+      .filter((l) => l.x > M_LEFT && l.x + 3 + textWidth(l.text, 10) + LABEL_PAD < endLabelLeft)
       .sort((a, b) => a.x - b.x);
     for (const l of sorted) {
       const prev = startLabels[startLabels.length - 1];
-      if (!prev || l.x - prev.x > LABEL_GAP) startLabels.push(l);
+      if (!prev || prev.x + 3 + textWidth(prev.text, 10) + LABEL_PAD < l.x) startLabels.push(l);
     }
   }
 
