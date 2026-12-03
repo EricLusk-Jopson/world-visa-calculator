@@ -12,7 +12,7 @@ import Footer from "../../components/Footer.astro";
 
 <BaseLayout
   title="How We Source and Verify Our Visa Data"
-  description="Every stay-limit rule in EuroVisaCalculator traces back to a specific government regulation. Here's how we source that data, verify it, and track regime changes."
+  description="Every stay-limit rule in EuroVisaCalculator traces back to a specific government regulation. Where our data comes from, how often we check it, and how we handle rule changes."
   canonicalUrl="https://eurovisacalculator.com/blog/how-we-source-and-verify-visa-data"
 >
   <LandingNav />
@@ -46,11 +46,9 @@ import Footer from "../../components/Footer.astro";
     <div class="article__body">
       <p>
         Every stay-limit calculation on EuroVisaCalculator traces back to a
-        specific government publication. Not a summarized version of one,
-        not a third-party aggregator, and not
-        <a href="/blog/can-you-trust-ai-chatbots-with-schengen-math">a chatbot's best guess</a>. Here
-        is how we source that data and how we keep it accurate as visa
-        regimes change.
+        specific government publication, read at the source rather than
+        through a third-party summary or
+        <a href="/blog/can-you-trust-ai-chatbots-with-schengen-math">a chatbot</a>.
       </p>
 
       <hr />
@@ -117,11 +115,10 @@ import Footer from "../../components/Footer.astro";
       </p>
 
       <p>
-        Sometimes information on who is permitted visa-free entry to a jurisdiction is not colocated
-        with information on the duration limits afforded to visitors with visa-free eligibility.
-        In certain cases, official sources for such stay length limits are unavailable, so we may default
-        to using widely-reported information from other sources. In such cases, we make it very clear when
-        no official source is available for citation.
+        Some governments publish who can enter visa-free in one place and how
+        long they can stay somewhere else, or not at all. Where we can't find
+        an official source for a stay limit, we use the most widely reported
+        figure and say in the app that no official source is available.
       </p>
 
       <hr />
@@ -129,10 +126,11 @@ import Footer from "../../components/Footer.astro";
       <h2>Sources are checked regularly</h2>
 
       <p>
-        A link alone doesn't tell you whether the underlying rule is still
-        accurate. Alongside every citation, we track the date each source
-        was last confirmed current. When a rule changes, that date is what tells us a
-        citation needs a second look.
+        Every two weeks, an automated check fetches every source link. It
+        records whether the page is still up and whether its content has
+        changed since the last run. Alongside every citation, we store the
+        date the source was last confirmed current, and that date is what
+        the app shows as "Verified".
       </p>
 
       <p>
@@ -147,21 +145,24 @@ import Footer from "../../components/Footer.astro";
       <h2>We watch for regime changes</h2>
 
       <p>
-        Visa regimes change. A country adjusts a reciprocal exemption, the
-        EU updates Annex I or Annex II, a nationality is added to an
-        airport transit list, or ETIAS shifts from planned to mandatory. We
-        revisit our sources on an ongoing basis, and when a change affects
-        an existing rule, we update it and republish.
+        A country adjusts a reciprocal exemption, the EU updates Annex I or
+        Annex II, or a nationality is added to an airport transit list. When
+        the check flags a changed page, a person reads the live source before
+        any rule in the app changes. Most flagged changes turn out to be page
+        edits that don't touch any rule. Some government sites block
+        automated checks, and those we check by hand.
       </p>
 
       <p>
-        Whether automated or manually, all sources are regularly confirmed to be accurate,
-        and all candidates for change are reported and eventually approved by a human.
-        While our checks are frequent, policy changes in a nation's visa regime 
-        can occur without warning. EuroVisaCalculator is inherently reactive to
-        these changes and can sometimes be out of date if a new accuracy check
-        has not yet been issued. For this reason we recommend users follow our citation
-        links to confirm the official source documentation themselves.
+        Every rule change is logged with what changed, why, and the
+        evidence, on our public <a href="/rule-changes">rule changes</a>{" "}
+        page.
+      </p>
+
+      <p>
+        A country can change its rules without warning, and the app can be
+        out of date until we catch it. If a trip depends on a rule, follow
+        our citation link and confirm it at the source.
       </p>
 
       <p>
@@ -187,16 +188,15 @@ import Footer from "../../components/Footer.astro";
 
       <hr />
 
-      <h2>Why this matters more than a confident-sounding answer</h2>
+      <h2>Why we show our sources</h2>
 
       <p>
-        We've also written about <a href="/blog/why-schengen-calculators-give-different-results"
-          >why Schengen calculators give different results</a
-        >. A plausible number is not the same as a verified one, and a
-        calculator that can't show you where its underlying rule comes from
-        can't be checked against anything. That is also why an AI chatbot
-        is not a substitute for this: it can generate a
-        <a href="/blog/can-you-trust-ai-chatbots-with-schengen-math">confident and plausible answer</a> without providing any way to verify the result's accuracy for yourself.
+        A calculator that doesn't say where its rules come from can't be
+        checked against anything. That's one reason
+        <a href="/blog/why-schengen-calculators-give-different-results"
+          >Schengen calculators give different results</a
+        >, and the same goes for an AI chatbot: it can give you a
+        <a href="/blog/can-you-trust-ai-chatbots-with-schengen-math">confident answer</a> with no way to check it.
       </p>
 
       <hr />
@@ -211,7 +211,7 @@ import Footer from "../../components/Footer.astro";
           target="_blank"
           rel="noopener noreferrer"
           >official EU calculator</a
-        >. If they ever disagree, we want to know.
+        >. If they disagree, please tell us.
       </p>
 
       <p>
