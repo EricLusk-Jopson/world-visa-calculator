@@ -1,19 +1,19 @@
 # Source Verification Report
 
-Generated: 2026-11-20T17:24:52.879Z
+Generated: 2026-12-04T22:10:40.591Z
 
 ## Summary
 
 | | |
 |---|---|
 | Unique links checked | 996 |
-| 🔴 Broken | 2 |
+| 🔴 Broken | 197 |
 | ↪️ Redirected | 0 |
-| 🚫 Blocked (could not verify) | 3 |
-| Content sources diffed (`checkDiff`) | 971 |
-| ✏️ Changed since last baseline | 14 |
-| 🆕 First run (no baseline yet) | 0 |
-| ⚠️ Fetch errors | 5 |
+| 🚫 Blocked (could not verify) | 10 |
+| Content sources diffed (`checkDiff`) | 968 |
+| ✏️ Changed since last baseline | 3 |
+| 🆕 First run (no baseline yet) | 1 |
+| ⚠️ Fetch errors | 197 |
 
 ## Schengen
 
@@ -21,10 +21,10 @@ Generated: 2026-11-20T17:24:52.879Z
 
 | Used by | Status | URL |
 |---|---|---|
-| visaList (direct) | 🚫 blocked (202) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230<br>HTTP 202 with no page: bot-protection challenge or site in degraded mode |
+| visaList (direct) | ✅ live (200) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230 |
 | visaList (direct.alternate) | ✅ live (200) | https://publications.europa.eu/resource/celex/02018R1806-20251230 |
-| visaList, atvCommon, atvSpecific (parent) | 🔴 broken (404) | https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en |
-| atvCommon (direct) | 🚫 blocked (202) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009R0810-20240628<br>HTTP 202 with no page: bot-protection challenge or site in degraded mode |
+| visaList, atvCommon, atvSpecific (parent) | ✅ live (200) | https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas_en |
+| atvCommon (direct) | ✅ live (200) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009R0810-20240628 |
 | atvCommon (direct.alternate) | ✅ live (200) | https://publications.europa.eu/resource/celex/02009R0810-20240628 |
 | atvSpecific (direct) | ✅ live (200) | https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en?filename=Annex%207b_en.pdf |
 | etias (direct) | ✅ live (200) | https://travel-europe.europa.eu/en/etias |
@@ -73,24 +73,56 @@ Generated: 2026-11-20T17:24:52.879Z
 
 | Used by | Status | URL |
 |---|---|---|
-| visaNationalityList (direct) | ✅ live (200) | https://www.irishimmigration.ie/visa-non-visa-required-nationalities/ |
-| visaNationalityList, ctaGuidance, bivs, ssvwp (parent) | ✅ live (200) | https://www.irishimmigration.ie/coming-to-visit-ireland/ |
-| euFreeMovement (direct) | ✅ live (200) | https://www.irishimmigration.ie/at-the-border/entry-for-eu-eea-and-swiss-citizens/ |
-| euFreeMovement (parent) | ✅ live (200) | https://www.irishimmigration.ie/coming-to-live-in-ireland/ |
-| ctaGuidance (direct) | ✅ live (200) | https://www.irishimmigration.ie/at-the-border/common-travel-area/ |
-| bivs (direct) | ✅ live (200) | https://www.irishimmigration.ie/coming-to-visit-ireland/british-irish-visa-scheme/ |
-| ssvwp (direct) | ✅ live (200) | https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/ |
-| transitVisa (direct) | ✅ live (200) | https://www.irishimmigration.ie/at-the-border/transit-including-transfer-visa-advice/ |
-| transitVisa (parent) | ✅ live (200) | https://www.irishimmigration.ie/at-the-border/ |
+| visaNationalityList (direct) | 🚫 blocked (403) | https://www.irishimmigration.ie/visa-non-visa-required-nationalities/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| visaNationalityList, ctaGuidance, bivs, ssvwp (parent) | 🚫 blocked (403) | https://www.irishimmigration.ie/coming-to-visit-ireland/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| euFreeMovement (direct) | 🚫 blocked (403) | https://www.irishimmigration.ie/at-the-border/entry-for-eu-eea-and-swiss-citizens/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| euFreeMovement (parent) | 🚫 blocked (403) | https://www.irishimmigration.ie/coming-to-live-in-ireland/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| ctaGuidance (direct) | 🚫 blocked (403) | https://www.irishimmigration.ie/at-the-border/common-travel-area/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| bivs (direct) | 🚫 blocked (403) | https://www.irishimmigration.ie/coming-to-visit-ireland/british-irish-visa-scheme/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| ssvwp (direct) | 🚫 blocked (403) | https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| transitVisa (direct) | 🚫 blocked (403) | https://www.irishimmigration.ie/at-the-border/transit-including-transfer-visa-advice/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
+| transitVisa (parent) | 🚫 blocked (403) | https://www.irishimmigration.ie/at-the-border/<br>HTTP 403: site refused automated access (server: cloudflare, Cloudflare challenge) |
 | statutoryInstrument (direct) | ✅ live (200) | https://www.irishstatutebook.ie/eli/2014/si/473/made/en/print |
 | statutoryInstrument (parent) | ✅ live (200) | https://www.irishstatutebook.ie/eli/ResultsTitle.html?q=Immigration+Act |
 | statutoryInstrument (parent.alternate) | ✅ live (200) | https://www.irishstatutebook.ie/solr/all_leg_title/select?q=immigration+act&wt=json&sort=year+desc&rows=20&omitHeader=true |
 
 ### Content diffing
 
-| Keys | Status | URL |
-|---|---|---|
-| statutoryInstrument (parent.alternate) | ✅ unchanged | https://www.irishstatutebook.ie/solr/all_leg_title/select?q=immigration+act&wt=json&sort=year+desc&rows=20&omitHeader=true |
+#### statutoryInstrument (parent.alternate) — ✏️ text changed
+
+URL: https://www.irishstatutebook.ie/solr/all_leg_title/select?q=immigration+act&wt=json&sort=year+desc&rows=20&omitHeader=true
+
+```diff
+      "c:/GeneralAttorneySite//2021/en/si/0643.html": {},
+-     "c:/GeneralAttorneySite//2021/en/si/0746.html": {},
+      "c:/GeneralAttorneySite//2026/en/si/0017.html": {},
+-     "c:/GeneralAttorneySite//2026/en/si/0242.html": {}
++     "c:/GeneralAttorneySite//2026/en/si/0242.html": {},
++     "c:/GeneralAttorneySite//2026/en/si/0541.html": {}
+        {
++         "leg": "541",
++         "link": "http://www.irishstatutebook.ie/2026/en/si/0541.html",
++         "path": "c:/GeneralAttorneySite//2026/en/si/0541.html",
++         "si": "541",
++         "title": "S.I. No. 541/2026 - Immigration Act 2004 (Visas) (Amendment) (No. 3) Order 2026",
++         "type": "si",
++         "year": "2026"
++       },
++       {
+          "year": "2021"
+-       },
+-       {
+-         "leg": "746",
+-         "link": "http://www.irishstatutebook.ie/2021/en/si/0746.html",
+-         "path": "c:/GeneralAttorneySite//2021/en/si/0746.html",
+-         "si": "746",
+-         "title": "S.I. No. 746/2021 - Immigration Act 2004 (Visas) (Amendment) (No. 6) Order 2021",
+-         "type": "si",
+-         "year": "2021"
+      ],
+-     "numFound": 71,
++     "numFound": 72,
+```
 
 ## Turkiye
 
@@ -105,43 +137,19 @@ Generated: 2026-11-20T17:24:52.879Z
 
 ### Content diffing
 
-#### mfaVisaInfo — ✏️🔗 text + link changed
+#### mfaVisaInfo — ✏️ text changed
 
 URL: https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa
 
 ```diff
-  Benin: Ordinary, special and service passport holders are required to have visa to enter Türkiye. Diplomatic passport holders are exempted from visa for their travels up to 90 days.
-- Bhutan: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holders can get their 15 day period visas from Turkish diplomatic representations abroad.
-+ Bhutan: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary and official passport holders can get their visas from Turkish diplomatic or consular representation
-  Slovenia: Ordinary passport holders are exempted from visa for their travels to Türkiye with touristic purposes up to 90 days within 180 days, starting from the first entry date. Official passport hol
-- Solomon Islands: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holders can get their 15 day period visas from Turkish diplomatic representations 
-+ Solomon Islands: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary and official passport holders can get their visas from Turkish diplomatic or consular repre
-  Uzbekistan: Diplomatic and ordinary passport holders are exempted from visa up to 90 days within any 180 day period. Other types of official passport holders are required to have visa to enter Türkiye
-- Vanuatu: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holders can get their 15 day period visa from Turkish diplomatic representations abroad.
-+ Vanuatu: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary and official passport holders can get their visas from Turkish diplomatic or consular representatio
+  Mongolia: Ordinary and official passport holders are exempt from visa up to 30 days for their touristic visits to Türkiye.
+- Montenegro: Official and Ordinary passport holders are exempt from visa for their travels up to 90 days within 6 months starting from the first entry date.
++ Montenegro: Holders of official passports are exempt from visa for their travels up to 90 days within any 180 days period. Ordinary passport holders are required to obtain visa to enter into Türkiye a
 ```
 
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| target-changed | Protocol | https://www.mfa.gov.tr/protocol.en.mfa | https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa# |
-| added | The Turkish Flag and The Turkish National Anthem (Independence March) | _(none)_ | https://www.mfa.gov.tr/the-turkish-flag-and-the-turkish-national-anthem.en.mfa |
-| added | Diplomatic Portal-Online Desk | _(none)_ | http://cdops.mfa.gov.tr/login?ReturnUrl=%2f |
-| added | Forms | _(none)_ | http://cd.mfa.gov.tr/pages/content/4 |
-| added | Diplomatic Lists | _(none)_ | http://cd.mfa.gov.tr/mission/mission-list?clickedId=3 |
-| added | Guide for Diplomatic Missions | _(none)_ | http://www.mfa.gov.tr/site_media/pdf/Guide-for-diplomatic-mission-in-turkiye.pdf |
-
-#### mfaVisaInfo (parent) — 🔗 link target changed
-
-URL: https://www.mfa.gov.tr/consular-info.en.mfa
-
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| target-changed | Protocol | https://www.mfa.gov.tr/protocol.en.mfa | https://www.mfa.gov.tr/consular-info.en.mfa# |
-| added | The Turkish Flag and The Turkish National Anthem (Independence March) | _(none)_ | https://www.mfa.gov.tr/the-turkish-flag-and-the-turkish-national-anthem.en.mfa |
-| added | Diplomatic Portal-Online Desk | _(none)_ | http://cdops.mfa.gov.tr/login?ReturnUrl=%2f |
-| added | Forms | _(none)_ | http://cd.mfa.gov.tr/pages/content/4 |
-| added | Diplomatic Lists | _(none)_ | http://cd.mfa.gov.tr/mission/mission-list?clickedId=3 |
-| added | Guide for Diplomatic Missions | _(none)_ | http://www.mfa.gov.tr/site_media/pdf/Guide-for-diplomatic-mission-in-turkiye.pdf |
+| Keys | Status | URL |
+|---|---|---|
+| mfaVisaInfo (parent) | ✅ unchanged | https://www.mfa.gov.tr/consular-info.en.mfa |
 
 ## Montenegro
 
@@ -149,491 +157,1190 @@ URL: https://www.mfa.gov.tr/consular-info.en.mfa
 
 | Used by | Status | URL |
 |---|---|---|
-| AF (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/afghanistan |
-| AF, AL, DZ, AD, AO, AG, AR, AM … (+188 more) (parent) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro |
-| AL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/albania |
-| DZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/algeria |
-| AD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/andorra |
-| AO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/angola |
-| AG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/antigua-and-barbuda |
-| AR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/argentina |
-| AM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/armenia |
-| AW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/aruba |
-| AU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/australia |
-| AT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/austria |
-| AZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/azerbaijan |
-| BS (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahamas |
-| BH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahrain |
-| BD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bangladesh |
-| BB (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/barbados |
-| BY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belarus |
-| BE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belgium |
-| BZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belize |
-| BJ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/benin |
-| BT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bhutan |
-| BO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bolivia |
-| BA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bosnia-and-herzegovina |
-| BW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/botswana |
-| BR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brazil |
-| BN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brunei |
-| BG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bulgaria |
-| BF (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burkina-faso |
-| BI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burundi |
-| CV (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cabo-verde |
-| KH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cambodia |
-| CM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cameroon |
-| CA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/canada |
-| KY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cayman-islands |
-| CF (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/central-african-republic |
-| TD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chad |
-| CL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chile |
-| CN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/china |
-| CO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/colombia |
-| CD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-democratic-republic-of-the |
-| CG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-republic |
-| CR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/costa-rica |
-| HR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/croatia |
-| CU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cuba |
-| CY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cyprus |
-| CZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/czech-republic |
-| DK (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/denmark |
-| DJ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/djibouti |
-| DM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominica |
-| DO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominican-republic |
-| EC (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ecuador |
-| EG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/egypt |
-| SV (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/el-salvador |
-| GQ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/equatorial-guinea |
-| ER (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/eritrea |
-| EE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/estonia |
-| ET (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ethiopia |
-| FJ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/fiji |
-| FI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/finland |
-| FR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/france |
-| GA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gabon |
-| GM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gambia |
-| GE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/georgia |
-| DE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/germany |
-| GH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ghana |
-| GR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/greece |
-| GD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/grenada |
-| GT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guatemala |
-| GN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea |
-| GW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea-bissau |
-| GY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guyana |
-| HT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/haiti |
-| VA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/holy-see-and-sovereign-military-order-of-malta |
-| HN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/honduras |
-| HU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/hungary |
-| IS (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iceland |
-| IN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india |
-| ID (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/indonesia |
-| IR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iran |
-| IQ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iraq |
-| IE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ireland |
-| IL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/israel |
-| IT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/italy |
-| CI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ivory-coast-cote-divoire |
-| JM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jamaica |
-| JP (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/japan |
-| JO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jordan |
-| KZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kazakhstan |
-| KE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kenya |
-| KI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kiribati |
-| KP (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-democratic-peoples-republic-of-north-korea |
-| KR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-republic-of-south-korea |
-| XK (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kosovo |
-| KW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kuwait |
-| KG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kyrgyzstan |
-| LA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/laos |
-| LV (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/latvia |
-| LB (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lebanon |
-| LS (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lesotho |
-| LR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liberia |
-| LY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/libya |
-| LI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liechtenstein |
-| LT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lithuania |
-| LU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/luxembourg |
-| MG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/madagascar |
-| MW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malawi |
-| MY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malaysia |
-| MV (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/maldives |
-| ML (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mali |
-| MT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malta |
-| MH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/marshall-islands |
-| MR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritania |
-| MU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritius |
-| MX (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mexico |
-| FM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/micronesia |
-| MD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/moldova |
-| MC (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/monaco |
-| MN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mongolia |
-| MA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/morocco |
-| MZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mozambique |
-| MM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/myanmar |
-| NA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/namibia |
-| NR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nauru |
-| NP (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nepal |
-| NL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/netherlands |
-| NZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/new-zealand |
-| NI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nicaragua |
-| NE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/niger |
-| NG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nigeria |
-| MK (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/north-macedonia |
-| NO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/norway |
-| OM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/oman |
-| PK (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/pakistan |
-| PW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palau |
-| PS (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palestine |
-| PA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/panama |
-| PG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/papua-new-guinea |
-| PY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/paraguay |
-| PE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/peru |
-| PH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/philippines |
-| PL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/poland |
-| PT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/portugal |
-| QA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/qatar |
-| RO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/romania |
-| RU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation |
-| RW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/rwanda |
-| KN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-kitts-and-nevis |
-| LC (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-lucia |
-| VC (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-vincent-and-the-grenadines |
-| WS (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/samoa |
-| SM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/san-marino |
-| ST (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sao-tome-and-principe-2 |
-| SA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saudi-arabia |
-| SN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/senegal |
-| RS (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/serbia |
-| SC (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/seychelles |
-| SL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sierra-leone |
-| SG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/singapore |
-| SK (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovakia |
-| SI (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovenia |
-| SB (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/solomon-islands |
-| SO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/somalia |
-| ZA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/south-africa |
-| ES (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/spain |
-| LK (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sri-lanka |
-| SD (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sudan |
-| SR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/suriname |
-| SZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/swaziland-eswatini |
-| SE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sweden |
-| CH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/switzerland |
-| SY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/syria |
-| TJ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tajikistan |
-| TZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tanzania |
-| TH (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/thailand |
-| TL (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/timor-leste |
-| TG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/togo |
-| TO (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tonga |
-| TT (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/trinidad-and-tobago |
-| TN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tunisia |
-| TR (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey |
-| TM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkmenistan |
-| TV (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tuvalu |
-| UG (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uganda |
-| UA (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ukraine |
-| KM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/union-of-the-comoros-and-swatziland-in-eswatini |
-| AE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-arab-emirates |
-| GB (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland |
-| US (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-states-of-america |
-| UY (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uruguay |
-| UZ (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uzbekistan |
-| VU (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vanuatu |
-| VE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/venezuela |
-| VN (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vietnam |
-| YE (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/yemen |
-| ZM (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zambia |
-| ZW (direct) | ✅ live (200) | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zimbabwe |
+| AF (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/afghanistan<br>fetch failed (UND_ERR_CONNECT_TIMEOUT) |
+| AF, AL, DZ, AD, AO, AG, AR, AM … (+188 more) (parent) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro<br>fetch failed (UND_ERR_CONNECT_TIMEOUT) |
+| AL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/albania<br>fetch failed (UND_ERR_CONNECT_TIMEOUT) |
+| DZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/algeria<br>fetch failed (UND_ERR_CONNECT_TIMEOUT) |
+| AD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/andorra<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/angola<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/antigua-and-barbuda<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/argentina<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/armenia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/aruba<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/australia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/austria<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/azerbaijan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BS (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahamas<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahrain<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bangladesh<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BB (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/barbados<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belarus<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belgium<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belize<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BJ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/benin<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bhutan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bolivia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bosnia-and-herzegovina<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/botswana<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brazil<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brunei<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bulgaria<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BF (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burkina-faso<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| BI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burundi<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CV (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cabo-verde<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cambodia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cameroon<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/canada<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cayman-islands<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CF (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/central-african-republic<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chad<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chile<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/china<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/colombia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-democratic-republic-of-the<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-republic<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/costa-rica<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| HR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/croatia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cuba<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cyprus<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/czech-republic<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| DK (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/denmark<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| DJ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/djibouti<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| DM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominica<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| DO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominican-republic<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| EC (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ecuador<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| EG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/egypt<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SV (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/el-salvador<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GQ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/equatorial-guinea<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ER (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/eritrea<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| EE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/estonia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ET (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ethiopia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| FJ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/fiji<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| FI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/finland<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| FR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/france<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gabon<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gambia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/georgia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| DE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/germany<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ghana<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/greece<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/grenada<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guatemala<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea-bissau<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guyana<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| HT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/haiti<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| VA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/holy-see-and-sovereign-military-order-of-malta<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| HN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/honduras<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| HU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/hungary<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IS (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iceland<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ID (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/indonesia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iran<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IQ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iraq<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ireland<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/israel<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| IT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/italy<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ivory-coast-cote-divoire<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| JM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jamaica<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| JP (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/japan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| JO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jordan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kazakhstan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kenya<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kiribati<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KP (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-democratic-peoples-republic-of-north-korea<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-republic-of-south-korea<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| XK (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kosovo<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kuwait<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kyrgyzstan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/laos<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LV (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/latvia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LB (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lebanon<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LS (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lesotho<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liberia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/libya<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liechtenstein<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lithuania<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/luxembourg<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/madagascar<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malawi<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malaysia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MV (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/maldives<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ML (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mali<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malta<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/marshall-islands<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritania<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritius<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MX (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mexico<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| FM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/micronesia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/moldova<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MC (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/monaco<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mongolia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/morocco<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mozambique<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/myanmar<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/namibia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nauru<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NP (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nepal<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/netherlands<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/new-zealand<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nicaragua<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/niger<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nigeria<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| MK (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/north-macedonia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| NO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/norway<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| OM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/oman<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PK (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/pakistan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palau<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PS (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palestine<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/panama<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/papua-new-guinea<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/paraguay<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/peru<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/philippines<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/poland<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| PT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/portugal<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| QA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/qatar<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| RO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/romania<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| RU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| RW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/rwanda<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-kitts-and-nevis<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LC (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-lucia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| VC (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-vincent-and-the-grenadines<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| WS (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/samoa<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/san-marino<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ST (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sao-tome-and-principe-2<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saudi-arabia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/senegal<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| RS (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/serbia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SC (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/seychelles<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sierra-leone<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/singapore<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SK (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovakia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SI (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovenia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SB (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/solomon-islands<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/somalia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ZA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/south-africa<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ES (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/spain<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| LK (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sri-lanka<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SD (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sudan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/suriname<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/swaziland-eswatini<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sweden<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| CH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/switzerland<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| SY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/syria<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TJ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tajikistan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tanzania<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TH (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/thailand<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TL (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/timor-leste<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/togo<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TO (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tonga<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TT (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/trinidad-and-tobago<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tunisia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TR (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkmenistan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| TV (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tuvalu<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| UG (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uganda<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| UA (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ukraine<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| KM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/union-of-the-comoros-and-swatziland-in-eswatini<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| AE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-arab-emirates<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| GB (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| US (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-states-of-america<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| UY (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uruguay<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| UZ (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uzbekistan<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| VU (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vanuatu<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| VE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/venezuela<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| VN (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vietnam<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| YE (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/yemen<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ZM (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zambia<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
+| ZW (direct) | 🔴 broken | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zimbabwe<br>not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT)) |
 
 ### Content diffing
 
-#### BH — ✏️ text changed
+#### AF — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/afghanistan
+<br>Error: fetch failed (UND_ERR_CONNECT_TIMEOUT)
+
+#### AF, AL, DZ, AD, AO … (+191 more) (parent) — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro
+<br>Error: fetch failed (UND_ERR_CONNECT_TIMEOUT)
+
+#### AL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/albania
+<br>Error: fetch failed (UND_ERR_CONNECT_TIMEOUT)
+
+#### DZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/algeria
+<br>Error: fetch failed (UND_ERR_CONNECT_TIMEOUT)
+
+#### AD — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/andorra
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/angola
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/antigua-and-barbuda
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/argentina
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/armenia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/aruba
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AU — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/australia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/austria
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/azerbaijan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BS — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahamas
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BH — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahrain
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Citizens of the Kingdom of Bahrain need a visa to enter and stay in the territory of Montenegro. The application for a visa may be submitted to the Embassy of Montenegro in Abu Dhabi.
-+ Citizens of the Kingdom of Bahrain are required to obtain a visa to enter and stay in the territory of Montenegro.
-+ Visa applications may be submitted at the following VFS Global Visa Application Centre:
-+ 18th Floor, Diplomat Commercial Offices Tower, Building 1565, Road 1722, Block 317, Diplomatic Area, Manama, Bahrain
-```
+#### BD — ⚠️ fetch error
 
-#### CN — ✏️ text changed
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bangladesh
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BB — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/barbados
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belarus
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belgium
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belize
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BJ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/benin
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bhutan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bolivia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bosnia-and-herzegovina
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/botswana
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brazil
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brunei
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bulgaria
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BF — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burkina-faso
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### BI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burundi
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CV — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cabo-verde
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KH — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cambodia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cameroon
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/canada
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cayman-islands
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CF — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/central-african-republic
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TD — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chad
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chile
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CN — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/china
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Citizens of China must have a visa for Montenegro. Visas are issued by the Montenegrin diplomatic and consular missions.
-- Contact: Embassy of Montenegro in Beijing, People's Republic of ChinaAddress: 3-1-12, San Li Tun Diplomatic Compound, Beijing 10060, ChinaPhone: +86 10 6532 7610+86 10 6532 7662Fax: +86 10 6532 7690E-
-- Citizens of China who hold a valid travel document issued according to the regulations of their country may, until October 31, 2026, enter, transit through, and stay in Montenegro for up to 30 days as
-- Citizens of China who hold a valid business passport issued according to the regulations of their country may, until October 31, 2026, enter, transit through, and stay in Montenegro for up to 30 days,
-+ As of 1 November 2026, foreign nationals travelling to Montenegro from China will be required to obtain a visa prior to their entry into Montenegro.
-+ Visa applications may be submitted at the following VFS Global Visa Application Centres:
-+ BEIJINGWest Gate, Floor B1, Guanghua Lu SOHO II, No. 9 Guanghua Lu, Chaoyang District, Beijing, China, 100020.
-+ GUANGZHOU7/F, GAL Tower, No. 78, Pazhou Avenue, Haizhu District, Guangzhou City, Guangdong Province, China.
-+ SHANGHAI3rd Floor, Jiushi Commercial Building, No. 213 Middle Sichuan Road, Huangpu District, Shanghai, 200002, China.
-```
+#### CO — ⚠️ fetch error
 
-#### KZ — ✏️ text changed
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/colombia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CD — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-democratic-republic-of-the
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-republic
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/costa-rica
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### HR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/croatia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CU — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cuba
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cyprus
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/czech-republic
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### DK — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/denmark
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### DJ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/djibouti
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### DM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominica
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### DO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominican-republic
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### EC — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ecuador
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### EG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/egypt
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SV — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/el-salvador
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GQ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/equatorial-guinea
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ER — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/eritrea
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### EE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/estonia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ET — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ethiopia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### FJ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/fiji
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### FI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/finland
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### FR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/france
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gabon
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gambia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/georgia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### DE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/germany
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GH — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ghana
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/greece
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GD — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/grenada
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guatemala
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea-bissau
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guyana
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### HT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/haiti
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### VA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/holy-see-and-sovereign-military-order-of-malta
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### HN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/honduras
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### HU — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/hungary
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IS — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iceland
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ID — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/indonesia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iran
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IQ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iraq
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ireland
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/israel
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### IT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/italy
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ivory-coast-cote-divoire
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### JM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jamaica
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### JP — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/japan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### JO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jordan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KZ — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kazakhstan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Nationals of Kazakhstan are required to obtain a visa to enter Montenegro. Visas may be obtained from diplomatic and consular posts of Montenegro.
-- If you are unable to reach a diplomatic or consular post of Montenegro, you may apply for a visa at the Embassy of the Republic of Bulgaria in the Republic of Kazakhstan.
-- Citizens of the Republic of Kazakhstan can, from May 1 to October 1, 2026, enter, transit through the territory, and stay in Montenegro for up to 30 days, with a valid travel document, without a visa.
-+ Citizens of the Republic of Kazakhstan are required to obtain a visa to enter and stay in the territory of Montenegro.
-+ Visa applications may be submitted at the following VFS Global Visa Application Centre:
-+ Office 105, 1st floor, Business Centre Alatau Grand, 28V Timiryazev Street, Almaty 050000, Kazakhstan
-```
+#### KE — ⚠️ fetch error
 
-#### NR — ✏️ text changed
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kenya
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kiribati
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KP — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-democratic-peoples-republic-of-north-korea
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-republic-of-south-korea
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### XK — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kosovo
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kuwait
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kyrgyzstan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/laos
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LV — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/latvia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LB — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lebanon
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LS — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lesotho
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liberia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/libya
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liechtenstein
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lithuania
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LU — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/luxembourg
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/madagascar
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malawi
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malaysia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MV — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/maldives
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ML — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mali
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malta
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MH — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/marshall-islands
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritania
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MU — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritius
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MX — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mexico
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### FM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/micronesia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MD — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/moldova
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MC — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/monaco
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mongolia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/morocco
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mozambique
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/myanmar
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/namibia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NR — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nauru
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Citizens of Nauru may enter, transit through, and stay in Montenegro for up to 90 days with a valid travel document, without a visa.
-+ Citizens of Nauru must possess a visa to enter Montenegro.
-```
+#### NP — ⚠️ fetch error
 
-#### QA — ✏️ text changed
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nepal
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/netherlands
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/new-zealand
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nicaragua
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/niger
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nigeria
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### MK — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/north-macedonia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### NO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/norway
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### OM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/oman
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PK — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/pakistan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palau
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PS — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palestine
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/panama
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/papua-new-guinea
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/paraguay
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/peru
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PH — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/philippines
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/poland
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### PT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/portugal
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### QA — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/qatar
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Citizens of the Qatar need a visa to enter and stay in the territory of Montenegro. The application for a visa may be submitted to the Embassy of Montenegro in Abu Dhabi.
-+ Citizens of the Qatar are required to obtain a visa to enter and stay in the territory of Montenegro.
-+ Visa applications may be submitted at the following VFS Global Visa Application Centre:
-+ 201 Al Nuaimi Building, Oqba Ibn Nafie Street, Airport Road, Doha, Qatar
-```
+#### RO — ⚠️ fetch error
 
-#### SA — ✏️ text changed
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/romania
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### RU — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### RW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/rwanda
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-kitts-and-nevis
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LC — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-lucia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### VC — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-vincent-and-the-grenadines
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### WS — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/samoa
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/san-marino
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ST — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sao-tome-and-principe-2
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SA — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saudi-arabia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Citizens of the Kingdom of Saudi Arabia can, until October 31, 2026, enter, transit through, and stay in Montenegro for up to 30 days without a visa.
-+ As of 1 November 2026, foreign nationals travelling to Montenegro from the Kingdom of Saudi Arabia will be required to obtain a visa prior to their entry into Montenegro.
-+ Visa applications may be submitted at the following VFS Global Visa Application Centres:
-+ DAMMAMLulu Mall,1st Floor, King Fahad Road, 18th Street, Dammam, Kingdom of Saudi Arabia
-+ JEDDAHJoint Visa Application Centre, Tasheel Commercial Plaza, Ground Floor, Al Mohammadiya District Jeddah, Kingdom of Saudi Arabia
-+ RIYADHBasement Level, 2591, Jeddah Road, Al Hada District, Besides Courtyard Marriott Hotel,Riyadh, Kingdom of Saudi Arabia
-```
+#### SN — ⚠️ fetch error
 
-#### UZ — ✏️ text changed
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/senegal
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### RS — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/serbia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SC — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/seychelles
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sierra-leone
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/singapore
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SK — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovakia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SI — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovenia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SB — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/solomon-islands
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/somalia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ZA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/south-africa
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ES — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/spain
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### LK — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sri-lanka
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SD — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sudan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/suriname
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/swaziland-eswatini
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sweden
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### CH — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/switzerland
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### SY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/syria
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TJ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tajikistan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TZ — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tanzania
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TH — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/thailand
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TL — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/timor-leste
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/togo
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TO — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tonga
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TT — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/trinidad-and-tobago
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tunisia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TR — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkmenistan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### TV — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tuvalu
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### UG — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uganda
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### UA — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ukraine
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### KM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/union-of-the-comoros-and-swatziland-in-eswatini
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### AE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-arab-emirates
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### GB — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### US — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-states-of-america
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### UY — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uruguay
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### UZ — ⚠️ fetch error
 
 URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uzbekistan
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
-```diff
-  Visa regime
-- Nationals of the Republic of Uzbekistan are required to obtain a visa to enter Montenegro.
-- Visas may be obtained from diplomatic and consular posts of Montenegro.
-- NOTE: During the summer season, from March 1 to October 29, 2025, citizens of the Republic of Uzbekistan can enter and stay in Montenegro for up to 30 days, with a valid travel document, without visas
-+ Citizens of the Republic of Uzbekistan are required to obtain a visa to enter and stay in the territory of Montenegro.
-+ Visa applications may be submitted at the following VFS Global Visa Application Centre:
-+ 1b ground floor Yunusabad district, 88A Amir Temur street, Tashkent, 100084 Uzbekistan
-```
+#### VU — ⚠️ fetch error
 
-| Keys | Status | URL |
-|---|---|---|
-| AF | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/afghanistan |
-| AF, AL, DZ, AD, AO, AG, AR, AM … (+188 more) (parent) | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro |
-| AL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/albania |
-| DZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/algeria |
-| AD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/andorra |
-| AO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/angola |
-| AG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/antigua-and-barbuda |
-| AR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/argentina |
-| AM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/armenia |
-| AW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/aruba |
-| AU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/australia |
-| AT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/austria |
-| AZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/azerbaijan |
-| BS | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahamas |
-| BD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bangladesh |
-| BB | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/barbados |
-| BY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belarus |
-| BE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belgium |
-| BZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belize |
-| BJ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/benin |
-| BT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bhutan |
-| BO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bolivia |
-| BA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bosnia-and-herzegovina |
-| BW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/botswana |
-| BR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brazil |
-| BN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brunei |
-| BG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bulgaria |
-| BF | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burkina-faso |
-| BI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burundi |
-| CV | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cabo-verde |
-| KH | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cambodia |
-| CM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cameroon |
-| CA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/canada |
-| KY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cayman-islands |
-| CF | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/central-african-republic |
-| TD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chad |
-| CL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chile |
-| CO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/colombia |
-| CD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-democratic-republic-of-the |
-| CG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-republic |
-| CR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/costa-rica |
-| HR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/croatia |
-| CU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cuba |
-| CY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cyprus |
-| CZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/czech-republic |
-| DK | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/denmark |
-| DJ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/djibouti |
-| DM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominica |
-| DO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominican-republic |
-| EC | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ecuador |
-| EG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/egypt |
-| SV | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/el-salvador |
-| GQ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/equatorial-guinea |
-| ER | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/eritrea |
-| EE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/estonia |
-| ET | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ethiopia |
-| FJ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/fiji |
-| FI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/finland |
-| FR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/france |
-| GA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gabon |
-| GM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gambia |
-| GE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/georgia |
-| DE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/germany |
-| GH | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ghana |
-| GR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/greece |
-| GD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/grenada |
-| GT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guatemala |
-| GN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea |
-| GW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea-bissau |
-| GY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guyana |
-| HT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/haiti |
-| VA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/holy-see-and-sovereign-military-order-of-malta |
-| HN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/honduras |
-| HU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/hungary |
-| IS | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iceland |
-| IN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india |
-| ID | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/indonesia |
-| IR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iran |
-| IQ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iraq |
-| IE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ireland |
-| IL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/israel |
-| IT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/italy |
-| CI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ivory-coast-cote-divoire |
-| JM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jamaica |
-| JP | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/japan |
-| JO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jordan |
-| KE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kenya |
-| KI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kiribati |
-| KP | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-democratic-peoples-republic-of-north-korea |
-| KR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-republic-of-south-korea |
-| XK | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kosovo |
-| KW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kuwait |
-| KG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kyrgyzstan |
-| LA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/laos |
-| LV | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/latvia |
-| LB | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lebanon |
-| LS | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lesotho |
-| LR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liberia |
-| LY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/libya |
-| LI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liechtenstein |
-| LT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lithuania |
-| LU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/luxembourg |
-| MG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/madagascar |
-| MW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malawi |
-| MY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malaysia |
-| MV | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/maldives |
-| ML | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mali |
-| MT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malta |
-| MH | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/marshall-islands |
-| MR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritania |
-| MU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritius |
-| MX | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mexico |
-| FM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/micronesia |
-| MD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/moldova |
-| MC | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/monaco |
-| MN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mongolia |
-| MA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/morocco |
-| MZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mozambique |
-| MM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/myanmar |
-| NA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/namibia |
-| NP | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nepal |
-| NL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/netherlands |
-| NZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/new-zealand |
-| NI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nicaragua |
-| NE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/niger |
-| NG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nigeria |
-| MK | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/north-macedonia |
-| NO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/norway |
-| OM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/oman |
-| PK | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/pakistan |
-| PW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palau |
-| PS | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palestine |
-| PA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/panama |
-| PG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/papua-new-guinea |
-| PY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/paraguay |
-| PE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/peru |
-| PH | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/philippines |
-| PL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/poland |
-| PT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/portugal |
-| RO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/romania |
-| RU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation |
-| RW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/rwanda |
-| KN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-kitts-and-nevis |
-| LC | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-lucia |
-| VC | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-vincent-and-the-grenadines |
-| WS | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/samoa |
-| SM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/san-marino |
-| ST | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sao-tome-and-principe-2 |
-| SN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/senegal |
-| RS | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/serbia |
-| SC | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/seychelles |
-| SL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sierra-leone |
-| SG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/singapore |
-| SK | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovakia |
-| SI | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovenia |
-| SB | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/solomon-islands |
-| SO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/somalia |
-| ZA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/south-africa |
-| ES | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/spain |
-| LK | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sri-lanka |
-| SD | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sudan |
-| SR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/suriname |
-| SZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/swaziland-eswatini |
-| SE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sweden |
-| CH | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/switzerland |
-| SY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/syria |
-| TJ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tajikistan |
-| TZ | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tanzania |
-| TH | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/thailand |
-| TL | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/timor-leste |
-| TG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/togo |
-| TO | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tonga |
-| TT | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/trinidad-and-tobago |
-| TN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tunisia |
-| TR | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey |
-| TM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkmenistan |
-| TV | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tuvalu |
-| UG | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uganda |
-| UA | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ukraine |
-| KM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/union-of-the-comoros-and-swatziland-in-eswatini |
-| AE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-arab-emirates |
-| GB | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland |
-| US | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-states-of-america |
-| UY | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uruguay |
-| VU | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vanuatu |
-| VE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/venezuela |
-| VN | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vietnam |
-| YE | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/yemen |
-| ZM | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zambia |
-| ZW | ✅ unchanged | https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zimbabwe |
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vanuatu
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### VE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/venezuela
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### VN — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vietnam
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### YE — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/yemen
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ZM — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zambia
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
+
+#### ZW — ⚠️ fetch error
+
+URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zimbabwe
+<br>Error: not fetched: www.gov.me stopped responding (3 requests in a row got no response; last: fetch failed (UND_ERR_CONNECT_TIMEOUT))
 
 ## Serbia
 
@@ -1043,7 +1750,7 @@ URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-monte
 
 | Used by | Status | URL |
 |---|---|---|
-| AD, AE, AF, AG, AL, AM, AO, AR … (+187 more) | 🔴 broken (404) | https://www.mvp.gov.ba/en/vize |
+| AD, AE, AF, AG, AL, AM, AO, AR … (+187 more) | ✅ live (200) | https://www.mvp.gov.ba/en/visa |
 | AD (direct.alternate) | ✅ live (200) | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883481060049996?domain=https://www.mvp.gov.ba |
 | AE (direct.alternate) | ✅ live (200) | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638887696763845615?domain=https://www.mvp.gov.ba |
 | AF (direct.alternate) | ✅ live (200) | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639082935039597309?domain=https://www.mvp.gov.ba |
@@ -1240,96 +1947,10 @@ URL: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-monte
 
 ### Content diffing
 
-#### AD, AE, AF, AG, AL … (+190 more) (parent) — ⚠️ fetch error
-
-URL: https://www.mvp.gov.ba/en/vize
-<br>Error: HTTP 404
-
-#### BE (direct.alternate) — ✏️🔗 text + link changed
-
-URL: https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883511753966503?domain=https://www.mvp.gov.ba
-
-```diff
-  Belgium
-- Consular help:Consular help will be provided bythe Embassy of Bosnia and Herzegovina in Bruxelles, Belgium.
-+ Consular help will be provided by the Embassy of Bosnia and Herzegovina in Bruxelles, Belgium.
-```
-
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| added | Embassy of Bosnia and Herzegovina in Bruxelles, Belgium | _(none)_ | https://www.mvp.gov.ba/en/org_cmd57sdlc000nn43u2rk8pgsd_639238616011701449 |
-| removed | the Embassy of Bosnia and Herzegovina in Bruxelles, Belgium. | https://www.mvp.gov.bahttps//www.mvp.gov.ba/en/diplomatsko-konzularna-predstavnistva-bosne-i-hercegovine-u-svijetu?BELGIJA/?id=6930 | _(removed)_ |
-
-#### LY (direct.alternate) — ✏️🔗 text + link changed
-
-URL: https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639129673911394059?domain=https://www.mvp.gov.ba
-
-```diff
-  Libya
-- Consular help:Consular help will be provided by the Embassy of Bosnia and Herzegovina in Tripoli, Libya.
-+ Consular help will be provided by the Embassy of Bosnia and Herzegovina in Tripoli, Libya.
-```
-
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| added | Embassy of Bosnia and Herzegovina in Tripoli, Libya | _(none)_ | https://www.mvp.gov.ba/en/org_cmd57sdlc000nn43u2rk8pgsd_639244717545633136 |
-| removed | the Embassy of Bosnia and Herzegovina in Tripoli, Libya. | https://www.mvp.gov.bahttps//www.mvp.gov.ba/en/diplomatsko-konzularna-predstavnistva-bosne-i-hercegovine-u-svijetu?LIBIJA/?id=7061 | _(removed)_ |
-
-#### MY (direct.alternate) — ✏️🔗 text + link changed
-
-URL: https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639159096447893258?domain=https://www.mvp.gov.ba
-
-```diff
-  Malaysia
-- Consular help:Consular help will be provided bythe Embassy of Bosnia and Herzegovina in Kuala Lumpur, Malaysia
-+ Consular help will be provided by the Embassy of Bosnia and Herzegovina in Kuala Lumpur, Malaysia.
-  Diplomatic biometric passport NO
-- "Three days before the planned trip to Malaysia, it is necessary to fill out the digital arrival card for Malaysia – Malaysia Digital Personnel for Digital Arrival (MDAC), which can be found on the we
-- Further information can be found on the Website of the Malaysian Immigration Service: www.imi.gov.my "
-- Citizens of Malaysia, holders of valid ordinary, diplomatic and official passports, shall be exempt from the obligation to obtain a visa for entry, exit ,transit and stay on the territory of Bosnia an
-+ Three days before the planned trip to Malaysia, it is necessary to fill out the digital arrival card for Malaysia – Malaysia Digital Personnel for Digital Arrival (MDAC), which can be found on the web
-+ Further information can be found on the Website of the Malaysian Immigration Service: www.imi.gov.my
-+ Citizens of Malaysia, holders of valid ordinary, diplomatic and official passports, shall be exempt from the obligation to obtain a visa for entry, exit, transit and stay on the territory of Bosnia an
-```
-
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| added | Embassy of Bosnia and Herzegovina in Kuala Lumpur, Malaysia | _(none)_ | https://www.mvp.gov.ba/en/org_cmd57sdlc000nn43u2rk8pgsd_639216026399958026 |
-| removed | the Embassy of Bosnia and Herzegovina in Kuala Lumpur, Malaysia | https://www.mvp.gov.bahttps//www.mvp.gov.ba/en/diplomatsko-konzularna-predstavnistva-bosne-i-hercegovine-u-svijetu?MALEZIJA/?id=7069 | _(removed)_ |
-
-#### SA (direct.alternate) — ✏️🔗 text + link changed
-
-URL: https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639274788685078781?domain=https://www.mvp.gov.ba
-
-```diff
-  Saudi Arabia
-- Consular help:Consular help will be provided by the Embassy of Bosnia and Herzegovina in Ryadh, Saudi Arabia.
-+ Consular help will be provided by the Embassy of Bosnia and Herzegovina in Riyadh, Saudi Arabia.
-  Diplomatic biometric passport YES
-+ Citizens of Bosnia and Herzegovina, effective 5 November 2026, and in accordance with the decision of the competent authorities of the Kingdom of Saudi Arabia, are eligible to obtain an electronic tou
-  In light of recent events and the deteriorating security situation in the Middle East, citizens of Bosnia and Herzegovina are not recommended to travel to parts of the Kingdom of Saudi Arabia, especia
-- NOTE:In accordance with the Decision of the Council of Ministers of Bosnia and Herzegovina dated April 15, 2026, amending the Decision on Visas, citizens of the Kingdom of Saudi Arabia holding ordinar
-+ NOTE:
-+ In accordance with the Decision of the Council of Ministers of Bosnia and Herzegovina dated April 15, 2026, amending the Decision on Visas, citizens of the Kingdom of Saudi Arabia holding ordinary pas
-  The total duration of stay for citizens of the Kingdom of Saudi Arabia in Bosnia and Herzegovina within the specified period may be up to 60 days.
-- he stay of citizens of the Kingdom of Saudi Arabia in Bosnia and Herzegovina under the aforementioned visa-free regime is permitted until September 30, 2026. For stays in Bosnia and Herzegovina after 
-+ The stay of citizens of the Kingdom of Saudi Arabia in Bosnia and Herzegovina under the aforementioned visa-free regime is permitted until September 30, 2026. For stays in Bosnia and Herzegovina after
-```
-
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| added | the Embassy of Bosnia and Herzegovina in Riyadh, Saudi Arabia | _(none)_ | https://www.mvp.gov.ba/en/org_cmd57sdlc000nn43u2rk8pgsd_639216113934908518 |
-| removed | the Embassy of Bosnia and Herzegovina in Ryadh, Saudi Arabia. | https://www.mvp.gov.bahttps//www.mvp.gov.ba/en/diplomatsko-konzularna-predstavnistva-bosne-i-hercegovine-u-svijetu?SAUDIJSKA_ARABIJA/?id=6972 | _(removed)_ |
-
-#### AD, AE, AF, AG, AL … (+190 more) (direct.alternate (page list)) — ⚠️ fetch error
-
-URL: https://www.mvp.gov.ba/en/vize#subpages
-<br>Error: Could not read the country list: HTTP 404
-<br>Note: Used the 194 pages from the previous run's list
-
 | Keys | Status | URL |
 |---|---|---|
 | AD (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883481060049996?domain=https://www.mvp.gov.ba |
+| AD, AE, AF, AG, AL, AM, AO, AR … (+187 more) (parent) | 🆕 first run (baseline captured) | https://www.mvp.gov.ba/en/visa |
 | AE (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638887696763845615?domain=https://www.mvp.gov.ba |
 | AF (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639082935039597309?domain=https://www.mvp.gov.ba |
 | AG (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883485721766851?domain=https://www.mvp.gov.ba |
@@ -1342,6 +1963,7 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 | AZ (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639215238587178303?domain=https://www.mvp.gov.ba |
 | BB (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883507939046759?domain=https://www.mvp.gov.ba |
 | BD (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883506189924384?domain=https://www.mvp.gov.ba |
+| BE (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883511753966503?domain=https://www.mvp.gov.ba |
 | BF (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883536294815767?domain=https://www.mvp.gov.ba |
 | BG (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638883531345686936?domain=https://www.mvp.gov.ba |
 | BH (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639185064814075651?domain=https://www.mvp.gov.ba |
@@ -1433,6 +2055,7 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 | LT (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886773596241280?domain=https://www.mvp.gov.ba |
 | LU (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886775887040221?domain=https://www.mvp.gov.ba |
 | LV (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638884397584823001?domain=https://www.mvp.gov.ba |
+| LY (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639129673911394059?domain=https://www.mvp.gov.ba |
 | MA (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639095058957609028?domain=https://www.mvp.gov.ba |
 | MC (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886811835502138?domain=https://www.mvp.gov.ba |
 | MD (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886809407303595?domain=https://www.mvp.gov.ba |
@@ -1449,6 +2072,7 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 | MV (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886785438115703?domain=https://www.mvp.gov.ba |
 | MW (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886782876976987?domain=https://www.mvp.gov.ba |
 | MX (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886803354586371?domain=https://www.mvp.gov.ba |
+| MY (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639159096447893258?domain=https://www.mvp.gov.ba |
 | MZ (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886818369628359?domain=https://www.mvp.gov.ba |
 | NA (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886820238046507?domain=https://www.mvp.gov.ba |
 | NE (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886828918582708?domain=https://www.mvp.gov.ba |
@@ -1475,6 +2099,7 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 | RS (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886957200216716?domain=https://www.mvp.gov.ba |
 | RU (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886911908205123?domain=https://www.mvp.gov.ba |
 | RW (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886881501850591?domain=https://www.mvp.gov.ba |
+| SA (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_639274788685078781?domain=https://www.mvp.gov.ba |
 | SB (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886947930548716?domain=https://www.mvp.gov.ba |
 | SC (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886923986265456?domain=https://www.mvp.gov.ba |
 | SD (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638886958663442235?domain=https://www.mvp.gov.ba |
@@ -1518,6 +2143,7 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 | ZA (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638884324922276004?domain=https://www.mvp.gov.ba |
 | ZM (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638887722359911561?domain=https://www.mvp.gov.ba |
 | ZW (direct.alternate) | ✅ unchanged | https://www.mvp.gov.ba/api/subpage/org_cmd57sdlc000nn43u2rk8pgsd_638887723716813953?domain=https://www.mvp.gov.ba |
+| AD, AE, AF, AG, AL, AM, AO, AR … (+187 more) (direct.alternate (page list)) | ✅ unchanged | https://www.mvp.gov.ba/en/visa#subpages |
 
 ## Kosovo
 
@@ -1943,9 +2569,9 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 
 | Used by | Status | URL |
 |---|---|---|
-| AD, AE, AF, AG, AM, AO, AR, AT … (+158 more) (direct) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/ |
+| AD, AE, AF, AG, AM, AO, AR, AT … (+155 more) (direct) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/ |
 | AD (direct.alternate) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#andorra |
-| AD, AE, AF, AG, AM, AO, AR, AT … (+158 more) (parent) | ✅ live (200) | https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/ |
+| AD, AE, AF, AG, AM, AO, AR, AT … (+158 more) | ✅ live (200) | https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/ |
 | AE (direct.alternate) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#emiratet-bashkuara-arabe |
 | AF (direct.alternate) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#afghanistan |
 | AG (direct.alternate) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#antigua-dhe-barbuda |
@@ -2110,49 +2736,6 @@ URL: https://www.mvp.gov.ba/en/vize#subpages
 | ZW (direct.alternate) | ✅ live (200) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#zimbabve |
 
 ### Content diffing
-
-#### AD, AE, AF, AG, AM … (+161 more) (direct.alternate (page list)) — ✏️🔗 text + link changed
-
-URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#countries
-<br>Note: Not recognized as a country (add to ALIASES in pipeline/src/resolvers/punetejashtmeGovAl.ts): HONG KONG (not in the selector) (hong-kong), MAKAO (not in the selector) (makao), TAJVAN (not in the selector) (tajvan)
-
-```diff
-  HONDURAS → HN · honduras
-- HONG KONG (CHINA) → HK · hong-kong
-+ HONG KONG (not in the selector) → not recognized · hong-kong
-  LUXEMBOURG → LU · luksemburg
-- MACAU (CHINA) → MO · makao
-  MADAGASCAR → MG · madagaskar
-+ MAKAO (not in the selector) → not recognized · makao
-  SYRIA → SY · siria
-- TAIWAN (CHINA) → TW · tajvan
-  TAJIKISTAN → TJ · taxhikistan
-+ TAJVAN (not in the selector) → not recognized · tajvan
-```
-
-| Change | Anchor text | Previous target | Current target |
-|---|---|---|---|
-| added | HONG KONG (not in the selector) | _(none)_ | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#hong-kong |
-| added | MAKAO (not in the selector) | _(none)_ | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#makao |
-| added | TAJVAN (not in the selector) | _(none)_ | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#tajvan |
-| removed | HONG KONG (CHINA) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#hong-kong | _(removed)_ |
-| removed | MACAU (CHINA) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#makao | _(removed)_ |
-| removed | TAIWAN (CHINA) | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#tajvan | _(removed)_ |
-
-#### HK (direct.alternate) — ⚠️ fetch error
-
-URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#HK
-<br>Error: No page for HK in https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/'s country list
-
-#### MO (direct.alternate) — ⚠️ fetch error
-
-URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#MO
-<br>Error: No page for MO in https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/'s country list
-
-#### TW (direct.alternate) — ⚠️ fetch error
-
-URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#TW
-<br>Error: No page for TW in https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/'s country list
 
 | Keys | Status | URL |
 |---|---|---|
@@ -2320,6 +2903,7 @@ URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtet
 | ZA (direct.alternate) | ✅ unchanged | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#south-africa |
 | ZM (direct.alternate) | ✅ unchanged | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#zambia |
 | ZW (direct.alternate) | ✅ unchanged | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#zimbabve |
+| AD, AE, AF, AG, AM, AO, AR, AT … (+155 more) (direct.alternate (page list)) | ✅ unchanged | https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/#countries<br>Not recognized as a country (add to ALIASES in pipeline/src/resolvers/punetejashtmeGovAl.ts): HONG KONG (not in the selector) (hong-kong), MAKAO (not in the selector) (makao), TAJVAN (not in the selector) (tajvan) |
 
 ## Cyprus
 
@@ -2327,7 +2911,7 @@ URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtet
 
 | Used by | Status | URL |
 |---|---|---|
-| visaList (direct) | 🚫 blocked (202) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230<br>HTTP 202 with no page: bot-protection challenge or site in degraded mode |
+| visaList (direct) | ✅ live (200) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230 |
 | visaList (direct.alternate) | ✅ live (200) | https://publications.europa.eu/resource/celex/02018R1806-20251230 |
 | visaList (parent) | 🚫 blocked (403) | https://www.gov.cy/en/information/visas/<br>HTTP 403: site refused automated access |
 
@@ -2352,9 +2936,18 @@ URL: https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtet
 
 ### Content diffing
 
+#### europe — ✏️ text changed
+
+URL: https://mfa.gov.by/en/visa/freemove/europe/
+
+```diff
+  Vatican City
+- Travellers may make use of this visa-free regime an unlimited number of times until December 31, 2026 inclusive. The total duration of visa-free stays must not exceed 90 days within a calendar year.
++ Travellers may make use of this visa-free regime an unlimited number of times until December 31, 2027 inclusive. The total duration of visa-free stays must not exceed 90 days within a calendar year.
+```
+
 | Keys | Status | URL |
 |---|---|---|
-| europe | ✅ unchanged | https://mfa.gov.by/en/visa/freemove/europe/ |
 | airport | ✅ unchanged | https://mfa.gov.by/en/visa/freemove/airport/ |
 | airport (direct.alternate) | ✅ unchanged | https://mfa.gov.by/kcfinder/upload/files/GKU/21.10.17_List_countries_eng.pdf |
 | bilateral | ✅ unchanged | https://mfa.gov.by/en/visa/freemove/general/ |
