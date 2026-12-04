@@ -30,7 +30,7 @@ describe('Belarus — member state completeness', () => {
   });
 });
 
-describe('Belarus — European any-border override (temporal window through 2026-12-31)', () => {
+describe('Belarus — European any-border override (temporal windows through 2027-12-31)', () => {
   it('France (FR) gets the any-border override for a trip before the window closes', () => {
     const rule = getBelarusRule('FR');
     expect(isEntitled(rule)).toBe(true);
@@ -47,12 +47,21 @@ describe('Belarus — European any-border override (temporal window through 2026
     const rule = getBelarusRule('FR');
     expect(isEntitled(rule)).toBe(true);
     if (!isEntitled(rule)) return;
-    const selection = selectEntitlement(rule, '2027-03-01');
+    const selection = selectEntitlement(rule, '2028-03-01');
     expect(selection).not.toBeNull();
     expect(selection!.isOverride).toBe(false);
     const limits = selection!.selected.limits;
     expect(limits.some((l) => l.type === 'per_visit' && l.value === 30)).toBe(true);
     expect(limits.some((l) => l.type === 'calendar_period')).toBe(false);
+  });
+
+  it('France (FR) keeps the any-border override through the 2027 extension (rule change 20)', () => {
+    const rule = getBelarusRule('FR');
+    if (!isEntitled(rule)) throw new Error('expected entitled');
+    const during2027 = selectEntitlement(rule, '2027-03-01');
+    expect(during2027!.isOverride).toBe(true);
+    expect(during2027!.activeWindow?.validUntil).toBe('2027-12-31');
+    expect(selectEntitlement(rule, '2026-06-01')!.activeWindow?.validUntil).toBe('2026-12-31');
   });
 
   it.each(['PL', 'LV', 'LT'])('%s gets a 90-day (not 30-day) any-border override', (code) => {

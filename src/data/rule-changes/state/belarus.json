@@ -38,7 +38,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -51,6 +51,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -239,7 +246,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -252,6 +259,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -360,7 +374,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -373,6 +387,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -456,7 +477,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -469,6 +490,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -521,7 +549,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -534,6 +562,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -676,7 +711,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -689,6 +724,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -852,7 +894,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -865,6 +907,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -917,7 +966,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -930,6 +979,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -982,7 +1038,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -995,6 +1051,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1047,7 +1110,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1060,6 +1123,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1168,7 +1238,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1181,6 +1251,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1247,7 +1324,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1260,6 +1337,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1312,7 +1396,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1325,6 +1409,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1408,7 +1499,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1421,6 +1512,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1473,7 +1571,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1486,6 +1584,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1577,7 +1682,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1590,6 +1695,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1667,7 +1779,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1680,6 +1792,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1746,7 +1865,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1759,6 +1878,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1842,7 +1968,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1855,6 +1981,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -1960,7 +2093,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -1973,6 +2106,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2025,7 +2165,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2038,6 +2178,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2311,7 +2458,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2324,6 +2471,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2376,7 +2530,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 90 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 90 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2389,6 +2543,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2441,7 +2602,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2454,6 +2615,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2506,7 +2674,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 90 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 90 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2519,6 +2687,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2571,7 +2746,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2584,6 +2759,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2686,7 +2868,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2699,6 +2881,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2831,7 +3020,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -2844,6 +3033,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -2997,7 +3193,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3010,6 +3206,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3062,7 +3265,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3075,6 +3278,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3259,7 +3469,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 90 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 90 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3272,6 +3482,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3324,7 +3541,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3337,6 +3554,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3414,7 +3638,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3427,6 +3651,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3591,7 +3822,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3604,6 +3835,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3687,7 +3925,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3700,6 +3938,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3752,7 +3997,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3765,6 +4010,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -3817,7 +4069,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -3830,6 +4082,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },
@@ -4044,7 +4303,7 @@
               "source": {
                 "$source": "Belarus.europe"
               },
-              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
+              "text": "Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to 30 days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus."
             }
           ],
           "source": {
@@ -4057,6 +4316,13 @@
                 "$source": "Belarus.europe"
               },
               "validUntil": "2026-12-31"
+            },
+            {
+              "description": "Visa-free entry through any border crossing point",
+              "source": {
+                "$source": "Belarus.europe"
+              },
+              "validUntil": "2027-12-31"
             }
           ]
         },

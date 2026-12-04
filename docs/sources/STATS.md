@@ -9,10 +9,10 @@ Reports counted: 8 (2026-10-14 to 2026-12-04).
 
 ## Overall
 
-- Diffs flagged: 27: 5 rule change, 19 noise, 3 unclear, 0 untriaged
-- Precision: 21% (5/24)
-- Rule changes caught by a report: 8; missed on diffed links: 7; recall: 53% (8/15)
-- Rule-change log entries by trigger: manual 10, external 1, report 6
+- Diffs flagged: 27: 7 rule change, 20 noise, 0 unclear, 0 untriaged
+- Precision: 26% (7/27)
+- Rule changes caught by a report: 10; missed on diffed links: 7; recall: 59% (10/17)
+- Rule-change log entries by trigger: manual 10, external 1, report 8
 
 ## By link
 
@@ -25,7 +25,7 @@ Diffed links, plus any link with a recorded rule change. Declared is the playboo
 | Albania | visaRegime | low | 0 | 0 | 0 | 0 | 0 | – | 1 | 1 | 0 | 50% (1/2) |
 | Armenia | visaFreeList | high | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | Armenia | bilateralList | medium | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
-| Belarus | europe | high | 1 | 0 | 0 | 1 | 0 | – | 0 | 1 | 0 | 0% (0/1) |
+| Belarus | europe | high | 1 | 1 | 0 | 0 | 0 | 100% (1/1) | 1 | 1 | 0 | 50% (1/2) |
 | Belarus | airport | medium | 0 | 0 | 0 | 0 | 0 | – | 0 | 1 | 0 | 0% (0/1) |
 | Belarus | bilateral | medium | 0 | 0 | 0 | 0 | 0 | – | 0 | 2 | 0 | 0% (0/2) |
 | Belarus | airportPdf | low | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
@@ -38,7 +38,7 @@ Diffed links, plus any link with a recorded rule change. Declared is the playboo
 | Ireland | ssvwp | none | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 1 | – |
 | Ireland | transitVisa | none | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 1 | – |
 | Ireland | statutoryInstrument | none | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 1 | – |
-| Ireland | amendmentSearchApi | high | 1 | 0 | 0 | 1 | 0 | – | 0 | 0 | 0 | – |
+| Ireland | amendmentSearchApi | high | 1 | 0 | 1 | 0 | 0 | 0% (0/1) | 0 | 0 | 0 | – |
 | Kosovo | visaExempt | high | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | Montenegro | index | medium | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | Montenegro | countryPages | medium | 7 | 1 | 6 | 0 | 0 | 14% (1/7) | 2 | 0 | 0 | 100% (2/2) |
@@ -48,7 +48,7 @@ Diffed links, plus any link with a recorded rule change. Declared is the playboo
 | Schengen | atvSpecific | low | 0 | 0 | 0 | 0 | 0 | – | 0 | 2 | 0 | 0% (0/2) |
 | Serbia | index | medium | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | Serbia | countryPages | medium | 1 | 0 | 1 | 0 | 0 | 0% (0/1) | 0 | 0 | 0 | – |
-| Turkiye | mfaVisaInfo | medium | 3 | 2 | 0 | 1 | 0 | 100% (2/2) | 2 | 0 | 0 | 100% (2/2) |
+| Turkiye | mfaVisaInfo | medium | 3 | 3 | 0 | 0 | 0 | 100% (3/3) | 3 | 0 | 0 | 100% (3/3) |
 | Turkiye | consularInfo | low | 1 | 0 | 1 | 0 | 0 | 0% (0/1) | 0 | 0 | 0 | – |
 | UK | appendixVisitor | high | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | UK | visaNationalList | high | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
@@ -59,7 +59,7 @@ Diffed links, plus any link with a recorded rule change. Declared is the playboo
 
 ## Noise by kind
 
-- not-modelled: 8
+- not-modelled: 9
 - contact-info: 4
 - other: 3
 - wording: 2

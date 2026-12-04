@@ -2,26 +2,29 @@ report: 2026-12-04
 items:
   - region: Ireland
     url: https://www.irishstatutebook.ie/solr/all_leg_title/select?q=immigration+act&wt=json&sort=year+desc&rows=20&omitHeader=true
-    verdict: unclear
+    verdict: no-rule-change
+    noise: not-modelled
     by: ai-assisted
     notes: >-
-      New order: "S.I. No. 541/2026 - Immigration Act 2004 (Visas) (Amendment)
-      (No. 3) Order 2026". Visas amendment orders move nationalities between
-      schedules. Settle by reading the order on irishstatutebook.ie
-      (2026/en/si/0541.html).
+      S.I. No. 541/2026 (read by the maintainer) only extends the Short Stay
+      Visa Waiver Programme: "the substitution of 31 December 2026 for 31
+      October 2026", in operation from 29 October 2026. ireland.ts models the
+      SSVWP as a note with no end date, so nothing changes; it now lapses on
+      31 December 2026 unless extended again.
   - region: Turkiye
     url: https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa
-    verdict: unclear
+    verdict: rule-change
+    ruleChange: 19
     by: ai-assisted
     notes: >-
       Montenegro: "Ordinary passport holders are required to obtain visa to
-      enter into Türkiye as of 7 December 2026" (was exempt up to 90 days
-      within 6 months). turkiye.ts ME is visa-free. Settle on the live page.
+      enter into Türkiye as of 7 December 2026". Confirmed on the live page.
   - region: Belarus
     url: https://mfa.gov.by/en/visa/freemove/europe/
-    verdict: unclear
+    verdict: rule-change
+    ruleChange: 20
     by: ai-assisted
     notes: >-
-      The any-border regime for the 38 European nationalities now runs "until
-      December 31, 2027 inclusive" (was 2026). belarus.ts ends the window on
-      2026-12-31; a renewal appends a new window. Settle on the live page.
+      "Travellers may make use of this visa-free regime an unlimited number of
+      times until December 31, 2027 inclusive" (was 2026). Confirmed on the
+      live page.

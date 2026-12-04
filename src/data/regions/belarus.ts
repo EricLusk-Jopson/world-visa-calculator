@@ -16,7 +16,8 @@
  *    times, for up to 30 days per visit (90 for Poland, Latvia, Lithuania).
  *    The source states this can be used repeatedly "up to and including
  *    31 December 2026" — modeled as a `TemporalWindow` with `validUntil:
- *    '2026-12-31'` and no `validFrom` (in effect since before this data was
+ *    '2026-12-31'` and no `validFrom`; extended in Dec 2026 to "December 31,
+ *    2027 inclusive", appended as a second window (rule change 20) (in effect since before this data was
  *    written; see TemporalWindow's own doc comment on why an unstated start
  *    is never backfilled with today's date). This is the FIRST region file in
  *    this codebase where a temporal-window entitlement is followed by a
@@ -82,7 +83,7 @@
  * - Belarus's own member state (BY) is encoded as free_movement — a
  *   Belarusian national needs no visa to enter Belarus.
  *
- * Last verified: 2026-10-23
+ * Last verified: 2026-12-04
  */
 
 import type {
@@ -142,7 +143,7 @@ function airportOnly(extraNotes: RuleNote[] = []): EntitledRule {
 /**
  * European any-border override — visa-free through any border crossing
  * point, `days` per visit (30 or 90), usable multiple times, through
- * 2026-12-31. Falls back to the airport-only rule automatically once the
+ * 2027-12-31 (two windows: to 2026-12-31, then extended to 2027-12-31). Falls back to the airport-only rule automatically once the
  * window lapses (see file header for why this ordering is load-bearing).
  *
  * The source caps this scheme at 90 days per calendar year in total ("The
@@ -164,16 +165,24 @@ function europeOverride(days: 30 | 90, extraNotes: RuleNote[] = []): EntitledRul
     access: 'entitled',
     entitlements: [
       {
-        temporalWindows: [{
-          validUntil: '2026-12-31',
-          description: 'Visa-free entry through any border crossing point',
-          source: BelarusSources.europe,
-        }],
+        temporalWindows: [
+          {
+            validUntil: '2026-12-31',
+            description: 'Visa-free entry through any border crossing point',
+            source: BelarusSources.europe,
+          },
+          // Extended a year (rule change 20); appended, never edited.
+          {
+            validUntil: '2027-12-31',
+            description: 'Visa-free entry through any border crossing point',
+            source: BelarusSources.europe,
+          },
+        ],
         limits: [{ type: 'per_visit', value: days, unit: 'days' }, BY_CALENDAR_90],
         source: BelarusSources.europe,
         notes: [
           {
-            text: `Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to ${days} days each, through 31 December 2026. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus.`,
+            text: `Visa-free entry through any Belarusian border crossing point (not limited to the airports used by other nationalities), usable multiple times, for stays of up to ${days} days each, through 31 December 2027. This does not raise the combined 90-day-per-calendar-year cap on total time spent in Belarus.`,
             source: BelarusSources.europe,
           },
           ...extraNotes,
@@ -253,8 +262,8 @@ export const BELARUS: RegionDefinition = {
     entryCountsAsDay: true,
     exitCountsAsDay: true,
   },
-  lastVerified: '2026-10-23',
-  lastChanged: '2026-10-23',
+  lastVerified: '2026-12-04',
+  lastChanged: '2026-12-04',
   sourceUrl: BelarusSources.general.parent.url,
   defaultRule: VISA_REQUIRED,
   passportRules: {
@@ -262,7 +271,7 @@ export const BELARUS: RegionDefinition = {
     // ── Belarusian citizens ─────────────────────────────────────────────────
     'BY': FREE_MOVEMENT,
 
-    // ── European any-border override — temporal window through 2026-12-31 ────
+    // ── European any-border override — temporal windows through 2027-12-31 ────
     // (falls back automatically to the airport-only rule below once the window
     // lapses — see europeOverride() and the file header)
 

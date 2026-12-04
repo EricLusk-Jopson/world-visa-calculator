@@ -266,6 +266,12 @@ Note 2 says that for Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and Peru
 the UK ETA doesn't count; only a UK visa issued before 1 February 2024 does.
 That's modelled as a second note on those six (rule-change 11).
 
+**End date:** S.I. No. 541/2026 (the (No. 3) Order 2026, in operation 29
+October 2026) extended the programme to **31 December 2026**. The app
+models the SSVWP as a note with no end date. If no further extension Order
+appears in the statute-book search by then, the programme lapses: remove the
+SSVWP notes as a rule change.
+
 **Real change vs noise:** not diffed.
 
 **Human work:** a periodic look, the most important of the INIS pages.

@@ -451,7 +451,7 @@ export const TurkiyeSources = {
       type: "parent",
       checkDiff: true,
     },
-    dateChecked: "2026-11-23",
+    dateChecked: "2026-12-04",
   } satisfies SourceDoc,
 
   /**
@@ -7348,7 +7348,7 @@ export const BelarusSources = {
       checkDiff: true,
     },
     parent: belarusFreeMove,
-    dateChecked: "2026-10-23",
+    dateChecked: "2026-12-04",
   } satisfies SourceDoc,
 
   /**
@@ -7370,7 +7370,7 @@ export const BelarusSources = {
       },
     },
     parent: belarusFreeMove,
-    dateChecked: "2026-10-23",
+    dateChecked: "2026-12-04",
   } satisfies SourceDoc,
 
   /**
