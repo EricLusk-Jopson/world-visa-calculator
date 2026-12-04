@@ -1,6 +1,6 @@
 ---
 region: Ireland
-lastReviewed: 2026-10-23
+lastReviewed: 2026-12-04
 links:
   - id: visaNationalityList
     url: https://www.irishimmigration.ie/visa-non-visa-required-nationalities/
@@ -126,6 +126,11 @@ separate amendment Order, and the INIS nationality table follows those Orders.
 for new amendment Orders. Every irishimmigration.ie page is link-checked
 only. Ireland is the region with the most manual work; plan a short check
 each cycle.
+
+**Since 2026-12-04:** irishimmigration.ie answers the pipeline with a
+Cloudflare 403, so all its links report 🚫 blocked. Nothing was diffed there
+anyway, so no check is lost, but a moved or broken page there can no longer
+be spotted by the pipeline; open them during the by-hand check.
 
 ## Provenance
 

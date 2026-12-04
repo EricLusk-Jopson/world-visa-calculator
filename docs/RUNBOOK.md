@@ -84,8 +84,9 @@ that opens a two-week period.
    **Expected every run, not news:**
    - 🚫 **blocked:** the two Albania pages (Incapsula; some runs get
      through), `gov.cy/en/information/visas/` (Cyprus), and the EUR-Lex
-     pages (HTTP 202 challenge since 2026-10-20; their Cellar copies still
-     load);
+     pages (HTTP 202 challenge since 2026-10-20, on and off; their Cellar
+     copies still load), and the irishimmigration.ie pages (Cloudflare 403
+     since 2026-12-04; link-checked only anyway);
    - ⚠️ **fetch errors:** the two Albania pages.
 
    Anything else blocked or erroring is new.
