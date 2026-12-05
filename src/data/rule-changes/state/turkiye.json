@@ -1958,11 +1958,23 @@
                 "$source": "Turkiye.mfaVisaInfo"
               },
               "text": "Türkiye’s MFA describes this exemption as \"90 days within 180 days from the first entry date\" (some entries say \"within six months\"). Article 11(1) of Law No. 6458 caps every visa exemption at 90 days in any 180 days, so this is treated as the standard 90/180 rolling window. A reset-on-first-entry mechanic is not applied unless a specific bilateral treaty confirms it."
+            },
+            {
+              "source": {
+                "$source": "Turkiye.mfaVisaInfo"
+              },
+              "text": "Ordinary passport holders need a visa to enter Türkiye from 7 December 2026. Official passport holders remain visa-free for up to 90 days within any 180-day period."
             }
           ],
           "source": {
             "$source": "Turkiye.mfaVisaInfo"
-          }
+          },
+          "temporalWindows": [
+            {
+              "description": "Visa-free entry",
+              "validUntil": "2026-12-06"
+            }
+          ]
         }
       ]
     },

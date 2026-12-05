@@ -49,7 +49,7 @@
  *
  * All source URLs are in TurkiyeSources (@/data/sources).
  *
- * Last verified: 2026-11-23
+ * Last verified: 2026-12-04
  */
 
 import type {
@@ -191,6 +191,23 @@ function entitled90FromEntryPhrasing(entitlementNotes?: RuleNote[]): EntitledRul
   ]);
 }
 
+/**
+ * A visa-free rule that a dated visa requirement replaces: the entitlement
+ * applies to entries up to `lastDay`, and later entries fall through to
+ * visa_required (Montenegro, from 7 December 2026).
+ */
+function endsBeforeVisaRequirement(rule: EntitledRule, lastDay: string, note: string): EntitledRule {
+  const [first, ...rest] = rule.entitlements;
+  return {
+    ...rule,
+    entitlements: [{
+      ...first,
+      temporalWindows: [{ validUntil: lastDay, description: 'Visa-free entry' }],
+      notes: [...(first.notes ?? []), { text: note, source: TurkiyeSources.mfaVisaInfo }],
+    }, ...rest],
+  };
+}
+
 /** Unconditional e-Visa, 90 days, multiple entry. Tourism/commerce only. */
 function entitledEVisa90(
   entitlementNotes?: RuleNote[],
@@ -273,8 +290,8 @@ export const TURKIYE: RegionDefinition = {
     }],
   },
 
-  lastVerified: '2026-11-23',
-  lastChanged: '2026-11-23',
+  lastVerified: '2026-12-04',
+  lastChanged: '2026-12-04',
   sourceUrl: TurkiyeSources.mfaVisaInfo.direct.url,
   defaultRule: VISA_REQUIRED,
 
@@ -389,7 +406,7 @@ export const TURKIYE: RegionDefinition = {
     'JO': entitled90FromEntryPhrasing([{ text: 'Touristic purposes and transit only.', source: TurkiyeSources.mfaVisaInfo }]),
     'XK': entitled90FromEntryPhrasing([{ text: 'Touristic purposes and transit only.', source: TurkiyeSources.mfaVisaInfo }]),
     'LB': entitled90FromEntryPhrasing([{ text: 'Touristic purposes and transit only.', source: TurkiyeSources.mfaVisaInfo }]),
-    'ME': entitled90FromEntryPhrasing(),
+    'ME': endsBeforeVisaRequirement(entitled90FromEntryPhrasing(), '2026-12-06', 'Ordinary passport holders need a visa to enter Türkiye from 7 December 2026. Official passport holders remain visa-free for up to 90 days within any 180-day period.'), // Montenegro (rule change 19)
     'PY': entitled90FromEntryPhrasing(),
     // QA and RS extend the exemption to official/diplomatic passports, which is
     // also the category most likely (though unconfirmed) to carry a bilateral

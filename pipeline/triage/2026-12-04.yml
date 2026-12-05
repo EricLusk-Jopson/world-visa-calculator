@@ -1,0 +1,30 @@
+report: 2026-12-04
+items:
+  - region: Ireland
+    url: https://www.irishstatutebook.ie/solr/all_leg_title/select?q=immigration+act&wt=json&sort=year+desc&rows=20&omitHeader=true
+    verdict: no-rule-change
+    noise: not-modelled
+    by: ai-assisted
+    notes: >-
+      S.I. No. 541/2026 (read by the maintainer) only extends the Short Stay
+      Visa Waiver Programme: "the substitution of 31 December 2026 for 31
+      October 2026", in operation from 29 October 2026. ireland.ts models the
+      SSVWP as a note with no end date, so nothing changes; it now lapses on
+      31 December 2026 unless extended again.
+  - region: Turkiye
+    url: https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa
+    verdict: rule-change
+    ruleChange: 19
+    by: ai-assisted
+    notes: >-
+      Montenegro: "Ordinary passport holders are required to obtain visa to
+      enter into Türkiye as of 7 December 2026". Confirmed on the live page.
+  - region: Belarus
+    url: https://mfa.gov.by/en/visa/freemove/europe/
+    verdict: rule-change
+    ruleChange: 20
+    by: ai-assisted
+    notes: >-
+      "Travellers may make use of this visa-free regime an unlimited number of
+      times until December 31, 2027 inclusive" (was 2026). Confirmed on the
+      live page.

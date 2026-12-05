@@ -29,3 +29,13 @@ describe('Türkiye — Bhutan, Solomon Islands, Vanuatu (rule change 16)', () =>
     expect(rule.notes?.some((n) => /15-day/.test(n.text))).toBe(false);
   });
 });
+
+describe('Türkiye — Montenegro (rule change 19)', () => {
+  it('is visa-free for entries up to 6 December 2026, then needs a visa', async () => {
+    const { selectEntitlement } = await import('@/features/calculator/utils/stayCalculator');
+    const rule = getTurkiyeRule('ME');
+    if (rule.access !== 'entitled') throw new Error('expected entitled');
+    expect(selectEntitlement(rule, '2026-12-06')).not.toBeNull();
+    expect(selectEntitlement(rule, '2026-12-07')).toBeNull();
+  });
+});
