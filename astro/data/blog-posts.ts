@@ -3,7 +3,7 @@
  *
  * Each post's page lives at astro/pages/blog/<slug>.astro. When you add a
  * post, add it here too (blog-posts.test.ts fails if a page has no entry, or
- * an entry has no page), pick its topic, and set `featured` if it belongs in
+ * an entry has no page), pick its topic, and set `featured` (its position) if it belongs in
  * "Start here" at the top of the index.
  */
 
@@ -27,8 +27,11 @@ export interface BlogPost {
   date: string;
   readMinutes: number;
   topic: BlogTopicId;
-  /** Shown in "Start here" at the top of the index (keep it to two or three). */
-  featured?: boolean;
+  /**
+   * Position in "Start here" at the top of the index (1 = first). Leave it
+   * out for posts that aren't featured; keep it to two or three posts.
+   */
+  featured?: number;
 }
 
 /** Topics in the order they appear on the index. */
@@ -64,7 +67,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-06-08",
     readMinutes: 10,
     topic: "rule-basics",
-    featured: true,
+    featured: 1,
   },
   {
     slug: "when-does-schengen-reset",
@@ -92,7 +95,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-03",
     readMinutes: 9,
     topic: "planning",
-    featured: true,
+    featured: 2,
   },
   {
     slug: "which-countries-use-the-90-180-rule",
@@ -102,7 +105,6 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-10-21",
     readMinutes: 7,
     topic: "planning",
-    featured: true,
   },
   {
     slug: "why-the-schengen-shuffle-comes-up-a-day-short",
@@ -132,6 +134,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-19",
     readMinutes: 8,
     topic: "accuracy",
+    featured: 3,
   },
   {
     slug: "can-you-trust-ai-chatbots-with-schengen-math",

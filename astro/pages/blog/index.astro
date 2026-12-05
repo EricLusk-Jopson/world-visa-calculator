@@ -26,7 +26,9 @@ import {
 } from "../../data/blog-posts";
 
 const topicLabel = Object.fromEntries(BLOG_TOPICS.map((t) => [t.id, t.label]));
-const featured = BLOG_POSTS.filter((p) => p.featured).sort(byNewest);
+const featured = BLOG_POSTS.filter((p) => p.featured).sort(
+  (a, b) => (a.featured ?? 0) - (b.featured ?? 0),
+);
 const sections = BLOG_TOPICS.map((topic) => ({
   ...topic,
   posts: BLOG_POSTS.filter((p) => p.topic === topic.id).sort(byNewest),
