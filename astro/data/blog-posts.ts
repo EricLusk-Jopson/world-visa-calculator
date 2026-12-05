@@ -111,7 +111,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "90 Days In, 90 Days Out: Why the Schengen Shuffle Comes Up a Day Short",
     excerpt:
       "If the country you wait in also runs a 90/180 rule, the border day counts in both places and leaves you one day short. Covering it takes a short trip to a third country.",
-    date: "2026-10-22",
+    date: "2026-12-02",
     readMinutes: 7,
     topic: "planning",
   },
