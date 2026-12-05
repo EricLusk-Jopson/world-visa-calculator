@@ -55,10 +55,10 @@ import Footer from "../../components/Footer.astro";
         detail with a big legal implication.
       </p>
 
-      <p>
-        If the non-Schengen country you choose to wait in has its own
+      <p class="callout">
+        <strong>If the non-Schengen country you choose to wait in has its own
         90/180 limit, then you must also plan to visit some other, third
-        country before returning to the Schengen Area.
+        country before returning to the Schengen Area.</strong>
       </p>
 
       <p>
@@ -459,6 +459,19 @@ import Footer from "../../components/Footer.astro";
     line-height: 1.8;
     color: #3d4f65;
     margin: 0 0 1.25em;
+  }
+
+  .article__body p.callout {
+    background: #eef1ea;
+    border-left: 3px solid #00b96b;
+    border-radius: 0 8px 8px 0;
+    padding: 14px 18px;
+    margin: 1.75rem 0;
+  }
+
+  .article__body p.callout strong {
+    color: #0c1e3c;
+    font-weight: 600;
   }
 
   .article__body h2 {
