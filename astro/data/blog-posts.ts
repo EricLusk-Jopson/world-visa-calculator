@@ -65,7 +65,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "when-does-schengen-reset",
     title: "When Does Your Schengen Allowance Reset?",
     excerpt:
-      "The rule isn't a reset, it's a rolling window. Here's what that actually means for when you can go back.",
+      "Your Schengen days come back one at a time as they age out of a rolling window. What that means for when you can go back, and the one date that's always safe.",
     date: "2026-09-09",
     readMinutes: 5,
     topic: "rule-basics",
@@ -74,7 +74,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "does-your-entry-day-count-as-a-schengen-day",
     title: "Does Your Entry Day Count as a Schengen Day? Yes, yes it does.",
     excerpt:
-      "Both your entry day and your exit day count as full Schengen days, regardless of what time you cross the border. Here's what that means for your allowance.",
+      "Both your entry day and your exit day count as full Schengen days, regardless of what time you cross the border. How that adds up across trips, and how the timing of a crossing changes your count.",
     date: "2026-04-21",
     readMinutes: 3,
     topic: "rule-basics",
@@ -83,7 +83,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "schengen-overstay-consequences",
     title: "What Actually Happens If You Overstay Your Schengen Allowance",
     excerpt:
-      "A one-day overstay and a one-month overstay are not treated the same. Here's what the rules allow, what the EES records, and what to do if you've miscounted.",
+      "A one-day overstay and a one-month overstay are treated differently. The penalties by country, what the EES records, and what to do if you've miscounted.",
     date: "2026-11-03",
     readMinutes: 9,
     topic: "planning",
@@ -93,7 +93,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "which-countries-use-the-90-180-rule",
     title: "Which Countries Use the 90/180 Rule? (It's Not Just Schengen)",
     excerpt:
-      "Leaving the Schengen Area stops your Schengen clock, but the country you go to may start one of its own. Here's which European countries run a separate 90/180 counter.",
+      "Leaving the Schengen Area stops your Schengen clock, but the country you go to may start one of its own. The European countries that run a separate 90/180 counter, and the ones that don't.",
     date: "2026-10-21",
     readMinutes: 7,
     topic: "planning",
@@ -104,7 +104,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "How to Track Schengen Days When You and Your Partner Have Different Dates of Travel",
     excerpt:
-      "Most Schengen calculators assume one traveler. Here's how to track two people with different entry and exit dates, and why it matters more than you think.",
+      "Most Schengen calculators assume one traveler. How to track two people with different entry and exit dates, from a couple who spent 20 months doing it.",
     date: "2026-08-26",
     readMinutes: 8,
     topic: "planning",
@@ -112,9 +112,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "ees-says-your-trip-is-not-ok",
     title:
-      "EES Says Your Trip Is NOT OK. You Disagree. Here's How to Find Out Who's Right.",
+      "EES Says Your Trip Is NOT OK? How to Find Out Who's Right",
     excerpt:
-      "The EU's official stay check can be wrong. Here's how to work out whose count is off, what proof to gather, and how to get your EES record corrected.",
+      "The EU's official stay check can be wrong. Work out whose count is off, gather proof, and get your EES record corrected.",
     date: "2026-11-19",
     readMinutes: 8,
     topic: "accuracy",
@@ -132,7 +132,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-we-source-and-verify-visa-data",
     title: "How We Source and Verify Our Visa Data",
     excerpt:
-      "Every stay-limit rule traces back to a specific government regulation. Here's how we source it, verify it, and watch for regime changes.",
+      "Every stay-limit rule traces back to a specific government regulation. Where our data comes from, how often we check it, and how we handle rule changes.",
     date: "2026-09-10",
     readMinutes: 4,
     topic: "accuracy",
@@ -142,7 +142,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Why Schengen Calculators Give Different Results And How to Know Which One Is Right",
     excerpt:
-      "Different calculators, different answers. Here's why Schengen tools disagree, what algorithmic choices cause the gaps, and which source to trust when results conflict.",
+      "Two Schengen calculators can give the same dates different answers. Why tools disagree, how to test one, and which result to trust.",
     date: "2026-04-07",
     readMinutes: 5,
     topic: "accuracy",

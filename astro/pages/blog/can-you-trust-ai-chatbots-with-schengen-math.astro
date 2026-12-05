@@ -84,22 +84,23 @@ const cells = (id: string) => {
     <div class="article__body">
 
       <p>
-        During the initial development of EuroVisaCalculator, we found AI chatbots could not be relied upon for rolling window math. 
-        This is one of the main reasons why EuroVisaCalculator is AI-free: 
-        too often Claude or ChatGPT would provide the wrong answer to a simple question.
+        During the initial development of EuroVisaCalculator, we found AI chatbots could not be relied upon for rolling window math,
+        which is part of why EuroVisaCalculator is AI-free. 
+        Too often Claude or ChatGPT would provide the wrong answer to a simple question, 
+        let alone one involving a complicated itinerary. 
       </p>
       <p>
-        The state of AI tooling, however, has improved greatly since our initial development, 
-        so on October 1st, 2026 we revisited chatbots to see if they'd improved. 
+        AI tools have changed a lot since then, so on October 1st, 2026 we
+        tested them again.
         In this experiment, we asked the free versions of Claude, ChatGPT, and Gemini 20 real
-        questions about the Schengen 90/180 rule, then confirmed each answer against the official 
+        questions about the Schengen 90/180 rule, then confirmed each answer against the official
         EU calculator and EuroVisaCalculator, both of which use a purely mathematical calculation.
       </p>
 
       <nav class="article__toc" aria-label="Table of contents">
         <p class="article__toc-title">On this page</p>
         <ol>
-          <li><a href="#results">The short answer</a></li>
+          <li><a href="#results">Results</a></li>
           <li><a href="#why-this-happens">Why a wrong answer is easy to believe</a></li>
           <li><a href="#methodology">How we tested</a></li>
           <li><a href="#scenarios">The travelers</a></li>
@@ -112,11 +113,11 @@ const cells = (id: string) => {
         </ol>
       </nav>
 
-      <h2 id="results">The short answer</h2>
+      <h2 id="results">Results</h2>
 
       <p>
-        Based on these companies' current free tiers, it depends entirely on the chatbot. 
-        Claude got all 20 right. 
+        On the current free tiers, it depends on the chatbot.
+        Claude got all 20 right.
         ChatGPT and Gemini got 21 of their 40 answers wrong or only partly right.
       </p>
 
@@ -147,16 +148,15 @@ const cells = (id: string) => {
       <h2 id="why-this-happens">Why a wrong answer is easy to believe</h2>
 
       <p>
-        The biggest problem with AI chatbots is that their wrong answers are just as confident and well written as the
+        A chatbot's wrong answers are as confident and well written as its
         right ones, often with plausible explanations. Checking one means
-        redoing the math yourself: counting both entry and exit days, and
-        tracking a <a href="/blog/the-schengen-90-180-rolling-window">rolling 180-day window</a>. That's the work
-        you asked the chatbot to do, so most people won't check.
+        redoing the math yourself, counting both entry and exit days and
+        tracking a <a href="/blog/the-schengen-90-180-rolling-window">rolling 180-day window</a>, which is the work
+        you asked the chatbot to do. Most people won't check.
       </p>
 
       <p>
-        When calculating overstay limits, there are two possible types of mistake: cautious and dangerous.
-        In this experiment, the mistakes on display went both ways. Some wrong answers advised travelers to wait up to three
+        The mistakes went both ways. Some wrong answers advised travelers to wait up to three
         months longer than necessary before traveling. Others allowed an overstay: Gemini
         told Anna she could stay until July 31, seven weeks past her real
         limit of June 11. An overstay can{" "}
@@ -218,7 +218,7 @@ const cells = (id: string) => {
       <h2 id="q1">Question 1: When can I return for a full 90 days?</h2>
 
       <p>
-        The most common question after a trip. The usual mistake is waiting
+        People often ask this after a trip. The usual mistake is waiting
         for the old trip to clear the 180-day window completely.
       </p>
 
@@ -645,7 +645,7 @@ They want to take a 14-day trip together in 2026. What is the earliest date they
       <h2 id="why-evc">If it's always right, then why not use Claude?</h2>
 
       <p>
-        Ultimately, even a correct chatbot answer is a paragraph in one person's chat. 
+        Even a correct chatbot answer is a paragraph in one person's chat.
         Over time it gets lost and you can't share it with your travel group, see everyone's days side
         by side, or update it when plans change. Meanwhile, the official EU calculator
         is always accurate, but it handles one traveler at a time,
@@ -657,15 +657,14 @@ They want to take a 14-day trip together in 2026. What is the earliest date they
       </p>
 
       <p>
-        By comparison, <a href="/app">EuroVisaCalculator</a> is built to be shared, supports the entire continent, and is meant for multiple travelers.
+        We built <a href="/app">EuroVisaCalculator</a> to fill those gaps.
+        Your trips are saved in the link, so anyone you send it to sees the
+        same itinerary, with no account needed. It shows
+        <a href="/blog/schengen-calculator-couples">everyone's days side by side</a>,
+        and the timeline shows each counted day so you can check the result.
+        It covers nearly all European countries and territories, including the UK and
+        Ireland.
       </p>
-
-      <ul>
-        <li><strong>One shared plan.</strong> Your trips are saved in the link, so anyone you send it to sees the same itinerary. No account needed.</li>
-        <li><strong>Every traveler at once.</strong> <a href="/blog/schengen-calculator-couples">See everyone's days side by side.</a></li>
-        <li><strong>Every day visible.</strong> The timeline shows each counted day, so you can check the result.</li>
-        <li><strong>Beyond Schengen.</strong> 47 European countries and territories, including the UK and Ireland.</li>
-      </ul>
 
       <p><a href="/app">Try EuroVisaCalculator with your own dates</a>.</p>
 
