@@ -3,9 +3,17 @@
  * Blog index — /blog
  *
  * Pure static Astro page: zero client JavaScript, rendered to plain HTML at
- * build time. Posts come from astro/data/blog-posts.ts: a "Start here" row
- * of featured posts, jump links to each topic, then the posts grouped by
- * topic (newest first within each).
+ * build time. Posts come from astro/data/blog-posts.ts.
+ *
+ * One set of markup, three layouts (design: "EuroVisaCalculator Blog Index
+ * Redesign" canvas):
+ * - Desktop (≥ 1024px): "Start here" cards, then the topics side by side as
+ *   columns of light cards (title and date only).
+ * - Tablet (640–1023px): a left-hand legend (topic links with counts and a
+ *   numbered "Start here" list) beside the topics, each a separate block of
+ *   full cards with excerpts.
+ * - Phone (< 640px): topic chips that scroll sideways, "Start here" cards,
+ *   then the topics stacked as blocks of light cards.
  */
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import LandingNav from "../../components/LandingNav.astro";
@@ -34,66 +42,90 @@ const sections = BLOG_TOPICS.map((topic) => ({
 
   <main class="blog">
     <div class="blog__inner">
-      <p class="blog__tag">Blog</p>
-      <h1 class="blog__title">Schengen guides &amp; travel tips</h1>
-      <p class="blog__sub">
-        Articles on the 90/180-day rule, planning long-term travel, and staying
-        compliant.
-      </p>
+      <header class="blog__head">
+        <p class="blog__tag">Blog</p>
+        <h1 class="blog__title">Schengen guides &amp; travel tips</h1>
+        <p class="blog__sub">
+          Articles on the 90/180-day rule, planning long-term travel, and
+          staying compliant.
+        </p>
+      </header>
 
-      <nav class="topic-nav" aria-label="Browse by topic">
-        <span class="topic-nav__label">Browse by topic</span>
-        <ul class="topic-nav__list">
-          {sections.map((s) => (
-            <li>
-              <a href={`#${s.id}`} class="topic-nav__chip">
-                {s.label}
-                <span class="topic-nav__count">{s.posts.length}</span>
+      <div class="blog__layout">
+        <aside class="legend">
+          <nav class="legend__topics" aria-labelledby="legend-topics">
+            <h2 id="legend-topics" class="legend__label">Topics</h2>
+            <ul class="legend__list">
+              {sections.map((s) => (
+                <li>
+                  <a href={`#${s.id}`} class="legend__link">
+                    <span class="legend__full">{s.label}</span>
+                    <span class="legend__short">{s.shortLabel}</span>
+                    <span class="legend__count">{s.posts.length}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <nav class="legend__start" aria-labelledby="legend-start">
+            <h2 id="legend-start" class="legend__label">Start here</h2>
+            <ol class="legend__featured">
+              {featured.map((post) => (
+                <li>
+                  <a href={`/blog/${post.slug}`}>{post.title}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </aside>
+
+        <section class="featured" aria-labelledby="start-here">
+          <h2 id="start-here" class="featured__label">Start here</h2>
+          <div class="featured__grid">
+            {featured.map((post) => (
+              <a href={`/blog/${post.slug}`} class="feature-card">
+                <span class="feature-card__topic">{topicLabel[post.topic]}</span>
+                <span class="feature-card__title">{post.title}</span>
+                <span class="feature-card__excerpt">{post.excerpt}</span>
+                <span class="feature-card__meta">
+                  <time datetime={post.date}>{formatPostDate(post.date)}</time>
+                  {" · "}{post.readMinutes} min read
+                </span>
               </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
+            ))}
+          </div>
+        </section>
 
-      <section class="featured" aria-labelledby="start-here">
-        <h2 id="start-here" class="section__title">Start here</h2>
-        <div class="featured__grid">
-          {featured.map((post) => (
-            <a href={`/blog/${post.slug}`} class="post-card post-card--featured">
-              <p class="post-card__tag">{topicLabel[post.topic]}</p>
-              <h3 class="post-card__title">{post.title}</h3>
-              <p class="post-card__excerpt">{post.excerpt}</p>
-              <span class="post-card__read">Read article →</span>
-            </a>
+        <div class="topics">
+          {sections.map((s) => (
+            <section id={s.id} class="topic" aria-labelledby={`${s.id}-title`}>
+              <div class="topic__head">
+                <h2 id={`${s.id}-title`} class="topic__title">{s.label}</h2>
+                <p class="topic__blurb">{s.blurb}</p>
+              </div>
+              <ol class="topic__posts">
+                {s.posts.map((post) => (
+                  <li>
+                    <a href={`/blog/${post.slug}`} class="post-card">
+                      <h3 class="post-card__title">{post.title}</h3>
+                      <p class="post-card__excerpt">{post.excerpt}</p>
+                      <p class="post-card__meta">
+                        <time datetime={post.date}>{formatPostDate(post.date)}</time>
+                        {" · "}{post.readMinutes} min read
+                      </p>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </section>
           ))}
         </div>
-      </section>
+      </div>
 
-      {sections.map((s) => (
-        <section id={s.id} class="topic" aria-labelledby={`${s.id}-title`}>
-          <div class="topic__head">
-            <h2 id={`${s.id}-title`} class="section__title">{s.label}</h2>
-            <p class="topic__blurb">{s.blurb}</p>
-          </div>
-          <ul class="post-list">
-            {s.posts.map((post) => (
-              <li>
-                <a href={`/blog/${post.slug}`} class="post-row">
-                  <h3 class="post-row__title">{post.title}</h3>
-                  <p class="post-row__excerpt">{post.excerpt}</p>
-                  <p class="post-row__meta">
-                    <time datetime={post.date}>{formatPostDate(post.date)}</time>
-                    {" · "}{post.readMinutes} min read
-                  </p>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <a href="#top" class="topic__top">Back to top ↑</a>
-        </section>
-      ))}
-
-      <a href="/app" class="blog__cta">Open the calculator →</a>
+      <div class="blog__cta-wrap">
+        <a href="/app" class="blog__cta">Open the calculator →</a>
+      </div>
     </div>
   </main>
 
@@ -101,285 +133,492 @@ const sections = BLOG_TOPICS.map((topic) => ({
 </BaseLayout>
 
 <style>
+  /* ── Shared ───────────────────────────────────────── */
   .blog {
     min-height: 100vh;
     background: var(--color-off-white);
-    padding: 128px 24px 96px;
+    padding: 128px 32px 96px;
+    font-family: var(--font-body);
+    color: #0c1e3c;
   }
 
   .blog__inner {
-    max-width: 720px;
+    max-width: 1120px;
     margin: 0 auto;
   }
 
+  .blog a {
+    text-decoration: none;
+    color: #0c1e3c;
+  }
+
+  .blog__head {
+    max-width: 640px;
+    margin: 0 0 56px;
+  }
+
   .blog__tag {
-    font-family: var(--font-body);
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: #00b96b;
+    color: #00714a;
     margin: 0 0 12px;
   }
 
   .blog__title {
     font-family: var(--font-display);
-    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-size: clamp(1.875rem, 4vw, 2.5rem);
     font-weight: 400;
     line-height: 1.15;
-    color: #0c1e3c;
-    margin: 0 0 16px;
     letter-spacing: -0.02em;
+    margin: 0 0 14px;
   }
 
   .blog__sub {
-    font-family: var(--font-body);
     font-size: 1rem;
-    color: #5a6a82;
     line-height: 1.7;
-    margin: 0 0 48px;
-  }
-
-  /* ── Topic jump links ─────────────────────────────── */
-  .topic-nav {
-    margin: 0 0 48px;
-  }
-
-  .topic-nav__label {
-    display: block;
-    font-family: var(--font-body);
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #5a6a82;
-    margin: 0 0 12px;
-  }
-
-  .topic-nav__list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    list-style: none;
-    padding: 0;
+    color: #4a5970;
     margin: 0;
   }
 
-  .topic-nav__chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 14px;
-    border: 1px solid #e0dbd3;
-    border-radius: 999px;
-    background: #fff;
-    font-family: var(--font-body);
-    font-size: 0.875rem;
+  /* Small uppercase labels: "Start here", "Topics" */
+  .featured__label,
+  .legend__label {
+    font-size: 0.8rem;
     font-weight: 600;
-    color: #0c1e3c;
-    text-decoration: none;
-    transition: border-color 0.18s, background 0.18s;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #4a5970;
+    margin: 0 0 16px;
   }
 
-  .topic-nav__chip:hover {
-    border-color: #00b96b;
-    background: #f2fbf7;
+  /* ── Start here cards ─────────────────────────────── */
+  .featured {
+    margin: 0 0 72px;
   }
 
-  .topic-nav__count {
-    min-width: 20px;
-    padding: 1px 6px;
-    border-radius: 999px;
-    background: #eef1f5;
+  .featured__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .feature-card {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    padding: 26px 28px 24px;
+    background: #fff;
+    border: 1px solid #e0dbd3;
+    border-radius: 14px;
+    transition: border-color 0.18s;
+  }
+
+  .feature-card:hover {
+    border-color: #b9b4ab;
+  }
+
+  .feature-card__topic {
     font-size: 0.75rem;
-    color: #5a6a82;
-    text-align: center;
+    font-weight: 600;
+    color: #00714a;
+    margin-bottom: 12px;
   }
 
-  /* ── Section headings ─────────────────────────────── */
-  .section__title {
+  .feature-card__title {
     font-family: var(--font-display);
-    font-size: 1.5rem;
-    font-weight: 400;
-    color: #0c1e3c;
-    line-height: 1.25;
+    font-size: 1.3rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin-bottom: 12px;
+  }
+
+  .feature-card__excerpt {
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: #4a5970;
+    margin-bottom: 20px;
+  }
+
+  .feature-card__meta {
+    margin-top: auto;
+    font-size: 0.8rem;
+    color: #5f6b7f;
+  }
+
+  /* ── Topics and their post cards ──────────────────── */
+  .topic__title {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 500;
     letter-spacing: -0.01em;
     margin: 0 0 6px;
   }
 
-  /* ── Start here (featured) ────────────────────────── */
-  .featured {
-    margin: 0 0 56px;
+  .topic__blurb {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #5f6b7f;
+    margin: 0;
   }
 
-  .featured .section__title {
-    margin-bottom: 16px;
+  .topic__head {
+    margin-bottom: 22px;
   }
 
-  .featured__grid {
-    display: grid;
-    gap: 16px;
+  .topic__posts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
   }
 
   .post-card {
-    display: flex;
-    flex-direction: column;
-    padding: 28px 32px;
-    border: 1px solid #e0dbd3;
-    border-radius: 14px;
-    text-decoration: none;
+    display: block;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
     background: #fff;
-    transition: box-shadow 0.18s, border-color 0.18s, transform 0.18s;
-  }
-
-  .post-card--featured {
-    border-left: 4px solid #00b96b;
+    border: 1px solid #efebe4;
+    border-radius: 10px;
+    transition: border-color 0.18s;
   }
 
   .post-card:hover {
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
-    border-color: #c8c4bc;
-    border-left-color: #00b96b;
-    transform: translateY(-1px);
-  }
-
-  .post-card__tag {
-    font-family: var(--font-body);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
-    color: #00b96b;
-    margin: 0 0 10px;
+    border-color: #d6d1c8;
   }
 
   .post-card__title {
     font-family: var(--font-display);
-    font-size: 1.2rem;
+    font-size: 1.03rem;
     font-weight: 400;
-    color: #0c1e3c;
-    line-height: 1.35;
-    margin: 0 0 12px;
-    letter-spacing: -0.01em;
+    line-height: 1.4;
+    margin: 0 0 4px;
   }
 
-  .post-card__excerpt {
-    font-family: var(--font-body);
-    font-size: 0.9rem;
-    line-height: 1.7;
-    color: #5a6a82;
-    margin: 0 0 18px;
-  }
-
-  .post-card__read {
-    margin-top: auto;
-    font-family: var(--font-body);
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: #0c1e3c;
-  }
-
-  /* ── Topic sections ───────────────────────────────── */
-  .topic {
-    margin: 0 0 48px;
-    scroll-margin-top: 96px;
-  }
-
-  .topic__head {
-    padding-bottom: 14px;
-    border-bottom: 1px solid #e0dbd3;
-  }
-
-  .topic__blurb {
-    font-family: var(--font-body);
-    font-size: 0.9rem;
-    line-height: 1.6;
-    color: #5a6a82;
-    margin: 0;
-  }
-
-  .post-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 12px;
-  }
-
-  .post-list li {
-    border-bottom: 1px solid #e0dbd3;
-  }
-
-  .post-row {
-    display: block;
-    padding: 20px 4px;
-    text-decoration: none;
-  }
-
-  .post-row__title {
-    font-family: var(--font-display);
-    font-size: 1.1rem;
-    font-weight: 400;
-    color: #0c1e3c;
-    line-height: 1.35;
-    letter-spacing: -0.01em;
-    margin: 0 0 6px;
-    transition: color 0.18s;
-  }
-
-  .post-row:hover .post-row__title {
-    color: #00915a;
+  .post-card:hover .post-card__title {
+    color: #00714a;
     text-decoration: underline;
     text-underline-offset: 3px;
   }
 
-  .post-row__excerpt {
-    font-family: var(--font-body);
+  .post-card__excerpt {
+    display: none;
     font-size: 0.875rem;
     line-height: 1.65;
-    color: #5a6a82;
-    margin: 0 0 8px;
+    color: #4a5970;
+    margin: 0 0 12px;
   }
 
-  .post-row__meta {
-    font-family: var(--font-body);
+  .post-card__meta {
     font-size: 0.78rem;
-    color: #8592a6;
+    color: #5f6b7f;
     margin: 0;
   }
 
-  .topic__top {
-    font-family: var(--font-body);
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: #5a6a82;
-    text-decoration: none;
+  .topic {
+    scroll-margin-top: 96px;
   }
 
-  .topic__top:hover {
-    color: #0c1e3c;
-  }
-
-  @media (max-width: 600px) {
-    .post-card {
-      padding: 22px 20px;
-    }
-  }
-
-  .blog__cta {
+  /* ── Calculator button ────────────────────────────── */
+  .blog__cta-wrap {
     display: flex;
-    width: fit-content;
-    margin: 0 auto;
-    padding: 12px 28px;
-    background: #00b96b;
+    justify-content: center;
+    margin-top: 80px;
+  }
+
+  .blog .blog__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 440px;
+    min-height: 52px;
+    padding: 0 26px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background: #00714a;
     color: #fff;
-    border-radius: 10px;
-    font-family: var(--font-body);
     font-weight: 600;
-    font-size: 0.95rem;
-    text-decoration: none;
+    font-size: 1rem;
     transition: background 0.18s;
   }
 
-  .blog__cta:hover {
-    background: #009e5a;
+  .blog .blog__cta:hover {
+    background: #005c3c;
+  }
+
+  /* ── Desktop (≥ 1024px): topic columns ────────────── */
+  .legend {
+    display: none;
+  }
+
+  .topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px 56px;
+    padding-top: 40px;
+    border-top: 1px solid #e0dbd3;
+  }
+
+  .topic {
+    flex: 1 1 280px;
+    min-width: 0;
+  }
+
+  /* ── Tablet (640–1023px): legend + separated blocks ── */
+  @media (max-width: 1023px) {
+    .blog__layout {
+      display: flex;
+      align-items: flex-start;
+      gap: 48px;
+    }
+
+    .legend {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      flex: 0 0 200px;
+      padding-top: 40px;
+    }
+
+    .legend__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .legend__link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .legend__link:hover {
+      color: #00714a;
+    }
+
+    .legend__short {
+      display: none;
+    }
+
+    .legend__count {
+      font-size: 0.78rem;
+      color: #5f6b7f;
+    }
+
+    .legend__featured {
+      margin: 0;
+      padding: 0 0 0 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      color: #5f6b7f;
+    }
+
+    .legend__featured a {
+      font-weight: 500;
+    }
+
+    .legend__featured a:hover {
+      color: #00714a;
+    }
+
+    .featured {
+      display: none;
+    }
+
+    .topics {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: block;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .topic {
+      padding: 40px 0 48px;
+      border-top: 1px solid #e0dbd3;
+    }
+
+    .topic__title {
+      font-size: 1.4rem;
+    }
+
+    .topic__blurb {
+      font-size: 0.9rem;
+    }
+
+    .topic__posts {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .post-card {
+      padding: 22px 24px;
+      border-color: #e0dbd3;
+      border-radius: 12px;
+    }
+
+    .post-card__title {
+      font-size: 1.1rem;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .post-card__excerpt {
+      display: block;
+    }
+
+    .blog__cta-wrap {
+      margin-top: 32px;
+    }
+  }
+
+  /* ── Phone (< 640px): chips, cards, stacked blocks ── */
+  @media (max-width: 639px) {
+    .blog {
+      padding: 104px 20px 56px;
+    }
+
+    .blog__head {
+      margin-bottom: 24px;
+    }
+
+    .blog__sub {
+      font-size: 0.95rem;
+    }
+
+    .blog__layout {
+      display: block;
+    }
+
+    .legend {
+      display: block;
+      padding-top: 0;
+      margin: 0 -20px 36px;
+    }
+
+    .legend__label,
+    .legend__start {
+      display: none;
+    }
+
+    .legend__list {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 0 20px;
+      scrollbar-width: none;
+    }
+
+    .legend__list::-webkit-scrollbar {
+      display: none;
+    }
+
+    .legend__list li {
+      flex: 0 0 auto;
+    }
+
+    .legend__link {
+      min-height: 44px;
+      padding: 0 14px;
+      border: 1px solid #e0dbd3;
+      border-radius: 999px;
+      background: #fff;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .legend__full {
+      display: none;
+    }
+
+    .legend__short {
+      display: inline;
+    }
+
+    .featured {
+      display: block;
+      margin-bottom: 40px;
+    }
+
+    .featured__label {
+      margin-bottom: 14px;
+    }
+
+    .featured__grid {
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .feature-card {
+      flex: none;
+      padding: 20px;
+    }
+
+    .feature-card__title {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .feature-card__excerpt {
+      font-size: 0.875rem;
+      margin-bottom: 12px;
+    }
+
+    .topic {
+      padding: 28px 0 32px;
+    }
+
+    .topic__title {
+      font-size: 1.25rem;
+    }
+
+    .topic__blurb {
+      font-size: 0.875rem;
+    }
+
+    .topic__head {
+      margin-bottom: 16px;
+    }
+
+    .topic__posts {
+      display: flex;
+      gap: 8px;
+    }
+
+    .post-card {
+      padding: 14px 16px;
+      border-color: #efebe4;
+      border-radius: 10px;
+    }
+
+    .post-card__title {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .post-card__excerpt {
+      display: none;
+    }
+
+    .blog__cta-wrap {
+      margin-top: 8px;
+    }
+
+    .blog .blog__cta {
+      max-width: none;
+    }
   }
 </style>

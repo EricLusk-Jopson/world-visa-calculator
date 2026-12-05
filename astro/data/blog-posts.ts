@@ -13,6 +13,8 @@ export interface BlogTopic {
   id: BlogTopicId;
   /** Heading on the index, and the label of the topic's jump link. */
   label: string;
+  /** Short label for the jump-link chips on phones. */
+  shortLabel: string;
   /** One line under the heading saying what the topic's posts cover. */
   blurb: string;
 }
@@ -34,17 +36,20 @@ export const BLOG_TOPICS: BlogTopic[] = [
   {
     id: "rule-basics",
     label: "How the 90/180 rule works",
+    shortLabel: "The 90/180 rule",
     blurb: "The rolling window, which days count, and when days come back.",
   },
   {
     id: "planning",
     label: "Planning your trips",
+    shortLabel: "Planning",
     blurb:
       "Travelling as a couple, other countries' 90/180 counters, and what happens if you get it wrong.",
   },
   {
     id: "accuracy",
     label: "Calculators & accuracy",
+    shortLabel: "Accuracy",
     blurb:
       "Why tools disagree, what to do when the EES disagrees with you, whether chatbots can do the maths, and where our data comes from.",
   },
