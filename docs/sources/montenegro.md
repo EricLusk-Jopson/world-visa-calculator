@@ -1,6 +1,6 @@
 ---
 region: Montenegro
-lastReviewed: 2026-10-19
+lastReviewed: 2026-11-20
 links:
   - id: index
     url: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro
@@ -68,7 +68,11 @@ renamed shows up as a link change.
 
 **Establishes:** each nationality's rule (`MontenegroSources.<ISO>.direct`).
 
-**Machine:** each page is diffed for text and links.
+**Machine:** each page is diffed for text and links. On 2026-11-06,
+`www.gov.me` stopped answering GitHub's runners (connection timeouts), so
+the run skipped every Montenegro page ("not fetched: www.gov.me stopped
+responding") and kept the previous snapshots. When that happens, no diff
+can flag a change, so do the dated-waiver check below by hand that cycle.
 
 **Human:** open the country's page and scroll to the "Visas" section. Read
 the ordinary-passport rule and any dated waiver ("until 31 October …").
@@ -82,10 +86,17 @@ the ordinary-passport rule and any dated waiver ("until 31 October …").
   - a dated waiver gets a new end date. Append a new TemporalWindow; never
     edit the old one.
 - **Noise (most of the page):** the mission's address, phone, email, head of
-  mission and working hours.
+  mission and working hours, and (since Nov 2026) the addresses of VFS
+  Global visa application centres where visas are applied for.
+- **An ended waiver:** a page replacing "until October 31, 2026 …" with
+  "As of 1 November 2026 … required to obtain a visa" is a waiver that
+  wasn't renewed. If the region file already ends the window on that date,
+  it's no rule change.
 
 **Human work:** read the Visas section when the diff touches it. Most diffs
-on these pages will be contact-detail churn.
+on these pages will be contact-detail churn. When the dated waivers (BY, CN, KZ,
+RU, SA, TR) near their end date, or a run couldn't reach the site, read
+those six countries' Visas sections for a renewal.
 
 ## Open questions
 
