@@ -29,7 +29,7 @@ import Footer from "../../components/Footer.astro";
         90 Days In, 90 Days Out: Why the Schengen Shuffle Comes Up a Day Short
       </h1>
 
-      <p class="article__meta">October 22, 2026 · 9 min read</p>
+      <p class="article__meta">October 22, 2026 · 7 min read</p>
 
       <p class="article__audience">
         <strong>This post is for you if:</strong> you're planning to leave
@@ -325,7 +325,7 @@ import Footer from "../../components/Footer.astro";
 
       <hr />
 
-      <h2>Common questions</h2>
+      <h2>Frequently asked questions</h2>
 
       <h3>Does the day I leave the Schengen Area count?</h3>
       <p>
@@ -348,8 +348,9 @@ import Footer from "../../components/Footer.astro";
 
       <h3>Is the shortfall one day or three?</h3>
       <p>
-        One day can't be spent in either place. But to fill it, you have to
-        be in a third country from day 179 to day 181.
+        One day can't be spent in either place. One way to fill it is to be
+        in a third country from day 179 to day 181. A trip earlier in your
+        stay also works if it includes two full days away.
       </p>
 
       <h3>What if the country I wait in has no 90/180 limit for my passport?</h3>
@@ -372,12 +373,27 @@ import Footer from "../../components/Footer.astro";
         >
       </p>
 
-      <p>
-        For the rules behind the counting, see{" "}
-        <a href="/blog/the-schengen-90-180-rolling-window"
-          >how the 90/180 rolling window works</a
-        >.
-      </p>
+      <hr />
+
+      <h2>Related reading</h2>
+
+      <ul>
+        <li>
+          <a href="/blog/the-schengen-90-180-rolling-window"
+            >The Schengen 90/180 rolling window</a
+          >
+        </li>
+        <li>
+          <a href="/blog/which-countries-use-the-90-180-rule"
+            >Which countries use the 90/180 rule?</a
+          >
+        </li>
+        <li>
+          <a href="/blog/does-your-entry-day-count-as-a-schengen-day"
+            >Does your entry day count as a Schengen day?</a
+          >
+        </li>
+      </ul>
     </div>
 
     <div class="article__back">
@@ -459,6 +475,19 @@ import Footer from "../../components/Footer.astro";
     line-height: 1.8;
     color: #3d4f65;
     margin: 0 0 1.25em;
+  }
+
+  .article__body ul {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #3d4f65;
+    margin: 0 0 1.25em;
+    padding-left: 1.4rem;
+  }
+
+  .article__body li {
+    margin-bottom: 0.4em;
   }
 
   .article__body p.callout {

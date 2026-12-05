@@ -100,6 +100,15 @@ export const BLOG_POSTS: BlogPost[] = [
     featured: true,
   },
   {
+    slug: "why-the-schengen-shuffle-comes-up-a-day-short",
+    title: "90 Days In, 90 Days Out: Why the Schengen Shuffle Comes Up a Day Short",
+    excerpt:
+      "If the country you wait in also runs a 90/180 rule, the border day counts in both places and leaves you one day short. Covering it takes a short trip to a third country.",
+    date: "2026-10-22",
+    readMinutes: 7,
+    topic: "planning",
+  },
+  {
     slug: "schengen-calculator-couples",
     title:
       "How to Track Schengen Days When You and Your Partner Have Different Dates of Travel",
