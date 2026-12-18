@@ -1,0 +1,791 @@
+---
+/**
+ * StayExplorer — an interactive draggable timeline, repurposed from the
+ * homepage's <rolling-window-explainer> (astro/pages/index.astro), swapping
+ * its "days used / unused" stats for the two numbers this post is about:
+ * remaining days and maximum stay. Also adds a small line chart underneath
+ * the timeline showing both numbers as functions of date across the whole
+ * range, computed from the real calculator engine
+ * (@/features/calculator/utils/schengen/calculator) rather than reimplemented
+ * by hand, so the demo can never drift from the app's own maths.
+ *
+ * Fully server-rendered (every tick, trip bar, chart line and stat at
+ * `initialDate` is plain HTML/CSS/SVG computed here at build time); the
+ * <script> below only wires up the slider/drag interactivity on top of it.
+ */
+import { getDaysUsedOnDate, calculateMaxStay } from "@/features/calculator/utils/schengen/calculator";
+import { VisaRegion } from "@/types";
+import type { Trip } from "@/types";
+
+interface TripInput {
+  label: string;
+  entryDate: string;
+  exitDate: string;
+}
+
+interface Props {
+  caption: string;
+  trips: TripInput[];
+  timelineStart: string;
+  timelineEnd: string;
+  initialDate: string;
+}
+
+const { caption, trips, timelineStart, timelineEnd, initialDate } = Astro.props;
+
+const DAY_MS = 86_400_000;
+const dayOf = (iso: string) => Math.round(Date.parse(`${iso}T00:00:00Z`) / DAY_MS);
+const isoOf = (day: number) => new Date(day * DAY_MS).toISOString().slice(0, 10);
+const formatLong = (day: number) =>
+  new Date(day * DAY_MS).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+const timelineStartDay = dayOf(timelineStart);
+const timelineEndDay = dayOf(timelineEnd);
+const initialDay = dayOf(initialDate);
+const span = timelineEndDay - timelineStartDay;
+
+const calcTrips: Trip[] = trips.map((t, i) => ({
+  id: `trip-${i}`,
+  entryDate: t.entryDate,
+  exitDate: t.exitDate,
+  region: VisaRegion.Schengen,
+}));
+
+const tripDays = trips.map((t) => ({
+  label: t.label,
+  startDay: dayOf(t.entryDate),
+  endDay: dayOf(t.exitDate),
+}));
+
+// ── Per-day series across the whole displayed range, from the real engine ──
+const remainingByDay: number[] = [];
+const maxStayByDay: number[] = [];
+for (let day = timelineStartDay; day <= timelineEndDay; day++) {
+  const iso = isoOf(day);
+  const used = getDaysUsedOnDate(iso, calcTrips);
+  remainingByDay.push(Math.max(0, 90 - used));
+  const stay = calculateMaxStay(iso, calcTrips);
+  maxStayByDay.push(stay.canEnter ? stay.maxDays : 0);
+}
+
+const countedForTrip = (trip: { startDay: number; endDay: number }, selectedDay: number) => {
+  const windowStart = selectedDay - 179;
+  const overlapStart = Math.max(windowStart, trip.startDay);
+  return Math.max(0, Math.min(selectedDay, trip.endDay) - overlapStart + 1);
+};
+
+const initialCounts = tripDays.map((t) => countedForTrip(t, initialDay));
+const initialRemaining = remainingByDay[initialDay - timelineStartDay];
+const initialMaxStay = maxStayByDay[initialDay - timelineStartDay];
+
+// ── Month ticks (1st of every month in range) ───────────────────────────────
+interface Tick {
+  percent: number;
+  monthLabel: string;
+  alt: boolean;
+  title: string;
+}
+const ticks: Tick[] = [];
+{
+  const first = new Date(timelineStartDay * DAY_MS);
+  let cursor = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth(), 1));
+  if (Math.round(cursor.getTime() / DAY_MS) < timelineStartDay) {
+    cursor = new Date(Date.UTC(cursor.getUTCFullYear(), cursor.getUTCMonth() + 1, 1));
+  }
+  let i = 0;
+  while (Math.round(cursor.getTime() / DAY_MS) <= timelineEndDay) {
+    const day = Math.round(cursor.getTime() / DAY_MS);
+    ticks.push({
+      percent: (100 * (day - timelineStartDay)) / span,
+      monthLabel: cursor.toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" }),
+      alt: i % 2 === 1,
+      title: formatLong(day),
+    });
+    i++;
+    cursor = new Date(Date.UTC(cursor.getUTCFullYear(), cursor.getUTCMonth() + 1, 1));
+  }
+}
+
+// ── Calendar-year bands under the ticks ─────────────────────────────────────
+interface YearBand {
+  year: number;
+  left: number;
+  width: number;
+}
+const yearBands: YearBand[] = [];
+{
+  let yearStart = timelineStartDay;
+  let year = new Date(timelineStartDay * DAY_MS).getUTCFullYear();
+  while (yearStart <= timelineEndDay) {
+    const nextJan1 = Math.round(Date.UTC(year + 1, 0, 1) / DAY_MS);
+    const yearEnd = Math.min(timelineEndDay, nextJan1 - 1);
+    yearBands.push({
+      year,
+      left: (100 * (yearStart - timelineStartDay)) / span,
+      width: (100 * (yearEnd - yearStart + 1)) / span,
+    });
+    yearStart = yearEnd + 1;
+    year++;
+  }
+}
+
+// ── Trip bars ────────────────────────────────────────────────────────────────
+const tripBars = tripDays.map((t, i) => ({
+  ...t,
+  left: (100 * (t.startDay - timelineStartDay)) / span,
+  width: (100 * (t.endDay - t.startDay + 1)) / span,
+  durationDays: t.endDay - t.startDay + 1,
+  counted: initialCounts[i],
+}));
+
+// ── Window band + cursor, at the initial date ───────────────────────────────
+const windowBandLeft = (100 * (initialDay - 179 - timelineStartDay)) / span;
+const windowBandWidth = (100 * 180) / span;
+const cursorLeft = (100 * (initialDay + 1 - timelineStartDay)) / span;
+
+// ── Chart geometry (static SVG, server-rendered) ────────────────────────────
+const CHART_W = 600;
+const CHART_H = 130;
+const yMaxMaxStay = Math.max(90, ...maxStayByDay) * 1.08;
+const yMaxRemaining = 90;
+
+const chartPoints = (series: number[], yMax: number) =>
+  series
+    .map((v, i) => {
+      const x = (CHART_W * i) / (series.length - 1);
+      const y = CHART_H - (CHART_H * v) / yMax;
+      return `${x.toFixed(2)},${y.toFixed(2)}`;
+    })
+    .join(" ");
+
+const remainingPoints = chartPoints(remainingByDay, yMaxRemaining);
+const maxStayPoints = chartPoints(maxStayByDay, yMaxMaxStay);
+
+const chartX = (day: number) => (CHART_W * (day - timelineStartDay)) / span;
+const chartYRemaining = (v: number) => CHART_H - (CHART_H * v) / yMaxRemaining;
+const chartYMaxStay = (v: number) => CHART_H - (CHART_H * v) / yMaxMaxStay;
+
+const initialChartX = chartX(initialDay);
+const initialChartYRemaining = chartYRemaining(initialRemaining);
+const initialChartYMaxStay = chartYMaxStay(initialMaxStay);
+
+const config = {
+  timelineStart: timelineStartDay,
+  timelineEnd: timelineEndDay,
+  min: timelineStartDay,
+  max: timelineEndDay,
+  initial: initialDay,
+  trips: tripDays,
+  remainingByDay,
+  maxStayByDay,
+  chart: { width: CHART_W, height: CHART_H, yMaxRemaining, yMaxMaxStay },
+};
+---
+
+<stay-explorer class="stay-explorer" data-config={JSON.stringify(config)}>
+  <figure class="se-timeline">
+    <figcaption>
+      <span>{caption}</span>
+      <span class="se-timeline-key"><i aria-hidden="true"></i>Counted days</span>
+    </figcaption>
+    <div
+      class="se-plot"
+      data-plot="true"
+      role="img"
+      aria-label={`Travel timeline, ${formatLong(initialDay)} selected.`}
+    >
+      <div class="se-window" data-window="true" style={`left:${windowBandLeft}%;width:${windowBandWidth}%`}>
+        <span>180-day window</span>
+      </div>
+      {ticks.map((tick) => (
+        <div
+          class="se-tick"
+          data-alt={tick.alt ? "true" : "false"}
+          style={`left:${tick.percent}%`}
+          title={tick.title}
+          aria-hidden="true"
+        >
+          <span class="se-tick-label">
+            <span>1</span> <span>{tick.monthLabel}</span>
+          </span>
+        </div>
+      ))}
+      <div class="se-track" aria-hidden="true">
+        {tripBars.map((trip, i) => (
+          <div class="se-trip-bar" style={`left:${trip.left}%;width:${trip.width}%`}>
+            <span
+              class="se-trip-counted"
+              data-bar={i}
+              style={`left:${trip.counted ? (100 * (Math.max(initialDay - 179, trip.startDay) - trip.startDay)) / trip.durationDays : 0}%;width:${(100 * trip.counted) / trip.durationDays}%`}
+            ></span>
+            {trip.durationDays >= 15 && (
+              <span class="se-trip-bar-label">
+                <span class="se-bar-name">{trip.label}</span>
+                <span>{trip.durationDays}d</span>
+              </span>
+            )}
+          </div>
+        ))}
+      </div>
+      <div class="se-cursor" data-cursor="true" style={`left:${cursorLeft}%`} aria-hidden="true"><span></span></div>
+      <div class="se-years" aria-hidden="true">
+        {yearBands.map((band) => (
+          <span style={`left:${band.left}%;width:${band.width}%`}>{band.year}</span>
+        ))}
+      </div>
+    </div>
+  </figure>
+
+  <div class="se-chart">
+    <svg
+      viewBox={`0 0 ${CHART_W} ${CHART_H}`}
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Chart of remaining days and maximum stay across the timeline."
+    >
+      <polyline class="se-line-remaining" points={remainingPoints} />
+      <polyline class="se-line-maxstay" points={maxStayPoints} />
+      <line class="se-chart-cursor" data-chart-cursor="true" x1={initialChartX} x2={initialChartX} y1="0" y2={CHART_H} />
+      <circle class="se-dot-remaining" data-dot-remaining="true" r="4.5" cx={initialChartX} cy={initialChartYRemaining} />
+      <circle class="se-dot-maxstay" data-dot-maxstay="true" r="4.5" cx={initialChartX} cy={initialChartYMaxStay} />
+    </svg>
+    <div class="se-legend">
+      <span><i class="se-swatch se-swatch-remaining" aria-hidden="true"></i>Remaining days</span>
+      <span><i class="se-swatch se-swatch-maxstay" aria-hidden="true"></i>Max stay</span>
+    </div>
+  </div>
+
+  <div class="se-controls" data-controls="true" hidden>
+    <label class="se-slider-label">
+      <span class="se-slider-heading">
+        <span>Move the date</span>
+        <output data-selected-date="true">{formatLong(initialDay)}</output>
+      </span>
+      <input
+        type="range"
+        min={timelineStartDay}
+        max={timelineEndDay}
+        step="1"
+        value={initialDay}
+        aria-label="Selected date"
+        aria-valuetext={formatLong(initialDay)}
+      />
+    </label>
+  </div>
+  <noscript>
+    <p class="se-nojs">Showing {formatLong(initialDay)}. Enable JavaScript to move the date.</p>
+  </noscript>
+
+  <dl class="se-stats">
+    <div>
+      <dt>Remaining days</dt>
+      <dd><strong data-remaining="true">{initialRemaining}</strong><span> days</span></dd>
+    </div>
+    <div>
+      <dt>Max stay</dt>
+      <dd><strong data-maxstay="true">{initialMaxStay}</strong><span> days</span></dd>
+    </div>
+  </dl>
+
+  <p class="se-sr-only" data-announcement="true" role="status" aria-live="polite" aria-atomic="true"></p>
+</stay-explorer>
+
+<script type="module">
+  class StayExplorer extends HTMLElement {
+    dispose;
+    connectedCallback() {
+      if (this.dispose) return;
+      const controller = new AbortController();
+      const { signal } = controller;
+      let announcementTimer;
+      try {
+        const config = JSON.parse(this.dataset.config ?? "null");
+        if (!config || !config.trips?.length || config.min > config.max) {
+          throw new Error("Invalid timeline configuration.");
+        }
+        const query = (selector) => {
+          const node = this.querySelector(selector);
+          if (!node) throw new Error(`Missing timeline element: ${selector}`);
+          return node;
+        };
+        const slider = query('input[type="range"]');
+        const plot = query("[data-plot]");
+        const windowBand = query("[data-window]");
+        const cursor = query("[data-cursor]");
+        const live = query("[data-announcement]");
+        const chartCursor = query("[data-chart-cursor]");
+        const dotRemaining = query("[data-dot-remaining]");
+        const dotMaxStay = query("[data-dot-maxstay]");
+
+        const span = config.timelineEnd - config.timelineStart;
+        const dayMs = 86_400_000;
+        const format = (day) =>
+          new Date(day * dayMs).toLocaleDateString("en-GB", {
+            day: "numeric",
+            month: "short",
+            year: "numeric",
+            timeZone: "UTC",
+          });
+        const percent = (day) => (100 * (day - config.timelineStart)) / span;
+        const chartX = (day) => (config.chart.width * (day - config.timelineStart)) / span;
+        const chartY = (value, yMax) => config.chart.height - (config.chart.height * value) / yMax;
+        let pointer = null;
+
+        const update = (rawValue, announce = true) => {
+          if (!Number.isFinite(rawValue)) return;
+          const selected = Math.max(config.min, Math.min(config.max, Math.round(rawValue)));
+          const index = selected - config.timelineStart;
+          const remaining = config.remainingByDay[index];
+          const maxStay = config.maxStayByDay[index];
+          const start = selected - 179;
+
+          const tripDescription = config.trips
+            .map((trip, i) => {
+              const overlapStart = Math.max(start, trip.startDay);
+              const counted = Math.max(0, Math.min(selected, trip.endDay) - overlapStart + 1);
+              const duration = trip.endDay - trip.startDay + 1;
+              const bar = query(`[data-bar="${i}"]`);
+              bar.style.left = `${counted ? (100 * (overlapStart - trip.startDay)) / duration : 0}%`;
+              bar.style.width = `${(100 * counted) / duration}%`;
+              return `${trip.label}: ${counted} of ${duration} days counted.`;
+            })
+            .join(" ");
+
+          slider.value = String(selected);
+          slider.setAttribute("aria-valuetext", format(selected));
+          query("[data-selected-date]").textContent = format(selected);
+          query("[data-remaining]").textContent = String(remaining);
+          query("[data-maxstay]").textContent = String(maxStay);
+          this.dataset.status = remaining === 0 ? "limit" : "within";
+          windowBand.style.left = `${percent(start)}%`;
+          cursor.style.left = `${percent(selected + 1)}%`;
+
+          const x = chartX(selected);
+          chartCursor.setAttribute("x1", String(x));
+          chartCursor.setAttribute("x2", String(x));
+          dotRemaining.setAttribute("cx", String(x));
+          dotRemaining.setAttribute("cy", String(chartY(remaining, config.chart.yMaxRemaining)));
+          dotMaxStay.setAttribute("cx", String(x));
+          dotMaxStay.setAttribute("cy", String(chartY(maxStay, config.chart.yMaxMaxStay)));
+
+          plot.setAttribute(
+            "aria-label",
+            `Travel timeline. The 180-day window is ${format(start)} to ${format(selected)}. ${tripDescription}`,
+          );
+          if (announce) {
+            clearTimeout(announcementTimer);
+            announcementTimer = setTimeout(() => {
+              live.textContent = `${format(selected)}. ${tripDescription} ${remaining} days remaining; ${maxStay} days maximum stay from here.`;
+            }, 180);
+          }
+        };
+
+        slider.addEventListener("input", () => update(Number(slider.value)), { signal });
+
+        const selectAt = (clientX) => {
+          const box = plot.getBoundingClientRect();
+          if (box.width > 0) update(config.timelineStart + ((clientX - box.left) / box.width) * span - 1);
+        };
+        plot.addEventListener(
+          "pointerdown",
+          (event) => {
+            if (!event.isPrimary || event.button !== 0) return;
+            pointer = event.pointerId;
+            plot.setPointerCapture(pointer);
+            selectAt(event.clientX);
+          },
+          { signal },
+        );
+        plot.addEventListener(
+          "pointermove",
+          (event) => {
+            if (event.pointerId === pointer) selectAt(event.clientX);
+          },
+          { signal },
+        );
+        const release = () => {
+          pointer = null;
+        };
+        plot.addEventListener("pointerup", release, { signal });
+        plot.addEventListener("pointercancel", release, { signal });
+        plot.addEventListener("lostpointercapture", release, { signal });
+
+        this.dispose = () => {
+          controller.abort();
+          clearTimeout(announcementTimer);
+        };
+        update(Number(slider.value), false);
+        query("[data-controls]").hidden = false;
+        this.dataset.ready = "true";
+      } catch (error) {
+        controller.abort();
+        clearTimeout(announcementTimer);
+        console.error("The stay explorer could not be initialized.", error);
+        // The complete server-rendered timeline, chart and trip table remain readable.
+      }
+    }
+    disconnectedCallback() {
+      this.dispose?.();
+      this.dispose = undefined;
+    }
+  }
+  if (!customElements.get("stay-explorer")) {
+    customElements.define("stay-explorer", StayExplorer);
+  }
+</script>
+
+<style>
+  .stay-explorer {
+    --se-navy: var(--color-navy, #0c1e3c);
+    --se-muted: #5a6a82;
+    --se-green: #00714a;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    container-type: inline-size;
+    background: #fff;
+    border: 1px solid #e0dbd3;
+    border-radius: 14px;
+    padding: 20px 20px 18px;
+    overflow: hidden;
+    color: var(--se-navy);
+    font-family: var(--font-body, system-ui, sans-serif);
+    line-height: 1.45;
+    margin: 1.75rem 0;
+  }
+  .stay-explorer * {
+    box-sizing: border-box;
+  }
+  .se-timeline {
+    margin: 0;
+  }
+  .se-timeline figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 11px;
+    font-weight: 650;
+  }
+  .se-timeline-key {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--se-muted);
+    font-weight: 400;
+    font-size: 10px;
+  }
+  .se-timeline-key i {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: #84d4b0;
+    border: 1px solid #69ae90;
+  }
+  .se-plot {
+    position: relative;
+    height: 140px;
+    margin: 12px 0 4px;
+    user-select: none;
+  }
+  .stay-explorer[data-ready="true"] .se-plot {
+    cursor: ew-resize;
+    touch-action: none;
+  }
+  .se-window {
+    position: absolute;
+    top: 0;
+    height: 86px;
+    border-left: 1px dashed #6faa91;
+    border-right: 1px solid var(--se-green);
+    background: #eff8f3;
+  }
+  .se-window > span {
+    position: absolute;
+    top: 6px;
+    left: 0;
+    width: 100%;
+    color: #35684e;
+    font-size: 10px;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .se-tick {
+    position: absolute;
+    top: 29px;
+    height: 57px;
+    width: 1px;
+    border-left: 1px dashed #d7e1e5;
+  }
+  .se-tick-label {
+    position: absolute;
+    top: 63px;
+    left: 0;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 9px;
+    line-height: 1.25;
+    white-space: nowrap;
+    color: var(--se-muted);
+  }
+  .se-years {
+    position: absolute;
+    top: 124px;
+    left: 0;
+    width: 100%;
+    height: 18px;
+    color: var(--se-muted);
+    font-size: 9px;
+    text-align: center;
+  }
+  .se-years > span {
+    position: absolute;
+    top: 0;
+    border-top: 1px solid #e3e9ed;
+    padding-top: 3px;
+  }
+  .se-track {
+    position: absolute;
+    top: 34px;
+    height: 39px;
+    width: 100%;
+    background: linear-gradient(transparent 19px, #dce5e8 19px, #dce5e8 20px, transparent 20px);
+  }
+  .se-trip-bar {
+    position: absolute;
+    height: 39px;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid #aebfc9;
+    background: #e5ebef;
+  }
+  .se-trip-counted {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: #84d4b0;
+  }
+  .se-trip-bar-label {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-variant-numeric: tabular-nums;
+    color: #13362f;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .se-bar-name {
+    font-size: 10px;
+    font-weight: 500;
+  }
+  .se-cursor {
+    position: absolute;
+    top: 0;
+    height: 86px;
+    width: 1px;
+    background: var(--se-green);
+  }
+  .se-cursor > span {
+    position: absolute;
+    top: 80px;
+    left: -4px;
+    width: 9px;
+    height: 9px;
+    background: var(--se-green);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--se-green);
+  }
+  .se-controls {
+    margin-top: 14px;
+  }
+  .se-controls[hidden] {
+    display: none !important;
+  }
+  .se-slider-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .se-slider-heading output {
+    color: var(--se-green);
+    font-variant-numeric: tabular-nums;
+  }
+  .stay-explorer input[type="range"] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin: 1px 0 4px;
+    height: 32px;
+    accent-color: var(--se-green);
+    cursor: ew-resize;
+  }
+  .stay-explorer button:focus-visible,
+  .stay-explorer input:focus-visible {
+    outline: 3px solid var(--se-navy);
+    outline-offset: 3px;
+  }
+  .se-nojs {
+    color: var(--se-muted);
+    font-size: 11px;
+    margin: 14px 0 0;
+  }
+  .se-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0 0;
+  }
+  .se-stats > div {
+    min-width: 0;
+    padding: 11px 13px;
+    border: 1px solid #dce9e1;
+    background: #f4f9f6;
+    border-radius: 9px;
+  }
+  .se-stats dt {
+    color: var(--se-muted);
+    font-size: 11px;
+  }
+  .se-stats dd {
+    margin: 3px 0 0;
+    line-height: 1.05;
+  }
+  .se-stats strong {
+    font-family: var(--font-display, Georgia, serif);
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--se-navy);
+  }
+  .se-stats dd span {
+    font-size: 11px;
+    color: var(--se-muted);
+  }
+  .se-stats [data-remaining] {
+    color: var(--se-green);
+  }
+  .stay-explorer[data-status="limit"] .se-stats [data-remaining] {
+    color: #996414;
+  }
+  .se-chart {
+    margin-top: 18px;
+  }
+  .se-chart svg {
+    display: block;
+    width: 100%;
+    height: 70px;
+    overflow: visible;
+  }
+  .se-line-remaining {
+    fill: none;
+    stroke: var(--se-green);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+  .se-line-maxstay {
+    fill: none;
+    stroke: var(--se-navy);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+  .se-chart-cursor {
+    stroke: #c8c4bc;
+    stroke-width: 1;
+    stroke-dasharray: 3 3;
+    vector-effect: non-scaling-stroke;
+  }
+  .se-dot-remaining {
+    fill: var(--se-green);
+    stroke: #fff;
+    stroke-width: 1.5;
+  }
+  .se-dot-maxstay {
+    fill: var(--se-navy);
+    stroke: #fff;
+    stroke-width: 1.5;
+  }
+  .se-legend {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+    font-size: 11px;
+    color: var(--se-muted);
+  }
+  .se-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .se-swatch {
+    display: inline-block;
+    width: 14px;
+    height: 2px;
+    border-radius: 1px;
+  }
+  .se-swatch-remaining {
+    background: var(--se-green);
+  }
+  .se-swatch-maxstay {
+    background: var(--se-navy);
+  }
+  .se-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  @container (max-width: 480px) {
+    .se-tick[data-alt="true"] > .se-tick-label {
+      display: none;
+    }
+  }
+  @container (max-width: 380px) {
+    .se-stats strong {
+      font-size: 23px;
+    }
+  }
+  @media (max-width: 639px) {
+    .stay-explorer {
+      padding: 16px 14px 14px;
+    }
+  }
+  @media (forced-colors: active) {
+    .se-trip-counted {
+      forced-color-adjust: none;
+      background: Highlight;
+    }
+    .se-trip-bar {
+      border: 1px solid CanvasText;
+    }
+    .se-window {
+      border: 1px dashed CanvasText;
+    }
+    .se-cursor {
+      background: CanvasText;
+    }
+    .se-line-remaining,
+    .se-line-maxstay {
+      forced-color-adjust: none;
+    }
+  }
+</style>

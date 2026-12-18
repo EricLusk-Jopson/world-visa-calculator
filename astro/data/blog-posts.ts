@@ -164,6 +164,16 @@ export const BLOG_POSTS: BlogPost[] = [
     readMinutes: 5,
     topic: "accuracy",
   },
+  {
+    slug: "schengen-remaining-days-vs-maximum-stay",
+    title:
+      "EES Shows Fewer Schengen Days Than You Expected? Remaining Days and Maximum Stay Are Different Numbers",
+    excerpt:
+      "In the Schengen Area, remaining days and maximum stay are two different numbers. Why a border officer can tell you that you have 7 days left while you can legally stay until late January, and how to tell which number you're looking at.",
+    date: "2026-12-18",
+    readMinutes: 6,
+    topic: "accuracy",
+  },
 ];
 
 /** Newest first. */
