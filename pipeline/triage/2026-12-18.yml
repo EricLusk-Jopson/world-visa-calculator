@@ -1,0 +1,43 @@
+report: 2026-12-18
+items:
+  - region: UK
+    url: https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor
+    verdict: no-rule-change
+    noise: not-modelled
+    by: ai-assisted
+    notes: >-
+      New "Visa penalties" section: "If the applicant is a national of Eritrea,
+      entry clearance must not be granted unless one of the exceptions in
+      paragraph V 4.1A2. applies." Eritreans already need a visa (uk.ts ER);
+      whether visas are granted isn't modelled. V 17.2 is unchanged.
+  - region: Turkiye
+    url: https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa
+    verdict: unclear
+    by: ai-assisted
+    notes: >-
+      South Africa: "Ordinary passport holders may obtain e-visa via the
+      website www.evisa.gov.tr" replaces the multiple-entry, 30-day e-Visa via
+      dtvgroup.com.tr (rule change 15); the dtvgroup link is gone. The page no
+      longer states entries or stay. Settle on the live page and the e-Visa
+      portal's terms for South Africa.
+  - region: Turkiye
+    url: https://www.mfa.gov.tr/consular-info.en.mfa
+    verdict: no-rule-change
+    noise: layout
+    by: ai-assisted
+    notes: Site navigation link only (Center for Strategic Research).
+  - region: Montenegro
+    url: https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/azerbaijan
+    verdict: no-rule-change
+    noise: contact-info
+    by: ai-assisted
+    notes: VFS Global centre in Baku moved address.
+  - region: NorthMacedonia
+    url: https://mfa.gov.mk/en-GB/konzularni-uslugi/dali-ti-e-potrebna-viza#asia/661
+    verdict: no-rule-change
+    noise: not-modelled
+    by: ai-assisted
+    notes: >-
+      China. "China has decided to extend the unilateral visa-free policy for
+      North Macedonia until 24:00 on December 31, 2028" (was 2026): China's
+      rule for Macedonian travellers, not entry to North Macedonia.

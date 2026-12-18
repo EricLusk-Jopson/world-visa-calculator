@@ -1,6 +1,6 @@
 ---
 region: UK
-lastReviewed: 2026-10-20
+lastReviewed: 2026-12-18
 links:
   - id: appendixVisitor
     url: https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor
@@ -152,7 +152,9 @@ permitted length of stay endorsed on the visit visa (usually six months)".
   a modelled rule, but note it here. It only changes through a Statement of
   Changes, listed on `immigrationRules` with its effective date.
 - **Noise:** other visitor types (marriage, transit, DVA, academics),
-  permitted-activity cross-references, the DVA opening dates, page chrome.
+  permitted-activity cross-references, the DVA opening dates, page chrome,
+  and "visa penalties" (V 4.1A1, added Dec 2026 for Eritrea), which limit
+  whether a visa is granted to nationals who already need one.
 
 **Human work:** confirm a flagged change against the Statement of Changes,
 then update the region rule in `uk.ts`.
