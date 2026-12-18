@@ -250,8 +250,8 @@ const config = {
       <polyline class="se-line-remaining" points={remainingPoints} />
       <polyline class="se-line-maxstay" points={maxStayPoints} />
       <line class="se-chart-cursor" data-chart-cursor="true" x1={initialChartX} x2={initialChartX} y1="0" y2={CHART_H} />
-      <circle class="se-dot-remaining" data-dot-remaining="true" r="3.5" cx={initialChartX} cy={initialChartYRemaining} />
-      <circle class="se-dot-maxstay" data-dot-maxstay="true" r="3.5" cx={initialChartX} cy={initialChartYMaxStay} />
+      <circle class="se-dot-remaining" data-dot-remaining="true" r="4.5" cx={initialChartX} cy={initialChartYRemaining} />
+      <circle class="se-dot-maxstay" data-dot-maxstay="true" r="4.5" cx={initialChartX} cy={initialChartYMaxStay} />
     </svg>
     <div class="se-legend">
       <span><i class="se-swatch se-swatch-remaining" aria-hidden="true"></i>Remaining days</span>
@@ -693,7 +693,7 @@ const config = {
   .se-chart svg {
     display: block;
     width: 100%;
-    height: 110px;
+    height: 70px;
     overflow: visible;
   }
   .se-line-remaining {
