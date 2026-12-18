@@ -12,14 +12,13 @@ items:
       whether visas are granted isn't modelled. V 17.2 is unchanged.
   - region: Turkiye
     url: https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa
-    verdict: unclear
+    verdict: rule-change
+    ruleChange: 21
     by: ai-assisted
     notes: >-
       South Africa: "Ordinary passport holders may obtain e-visa via the
-      website www.evisa.gov.tr" replaces the multiple-entry, 30-day e-Visa via
-      dtvgroup.com.tr (rule change 15); the dtvgroup link is gone. The page no
-      longer states entries or stay. Settle on the live page and the e-Visa
-      portal's terms for South Africa.
+      website www.evisa.gov.tr" (was dtvgroup.com.tr). The portal gives a
+      multiple-entry e-Visa, 30-day stays, valid 180 days. Confirmed live.
   - region: Turkiye
     url: https://www.mfa.gov.tr/consular-info.en.mfa
     verdict: no-rule-change

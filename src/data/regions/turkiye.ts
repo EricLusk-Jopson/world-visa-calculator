@@ -49,7 +49,7 @@
  *
  * All source URLs are in TurkiyeSources (@/data/sources).
  *
- * Last verified: 2026-12-04
+ * Last verified: 2026-12-18
  */
 
 import type {
@@ -98,13 +98,15 @@ const EVISA_30: PreTravelAuth = {
 };
 
 /**
- * South Africa's e-Visa: 30-day stay, multiple entry, applied for via
- * dtvgroup.com.tr rather than evisa.gov.tr (MFA page, Nov 2026).
+ * South Africa's e-Visa: multiple entry, valid 180 days, stays of up to 30
+ * days (the e-Visa portal's regime A2 for a South African ordinary
+ * passport, Dec 2026). Since Dec 2026 applied for via evisa.gov.tr again;
+ * Nov 2026 briefly sent it via dtvgroup.com.tr (rule changes 15 and 21).
  */
 const EVISA_30_SOUTH_AFRICA: PreTravelAuth = {
   type: 'e_visa',
   name: 'Türkiye e-Visa (30 days, multiple entry)',
-  applicationUrl: TurkiyeSources.eVisaSouthAfrica.direct.url,
+  applicationUrl: TurkiyeSources.eVisaApplication.direct.url,
   authValidityDays: null,
   multiEntry: true,
 };
@@ -290,8 +292,8 @@ export const TURKIYE: RegionDefinition = {
     }],
   },
 
-  lastVerified: '2026-12-04',
-  lastChanged: '2026-12-04',
+  lastVerified: '2026-12-18',
+  lastChanged: '2026-12-18',
   sourceUrl: TurkiyeSources.mfaVisaInfo.direct.url,
   defaultRule: VISA_REQUIRED,
 
@@ -542,9 +544,9 @@ export const TURKIYE: RegionDefinition = {
         preAuth: EVISA_30_SOUTH_AFRICA,
         source: TurkiyeSources.mfaVisaInfo,
         conditions: [EVISA_PURPOSE],
-        notes: [{ text: 'A multiple-entry e-Visa allowing a 30-day stay is available via dtvgroup.com.tr (not www.evisa.gov.tr). Alternatively, a multiple-entry sticker visa allowing a 90-day stay may be obtained from Turkish representations abroad. Official passport holders are visa-free for stays of up to 30 days.', source: TurkiyeSources.mfaVisaInfo }],
+        notes: [{ text: 'A multiple-entry e-Visa (valid 180 days, stays of up to 30 days) is available via www.evisa.gov.tr. Official passport holders are visa-free for up to 30 days per entry, within 90 days in any 180-day period.', source: TurkiyeSources.mfaVisaInfo }],
       }],
-    }, // South Africa (e-Visa via dtvgroup.com.tr since Nov 2026)
+    }, // South Africa (multiple-entry e-Visa via evisa.gov.tr; rule changes 15, 21)
     'SR': entitledEVisa30([{ text: 'Diplomatic and service passport holders are visa-free for up to 90 days.', source: TurkiyeSources.mfaVisaInfo }]),
     'VN': entitledEVisa30([{ text: 'Official passport holders are visa-free for up to 90 days.', source: TurkiyeSources.mfaVisaInfo }]),
 

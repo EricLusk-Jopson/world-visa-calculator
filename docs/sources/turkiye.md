@@ -1,6 +1,6 @@
 ---
 region: Turkiye
-lastReviewed: 2026-11-06
+lastReviewed: 2026-12-18
 links:
   - id: mfaVisaInfo
     url: https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa
@@ -26,15 +26,6 @@ links:
     category: interactive
     revisions: in-place
     access: script-rendered
-    machineCheck: link-only
-    diffConfidence: none
-    humanCheck: on-diff
-  - id: eVisaSouthAfrica
-    url: https://dtvgroup.com.tr/en/
-    loadBearing: false
-    category: html-page
-    revisions: in-place
-    access: open
     machineCheck: link-only
     diffConfidence: none
     humanCheck: on-diff
@@ -111,27 +102,15 @@ load-bearing and spot-checked by hand each quarter.
 application form's stepper, which is filled in by script.
 
 **Human:** go to https://evisa.gov.tr/en → Apply → choose the country of
-travel document. The site states the eligibility, validity, stay and
+travel document. The page only says whether you can apply; the terms are in
+the response the form loads (browser devtools, Network tab): `regime` holds
+`visaEntryType` (single or multiple entry), `residencePeriod` (days per
+stay) and `periodValidity` (days the e-Visa is valid). For South Africa on
+2026-12-18: A2, Multiple Entry, 30, 180. Nov to Dec 2026 South Africa's
+e-Visa briefly went through dtvgroup.com.tr instead (rule changes 15, 21). The site states the eligibility, validity, stay and
 conditions for that nationality, with no account needed.
 
 **Real change vs noise:** not diffed.
 
 **Human work:** only when an `mfaVisaInfo` diff mentions the e-Visa: check
 the affected nationalities here.
-
-## eVisaSouthAfrica
-
-**Establishes:** nothing on its own. It's where South African ordinary
-passport holders apply for the e-Visa: since Nov 2026 the MFA page says
-"multiple entry e-visas that allow a 30-day stay via the website
-https://dtvgroup.com.tr" (rule change 15). Linked from the ZA rule as
-`applicationUrl`; the rule cites `mfaVisaInfo`.
-
-**Machine:** health-checked only.
-
-**Human:** open it if South Africa's MFA paragraph changes again, to see
-whether it still offers the Türkiye e-Visa.
-
-**Real change vs noise:** not diffed.
-
-**Human work:** none unless the MFA paragraph changes.

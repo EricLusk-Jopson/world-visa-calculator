@@ -9,10 +9,10 @@ Reports counted: 9 (2026-10-14 to 2026-12-18).
 
 ## Overall
 
-- Diffs flagged: 32: 7 rule change, 24 noise, 1 unclear, 0 untriaged
-- Precision: 23% (7/31)
-- Rule changes caught by a report: 10; missed on diffed links: 7; recall: 59% (10/17)
-- Rule-change log entries by trigger: manual 10, external 1, report 8
+- Diffs flagged: 32: 8 rule change, 24 noise, 0 unclear, 0 untriaged
+- Precision: 25% (8/32)
+- Rule changes caught by a report: 12; missed on diffed links: 7; recall: 63% (12/19)
+- Rule-change log entries by trigger: manual 10, external 1, report 9
 
 ## By link
 
@@ -48,8 +48,9 @@ Diffed links, plus any link with a recorded rule change. Declared is the playboo
 | Schengen | atvSpecific | low | 0 | 0 | 0 | 0 | 0 | – | 0 | 2 | 0 | 0% (0/2) |
 | Serbia | index | medium | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | Serbia | countryPages | medium | 1 | 0 | 1 | 0 | 0 | 0% (0/1) | 0 | 0 | 0 | – |
-| Turkiye | mfaVisaInfo | medium | 4 | 3 | 0 | 1 | 0 | 100% (3/3) | 3 | 0 | 0 | 100% (3/3) |
+| Turkiye | mfaVisaInfo | medium | 4 | 4 | 0 | 0 | 0 | 100% (4/4) | 4 | 0 | 0 | 100% (4/4) |
 | Turkiye | consularInfo | low | 2 | 0 | 2 | 0 | 0 | 0% (0/2) | 0 | 0 | 0 | – |
+| Turkiye | eVisa | none | 0 | 0 | 0 | 0 | 0 | – | 1 | 0 | 0 | 100% (1/1) |
 | UK | appendixVisitor | high | 1 | 0 | 1 | 0 | 0 | 0% (0/1) | 0 | 0 | 0 | – |
 | UK | visaNationalList | high | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
 | UK | etaNationalList | high | 0 | 0 | 0 | 0 | 0 | – | 0 | 0 | 0 | – |
