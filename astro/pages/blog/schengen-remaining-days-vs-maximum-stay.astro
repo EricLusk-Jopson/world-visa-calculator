@@ -101,23 +101,30 @@ import Footer from "../../components/Footer.astro";
       </p>
 
       <p>
-        When there are no earlier trips in your window, the two numbers are
-        the same. But if you have multiple trips in your window, the
-        "remaining" and "max-stay" numbers can differ dramatically if any
-        earlier trip will age out during your current visit. This happens
-        because while the window moves, an aging, earlier trip and an
-        ongoing trip will counteract one another. Each day of your current
-        trip consumes a day from your remaining allowance, and each day of
-        an earlier trip leaving the window returns one. The two cancel out,
-        so your remaining days can sit unchanged for weeks.
+        When there are no earlier trips in your window, your maximum stay and
+        remaining days will be the same number. But this can change if you
+        have multiple trips in your window, specifically if any earlier trip
+        will begin to age out during an upcoming or ongoing visit. This
+        happens because while the window moves, an earlier, aging trip will
+        counteract an ongoing trip. Each day of your current trip consumes a
+        day from your remaining allowance, and each day of an earlier trip
+        leaving the window returns one. The two cancel out, so your
+        remaining days can sit unchanged for a long time.
       </p>
 
       <p>
-        These numbers answer different questions and they change
-        differently over time, too. A traveler's remaining allowance changes
-        gradually, one day at a time. Due to this interplay of old and
-        ongoing trips, however, the same traveler's max stay tends to make
-        large and sudden upward leaps.
+        You can think of your remaining days as a floor for your max stay;
+        they will either be the same, or the max stay will be greater. The
+        max stay will never be less than your remaining allowance.
+      </p>
+
+      <p>
+        The two counts also change differently over time. A traveler's
+        remaining allowance changes on a daily basis: its count either
+        increasing or decreasing by one, or staying put. For max stay, the
+        interplay of old and ongoing trips tends to make large and sudden
+        upward leaps, equal to the length of any trip that has begun aging
+        out.
       </p>
 
       <hr />
