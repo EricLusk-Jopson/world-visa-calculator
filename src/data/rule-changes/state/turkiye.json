@@ -3438,11 +3438,11 @@
               "source": {
                 "$source": "Turkiye.mfaVisaInfo"
               },
-              "text": "A multiple-entry e-Visa allowing a 30-day stay is available via dtvgroup.com.tr (not www.evisa.gov.tr). Alternatively, a multiple-entry sticker visa allowing a 90-day stay may be obtained from Turkish representations abroad. Official passport holders are visa-free for stays of up to 30 days."
+              "text": "A multiple-entry e-Visa (valid 180 days, stays of up to 30 days) is available via www.evisa.gov.tr. Official passport holders are visa-free for up to 30 days per entry, within 90 days in any 180-day period."
             }
           ],
           "preAuth": {
-            "applicationUrl": "https://dtvgroup.com.tr/en/",
+            "applicationUrl": "https://evisa.gov.tr/en",
             "authValidityDays": null,
             "multiEntry": true,
             "name": "Türkiye e-Visa (30 days, multiple entry)",
