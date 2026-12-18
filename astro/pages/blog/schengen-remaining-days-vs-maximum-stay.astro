@@ -1,0 +1,562 @@
+---
+/**
+ * Blog post: The Border Officer Said 7 Days. You Planned for 90. You're Both Right.
+ * URL: /blog/schengen-remaining-days-vs-maximum-stay
+ *
+ * Static Astro page, rendered to plain HTML at build time.
+ */
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LandingNav from "../../components/LandingNav.astro";
+import Footer from "../../components/Footer.astro";
+---
+
+<BaseLayout
+  title="The Border Officer Said 7 Days. You Planned for 90. You're Both Right."
+  description="In the Schengen Area, remaining days and maximum stay are two different numbers. Here's why a border officer can tell you that you have 7 days left while you can legally stay until late January, and how to tell which number you're looking at."
+  canonicalUrl="https://eurovisacalculator.com/blog/schengen-remaining-days-vs-maximum-stay"
+>
+  <LandingNav />
+
+  <article class="article">
+    <div class="article__top-back">
+      <a href="/blog" class="article__back-link">← Back to blog</a>
+    </div>
+
+    <header class="article__header">
+      <p class="article__tag">Blog</p>
+
+      <h1 class="article__title">
+        The Border Officer Said 7 Days. You Planned for 90. You're Both Right.
+      </h1>
+
+      <p class="article__meta">December 18, 2026 · 6 min read</p>
+
+      <p class="article__audience">
+        <strong>This post is for you if:</strong> upon arriving in the
+        Schengen Area, a border officer, the EES, or a calculator gave you a
+        much lower number of days than you expected, and you want to know
+        which number to trust.
+        <br/>
+        <br/>
+        <strong>It's probably not necessary if:</strong> your last trip ended
+        more than 180 days ago, or this is your first trip. With no earlier
+        days in your window, both numbers are the same.
+      </p>
+    </header>
+
+    <div class="article__body">
+      <p>
+        In November 2026, a friend of a Japanese traveler posted a question
+        to r/SchengenVisa. The traveler had spent 87 days in the Schengen
+        Area that spring and summer, left for three months, and was coming
+        back through Poland on 31 October. Her plan was to stay until late
+        January, but on arrival, the border officer told her she had only 7
+        days left. Cue concern.
+      </p>
+
+      <p>
+        After ruling out an EES miscount, she turned to Reddit, where
+        commenters pointed out that she and the officer were both right.
+        Each of their numbers answered a different question, even though the
+        gap between them was close to three months.
+      </p>
+
+      <p>
+        If you've come back to the Schengen Area and heard a number much
+        lower than the one you planned around, you may be in the same
+        position. I'll walk through her dates below so you can see where
+        each number comes from.
+      </p>
+
+      <hr />
+
+      <h2>Two numbers hide behind the "days left" label</h2>
+
+      <p>
+        The 90/180 rule gives you an allowance of 90 days in any 180-day
+        period. To check it on a given day, you look back over the 180 days
+        ending on that day, which I'll call your window, and count every day
+        you spent in the Schengen Area. If the count is 90 or less, you're
+        compliant with the rule and allowed to enter. As your window moves
+        forward one day at a time, your oldest days eventually drop out of
+        it and return to your allowance.
+      </p>
+
+      <p>
+        Your <strong>remaining days</strong> are 90 minus the days you've
+        used in the window ending today. This number tells you how much of
+        your allowance is unused right now.
+      </p>
+
+      <p>
+        Your <strong>maximum stay</strong> is how many days in a row you can
+        stay from today before any 180-day window goes over 90. It tells you
+        your last legal day if you stay from today onward.
+      </p>
+
+      <p>
+        When there are no earlier trips in your window, the two numbers are
+        the same. But if you have multiple trips in your window, the
+        "remaining" and "max-stay" numbers can differ dramatically if any
+        earlier trip will age out during your current visit. This happens
+        because while the window moves, an aging, earlier trip and an
+        ongoing trip will counteract one another. Each day of your current
+        trip consumes a day from your remaining allowance, and each day of
+        an earlier trip leaving the window returns one. The two cancel out,
+        so your remaining days can sit unchanged for weeks.
+      </p>
+
+      <p>
+        These numbers answer different questions and they change
+        differently over time, too. A traveler's remaining allowance changes
+        gradually, one day at a time. Due to this interplay of old and
+        ongoing trips, however, the same traveler's max stay tends to make
+        large and sudden upward leaps.
+      </p>
+
+      <hr />
+
+      <h2>The traveler's dates, day by day</h2>
+
+      <p>
+        The dates below are reconstructed from her account to make the maths
+        easy to follow, so treat them as an illustration of her situation
+        rather than a quote from the thread.
+      </p>
+
+      <div class="table-wrap">
+        <table class="rule-table">
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">What happened</th>
+              <th scope="col">Days used in the 180-day window</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>30 April to 25 July 2026</td>
+              <td>First stay</td>
+              <td>87 days</td>
+            </tr>
+            <tr>
+              <td>26 July to 30 October 2026</td>
+              <td>Away (97 days)</td>
+              <td>No change</td>
+            </tr>
+            <tr>
+              <td>31 October 2026</td>
+              <td>Re-entry through Poland</td>
+              <td>83 (82 days of the first stay, plus the entry day)</td>
+            </tr>
+            <tr>
+              <td>31 October 2026 to 21 January 2027</td>
+              <td>In the Schengen Area</td>
+              <td>Stays at 83</td>
+            </tr>
+            <tr>
+              <td>22 January 2027</td>
+              <td>First day the count rises</td>
+              <td>84</td>
+            </tr>
+            <tr>
+              <td>28 January 2027</td>
+              <td>Last legal day</td>
+              <td>90</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        On 31 October, her window reaches back to 5 May. Five days of her
+        first stay (30 April to 4 May) have already aged out, leaving 82,
+        and her entry day makes 83. Ninety minus 83 is 7, the number the
+        officer gave her.
+      </p>
+
+      <p>
+        From then on, each day she spends adds one to her count, and each
+        day of her first stay leaving the window takes one away. Her first
+        stay keeps falling off the back of the window until 25 July 2026
+        drops out on 21 January 2027. From 22 January there is nothing left
+        to age out, so her count starts rising, and it reaches 90 on 28
+        January.
+      </p>
+
+      <p>
+        From 31 October to 28 January is 90 days in a row. She arrived with
+        7 remaining days and can legally stay for 90.
+      </p>
+
+      <p>
+        The{" "}
+        <a
+          href="https://home-affairs.ec.europa.eu/document/download/c6b8be91-871c-4e5a-bf11-d260d4488020_en?filename=short_stay_schengen_calculator_user_manual_en.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Commission's user manual</a
+        > for its calculator gives a shortcut for cases like hers: an
+        uninterrupted absence of 90 days allows a new stay of up to 90 days.
+        She had been away for 97.
+      </p>
+
+      <hr />
+
+      <h2>Which number the officer is looking at</h2>
+
+      <p>
+        The{" "}
+        <a
+          href="https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"
+          target="_blank"
+          rel="noopener noreferrer"
+          >European Commission's short-stay calculator</a
+        > has two modes, Control and Planning. Control mode checks your
+        trips on a given day. If you're within the rule, it says there's no
+        overstay and gives the last day you could stay ("Possible stay until
+        dd/mm/yy"). Planning mode takes a future entry date and tells you how
+        many days the stay may be authorized for. If you entered her dates in
+        either mode, you'd get her maximum stay: a last day of 28 January
+        2027, or a stay of up to 90 days. Neither mode shows a
+        remaining-days figure on its own.
+      </p>
+
+      <p>
+        When an officer checks you at the border, the question is whether
+        you're within the rule on that day. The manual describes the check
+        as looking back over the 180 days from your entry or from the day of
+        the check. What the EES shows the officer isn't something I've been
+        able to find published, so I can't tell you which number was on her
+        screen. A 7 matches her remaining days exactly, though.
+      </p>
+
+      <p>
+        If an officer tells you that you have 7 days left, the figure counts
+        the unused days of your allowance on that date. Whether you can stay
+        longer depends on how many old days age out while you're here.
+      </p>
+
+      <hr />
+
+      <h2>How to fix the miscommunication</h2>
+
+      <p>
+        When you talk to an officer, quote your last legal day. If you say
+        "I have 90 days" and the screen says 7, you'll be talking past each
+        other. "My last legal day is 28 January" is something the officer
+        can check against their record.
+      </p>
+
+      <p>
+        I'd also carry the working: a printout or screenshot that lists
+        each of your trips and shows the count on your planned exit date.
+        And plan your trip around your last legal day. If an earlier trip is
+        still in your window, your remaining days on arrival won't tell you
+        when you have to leave. Keep in mind that the officer has the final
+        say. Even the Commission's manual calls its calculator a helping
+        tool only, and leaves the decision on your authorized stay to the
+        border guards.
+      </p>
+
+      <p>
+        If the two numbers still don't line up after you've accounted for
+        all of this, the record itself may be wrong. I've written about{" "}
+        <a href="/blog/ees-says-your-trip-is-not-ok">EES disputes</a>,
+        including how to find out whose count is off and how to get your
+        record corrected.
+      </p>
+
+      <hr />
+
+      <h2>Check your own dates</h2>
+
+      <p>
+        I built EuroVisaCalculator to show both numbers for any date: the
+        days used in your window and your last legal day (the "Latest exit"
+        date) if you stay from that date.{" "}
+        <a href="/app?v=2&n=You&t=7f47hi%3A0%3A1%2C7k87mp%3A0%3A1&p=JP&nosave"
+          >Open this example in the calculator</a
+        > to see her two trips, then swap in your own dates.
+      </p>
+
+      <hr />
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>Why did the border officer say I only have 7 days?</h3>
+      <p>
+        The officer is probably reporting your remaining days: 90 minus the
+        days you've spent in the Schengen Area in the last 180, counting
+        your entry day. This figure doesn't account for older days that
+        will age out while you're here.
+      </p>
+
+      <h3>Can I stay longer than my remaining days?</h3>
+      <p>
+        Often, yes. If an earlier trip is still in your 180-day window, each
+        day of it that ages out frees up a day for you. Your maximum stay
+        can be far longer than your remaining days on arrival.
+      </p>
+
+      <h3>When are remaining days and maximum stay the same?</h3>
+      <p>
+        When none of your earlier days will age out during your stay. On a
+        first trip, or once 180 days have passed since your last exit, the
+        two numbers match.
+      </p>
+
+      <h3>Which number should I plan around?</h3>
+      <p>
+        Your last legal day. I'd work it out before you travel and carry
+        the working with you.
+      </p>
+
+      <hr />
+
+      <h2>Related reading</h2>
+
+      <ul>
+        <li>
+          <a href="/blog/the-schengen-90-180-rolling-window"
+            >The Schengen 90/180 rolling window</a
+          >
+        </li>
+        <li>
+          <a href="/blog/when-does-schengen-reset"
+            >When does your Schengen allowance reset?</a
+          >
+        </li>
+        <li>
+          <a href="/blog/does-your-entry-day-count-as-a-schengen-day"
+            >Does your entry day count as a Schengen day?</a
+          >
+        </li>
+        <li>
+          <a href="/blog/why-schengen-calculators-give-different-results"
+            >Why Schengen calculators give different results</a
+          >
+        </li>
+        <li>
+          <a href="/blog/ees-says-your-trip-is-not-ok"
+            >EES says your trip is NOT OK?</a
+          >
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>Sources</h2>
+
+      <ul>
+        <li>
+          <a
+            href="https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"
+            target="_blank"
+            rel="noopener noreferrer"
+            >European Commission, Short-stay calculator (Control and
+            Planning modes)</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://home-affairs.ec.europa.eu/document/download/c6b8be91-871c-4e5a-bf11-d260d4488020_en?filename=short_stay_schengen_calculator_user_manual_en.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            >European Commission, User manual for the short-stay "Schengen"
+            calculator</a
+          >
+        </li>
+        <li>Source thread: r/SchengenVisa, November 2026.</li>
+      </ul>
+    </div>
+
+    <div class="article__back">
+      <a href="/blog" class="article__back-link">← Back to blog</a>
+    </div>
+  </article>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .article {
+    min-height: 100vh;
+    background: var(--color-off-white);
+    padding: 128px 24px 96px;
+  }
+
+  .article__top-back {
+    max-width: 680px;
+    margin: 0 auto 32px;
+  }
+
+  .article__header {
+    max-width: 680px;
+    margin: 0 auto 48px;
+  }
+
+  .article__tag {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #00b96b;
+    margin: 0 0 14px;
+  }
+
+  .article__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 400;
+    line-height: 1.2;
+    color: #0c1e3c;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+  }
+
+  .article__meta {
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    color: #8fa0b4;
+    margin: 0 0 20px;
+  }
+
+  .article__audience {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #3d4f65;
+    background: #eef1ea;
+    border-left: 3px solid #00b96b;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 0;
+  }
+
+  .article__audience strong {
+    color: #0c1e3c;
+  }
+
+  .article__body {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .article__body p {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #3d4f65;
+    margin: 0 0 1.25em;
+  }
+
+  .article__body ul {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #3d4f65;
+    margin: 0 0 1.25em;
+    padding-left: 1.4rem;
+  }
+
+  .article__body li {
+    margin-bottom: 0.4em;
+  }
+
+  .article__body h2 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: #0c1e3c;
+    margin: 2.25rem 0 0.75rem;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+
+  .article__body h3 {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0c1e3c;
+    margin: 1.75rem 0 0.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .article__body hr {
+    border: none;
+    border-top: 1px solid #e0dbd3;
+    margin: 2.5rem 0;
+  }
+
+  .article__body a {
+    color: #00b96b;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.18s;
+  }
+
+  .article__body a:hover {
+    border-bottom-color: #00b96b;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0 1.75rem;
+    border-radius: 10px;
+    border: 1px solid #e0dbd3;
+  }
+
+  .rule-table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 560px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+  }
+
+  .rule-table th,
+  .rule-table td {
+    padding: 9px 14px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f4;
+    vertical-align: top;
+  }
+
+  .rule-table thead th {
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.01em;
+    background: #f7f8f6;
+    color: #0c1e3c;
+  }
+
+  .rule-table td {
+    color: #3d4f65;
+  }
+
+  .rule-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .article__back {
+    max-width: 680px;
+    margin: 48px auto 0;
+    padding-top: 32px;
+    border-top: 1px solid #e0dbd3;
+  }
+
+  .article__back-link {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #5a6a82;
+    text-decoration: none;
+    transition: color 0.18s;
+  }
+
+  .article__back-link:hover {
+    color: #0c1e3c;
+  }
+</style>
