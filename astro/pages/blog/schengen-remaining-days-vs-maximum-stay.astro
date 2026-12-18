@@ -35,42 +35,33 @@ import StayExplorer from "../../components/StayExplorer.astro";
       <p class="article__meta">December 18, 2026 · 6 min read</p>
 
       <p class="article__audience">
-        <strong>This post is for you if:</strong> upon arriving in the
-        Schengen Area, a border officer, the EES, or a calculator gave you a
-        much lower number of days than you expected, and you want to know
-        which number to trust.
+        <strong>This post is for you if:</strong> a border officer or the
+        EES stated that you're allowed fewer days in Schengen than you
+        expected.
         <br/>
         <br/>
-        <strong>It's probably not necessary if:</strong> your last trip ended
-        more than 180 days ago, or this is your first trip. With no earlier
-        days in your window, both numbers are the same.
+        <strong>It's probably not necessary if:</strong> this is your first
+        trip in over 180 days.
       </p>
     </header>
 
     <div class="article__body">
       <p>
-        In November 2026, a friend of a Japanese traveler posted a question
-        to r/SchengenVisa. The traveler had spent 87 days in the Schengen
-        Area that spring and summer, left for three months, and was coming
-        back through Poland on 31 October. Her plan was to stay until late
-        January, but on arrival, the border officer told her she had only 7
-        days left. Cue concern.
+        In November 2026, a traveler posed a question to r/SchengenVisa.
+        She'd spent 87 days in the Schengen Area earlier that year, then
+        left for three months and was coming back through Poland. She
+        planned to stay for several more months, and her itinerary was
+        legal and well-planned. But on arrival, the border officer told her
+        she had only 7 days remaining. Cue concern.
       </p>
 
       <p>
         After ruling out{" "}
-        <a href="/blog/ees-says-your-trip-is-not-ok">an EES miscount</a>, she
-        turned to Reddit, where
-        commenters pointed out that she and the officer were both right.
-        Each of their numbers answered a different question, even though the
-        gap between them was close to three months.
-      </p>
-
-      <p>
-        If you've come back to the Schengen Area and heard a number much
-        lower than the one you planned around, you may be in the same
-        position. I'll walk through her dates below so you can see where
-        each number comes from.
+        <a href="/blog/ees-says-your-trip-is-not-ok">an EES miscount</a>,
+        she turned to Reddit. There, commenters pointed out that she and
+        the officer were both correct, even though their numbers differed
+        by almost three months. The problem was a lack of clarity about
+        which number was being reported.
       </p>
 
       <hr />
@@ -78,27 +69,45 @@ import StayExplorer from "../../components/StayExplorer.astro";
       <h2>Two numbers hide behind the "days left" label</h2>
 
       <p>
-        The{" "}
-        <a href="/blog/the-schengen-90-180-rolling-window">90/180 rule</a>
+        Schengen's{" "}
+        <a href="/blog/the-schengen-90-180-rolling-window">90/180 rule</a>{" "}
         gives you an <strong>allowance</strong> of 90 days in any 180-day
-        period. To check it on a given day, you look back over the 180 days
-        ending on that day, which I'll call your <strong>window</strong>, and
-        count every day you spent in the Schengen Area. If the count is 90 or
-        less, you're compliant with the rule and allowed to enter. As your
-        window moves forward one day at a time, your oldest days eventually
-        drop out of it and return to your allowance.
+        rolling <strong>window</strong>. Checking whether you're allowed
+        into the Schengen Area is a matter of looking backward at your
+        window ending today and counting the days you've spent inside it.
+        It's easy to do and gives a clear yes/no answer, which is the
+        question a border officer is concerned with: it's their job to
+        confirm that an arriving traveler is allowed in.
       </p>
+
+      <p>
+        For the traveler planning an itinerary, though, the perspective is
+        mostly forward-looking. They want to know how long they can legally
+        stay. This gets complicated if they have earlier Schengen entries
+        or want to split their allowance across multiple re-entries, which
+        is why people turn to calculators like{" "}
+        <a href="/app">EuroVisaCalculator</a>.
+      </p>
+
+      <p>These different interests produce two different numbers:</p>
 
       <p>
         Your <strong>remaining days</strong> tell you how much of your
-        allowance is unused right now. It's 90 minus the days you've used in
-        the window ending today.
+        allowance is unused right now. It's the difference between 90 and
+        the days you've already used in the window. This is what matters to
+        the border authority: if it's 0 or less, they're supposed to deny
+        your entry.
       </p>
 
       <p>
-        Your <strong>maximum stay</strong> tells you your last legal day if
-        you stay from today onward. It's how many days in a row you can stay
-        from today before any 180-day window goes over 90.
+        Your <strong>maximum stay</strong>, on the other hand, tells you
+        the last legal day you can stay if you remain from today onward.
+        Its calculation is more complicated, since it depends on your
+        travel history and can change dramatically from one day to the
+        next. Ultimately, it's how many days in a row you can stay from
+        today before any future 180-day window goes over 90, and it's the
+        number that decides whether your travel plans stay legal down the
+        line.
       </p>
 
       <p>
@@ -130,15 +139,13 @@ import StayExplorer from "../../components/StayExplorer.astro";
       </p>
 
       <StayExplorer
-        caption="Example: three Schengen trips"
+        caption="Example: a single 90-day trip"
         trips={[
-          { label: "Trip 1", entryDate: "2025-01-15", exitDate: "2025-01-24" },
-          { label: "Trip 2", entryDate: "2025-03-01", exitDate: "2025-05-19" },
-          { label: "Trip 3", entryDate: "2025-09-18", exitDate: "2025-12-16" },
+          { label: "Trip", entryDate: "2025-04-01", exitDate: "2025-06-29" },
         ]}
-        timelineStart="2025-01-01"
-        timelineEnd="2026-02-01"
-        initialDate="2025-09-18"
+        timelineStart="2025-02-01"
+        timelineEnd="2025-09-01"
+        initialDate="2025-05-15"
       />
 
       <hr />
@@ -248,41 +255,20 @@ import StayExplorer from "../../components/StayExplorer.astro";
 
       <hr />
 
-      <h2>Which number the officer is looking at</h2>
-
-      <p>
-        The{" "}
-        <a
-          href="https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"
-          target="_blank"
-          rel="noopener noreferrer"
-          >European Commission's short-stay calculator</a
-        > has two modes, Control and Planning, and neither reports a
-        remaining-days figure on its own. Plenty of third-party calculators
-        blur the distinction anyway, which is one of the reasons{" "}
-        <a href="/blog/why-schengen-calculators-give-different-results"
-          >two calculators can give you different answers</a
-        > for the same dates.
-      </p>
+      <h2>Which number the officer is looking at and how to fix a miscommunication</h2>
 
       <p>
         An officer at the border only needs to answer one question: can you
-        legally enter today? That's your remaining allowance, not your
-        maximum stay, and the Commission's manual describes the check the
-        same way: looking back 180 days from entry or from the day of the
-        check. In our traveler's case, that's exactly what showed up on the
-        screen: a 7.
+        legally enter today? That's answered by your remaining allowance,
+        not your maximum stay. In our traveler's case, that's exactly why
+        she was told seven days remained.
       </p>
 
-      <hr />
-
-      <h2>How to fix the miscommunication</h2>
-
       <p>
-        Expect the mismatch rather than arguing with it. The officer's
-        number will usually be your remaining days; yours is more likely
-        the maximum stay you planned around. Don't volunteer your maximum
-        stay unless they ask how long you intend to stay.
+        It's best to expect the mismatch rather than arguing with it. The
+        officer's number will usually be your remaining days; yours is more
+        likely the maximum stay you planned around. Don't volunteer your
+        maximum stay unless they ask how long you intend to stay.
       </p>
 
       <p>
