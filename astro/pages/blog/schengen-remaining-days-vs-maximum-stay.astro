@@ -130,17 +130,19 @@ import StayExplorer from "../../components/StayExplorer.astro";
       </p>
 
       <p>
-        Try it below: two 90-day Schengen trips, several months apart. Move
-        the date to the start of the second trip and watch remaining days
-        and max stay pull apart, then move it forward and watch max stay
-        catch up as the first trip ages out.
+        Try it below: a short 10-day trip, then an 80-day trip, then a
+        90-day trip several months later. Move the date to the start of the
+        last trip and watch remaining days and max stay pull apart, then
+        move it forward and watch max stay catch up as the earlier trips
+        age out.
       </p>
 
       <StayExplorer
-        caption="Example: two Schengen trips"
+        caption="Example: three Schengen trips"
         trips={[
-          { label: "Trip 1", entryDate: "2025-03-01", exitDate: "2025-05-29" },
-          { label: "Trip 2", entryDate: "2025-09-18", exitDate: "2025-12-16" },
+          { label: "Trip 1", entryDate: "2025-02-15", exitDate: "2025-02-24" },
+          { label: "Trip 2", entryDate: "2025-03-01", exitDate: "2025-05-19" },
+          { label: "Trip 3", entryDate: "2025-09-18", exitDate: "2025-12-16" },
         ]}
         timelineStart="2025-01-01"
         timelineEnd="2026-02-01"

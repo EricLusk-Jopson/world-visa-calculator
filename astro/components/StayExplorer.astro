@@ -239,6 +239,26 @@ const config = {
     </div>
   </figure>
 
+  <div class="se-chart">
+    <p class="se-chart-heading">Both numbers across this timeline</p>
+    <svg
+      viewBox={`0 0 ${CHART_W} ${CHART_H}`}
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Chart of remaining days and maximum stay across the timeline."
+    >
+      <polyline class="se-line-remaining" points={remainingPoints} />
+      <polyline class="se-line-maxstay" points={maxStayPoints} />
+      <line class="se-chart-cursor" data-chart-cursor="true" x1={initialChartX} x2={initialChartX} y1="0" y2={CHART_H} />
+      <circle class="se-dot-remaining" data-dot-remaining="true" r="3.5" cx={initialChartX} cy={initialChartYRemaining} />
+      <circle class="se-dot-maxstay" data-dot-maxstay="true" r="3.5" cx={initialChartX} cy={initialChartYMaxStay} />
+    </svg>
+    <div class="se-legend">
+      <span><i class="se-swatch se-swatch-remaining" aria-hidden="true"></i>Remaining days</span>
+      <span><i class="se-swatch se-swatch-maxstay" aria-hidden="true"></i>Max stay</span>
+    </div>
+  </div>
+
   <div class="se-controls" data-controls="true" hidden>
     <label class="se-slider-label">
       <span class="se-slider-heading">
@@ -270,51 +290,6 @@ const config = {
       <dd><strong data-maxstay="true">{initialMaxStay}</strong><span> days</span></dd>
     </div>
   </dl>
-
-  <div class="se-chart">
-    <p class="se-chart-heading">Both numbers across this timeline</p>
-    <svg
-      viewBox={`0 0 ${CHART_W} ${CHART_H}`}
-      preserveAspectRatio="none"
-      role="img"
-      aria-label="Chart of remaining days and maximum stay across the timeline."
-    >
-      <polyline class="se-line-remaining" points={remainingPoints} />
-      <polyline class="se-line-maxstay" points={maxStayPoints} />
-      <line class="se-chart-cursor" data-chart-cursor="true" x1={initialChartX} x2={initialChartX} y1="0" y2={CHART_H} />
-      <circle class="se-dot-remaining" data-dot-remaining="true" r="3.5" cx={initialChartX} cy={initialChartYRemaining} />
-      <circle class="se-dot-maxstay" data-dot-maxstay="true" r="3.5" cx={initialChartX} cy={initialChartYMaxStay} />
-    </svg>
-    <div class="se-legend">
-      <span><i class="se-swatch se-swatch-remaining" aria-hidden="true"></i>Remaining days</span>
-      <span><i class="se-swatch se-swatch-maxstay" aria-hidden="true"></i>Max stay</span>
-    </div>
-  </div>
-
-  <table class="se-trips">
-    <caption class="se-sr-only">Trip durations and the days counted in the selected window</caption>
-    <thead>
-      <tr>
-        <th scope="col">Trip</th>
-        <th scope="col">Full length</th>
-        <th scope="col">In window</th>
-      </tr>
-    </thead>
-    <tbody>
-      {tripDays.map((trip, i) => (
-        <tr>
-          <th scope="row">
-            <span class="se-trip-name">{trip.label}</span>
-            <span class="se-trip-dates">
-              {formatLong(trip.startDay)} – {formatLong(trip.endDay)}
-            </span>
-          </th>
-          <td>{trip.endDay - trip.startDay + 1}<span> days</span></td>
-          <td><strong data-trip-count={i}>{initialCounts[i]}</strong> <span data-trip-unit={i}>days</span></td>
-        </tr>
-      ))}
-    </tbody>
-  </table>
 
   <p class="se-sr-only" data-announcement="true" role="status" aria-live="polite" aria-atomic="true"></p>
 </stay-explorer>
@@ -376,8 +351,6 @@ const config = {
               const bar = query(`[data-bar="${i}"]`);
               bar.style.left = `${counted ? (100 * (overlapStart - trip.startDay)) / duration : 0}%`;
               bar.style.width = `${(100 * counted) / duration}%`;
-              query(`[data-trip-count="${i}"]`).textContent = String(counted);
-              query(`[data-trip-unit="${i}"]`).textContent = counted === 1 ? "day" : "days";
               return `${trip.label}: ${counted} of ${duration} days counted.`;
             })
             .join(" ");
@@ -774,62 +747,6 @@ const config = {
   }
   .se-swatch-maxstay {
     background: var(--se-navy);
-  }
-  .se-trips {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 18px 0 0;
-    color: var(--se-navy);
-    table-layout: fixed;
-    font-variant-numeric: tabular-nums;
-  }
-  .se-trips th,
-  .se-trips td {
-    border: 0;
-    padding: 10px 0;
-    text-align: right;
-    font-size: 12px;
-    background: transparent;
-  }
-  .se-trips th:first-child {
-    text-align: left;
-    width: 52%;
-  }
-  .se-trips thead th {
-    padding: 0 0 7px;
-    font-size: 10px;
-    color: var(--se-muted);
-    font-weight: 500;
-    border-bottom: 1px solid #e3e9ed;
-  }
-  .se-trips thead th:first-child {
-    font-size: 12px;
-    font-weight: 650;
-    color: var(--se-navy);
-  }
-  .se-trips tbody tr + tr > * {
-    border-top: 1px solid #edf1f4;
-  }
-  .se-trip-name {
-    display: block;
-    font-weight: 650;
-    font-size: 12px;
-  }
-  .se-trip-dates {
-    display: block;
-    margin-top: 2px;
-    color: var(--se-muted);
-    font-weight: 400;
-    font-size: 11px;
-  }
-  .se-trips td > span {
-    font-size: 10px;
-    color: var(--se-muted);
-  }
-  .se-trips td strong {
-    color: var(--se-green);
-    font-weight: 700;
-    font-size: 14px;
   }
   .se-sr-only {
     position: absolute;
