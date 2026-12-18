@@ -9,6 +9,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import LandingNav from "../../components/LandingNav.astro";
 import Footer from "../../components/Footer.astro";
+import StayExplorer from "../../components/StayExplorer.astro";
 ---
 
 <BaseLayout
@@ -128,6 +129,24 @@ import Footer from "../../components/Footer.astro";
         out.
       </p>
 
+      <p>
+        Try it below: two 90-day Schengen trips, several months apart. Move
+        the date to the start of the second trip and watch remaining days
+        and max stay pull apart, then move it forward and watch max stay
+        catch up as the first trip ages out.
+      </p>
+
+      <StayExplorer
+        caption="Example: two Schengen trips"
+        trips={[
+          { label: "Trip 1", entryDate: "2025-03-01", exitDate: "2025-05-29" },
+          { label: "Trip 2", entryDate: "2025-09-18", exitDate: "2025-12-16" },
+        ]}
+        timelineStart="2025-01-01"
+        timelineEnd="2026-02-01"
+        initialDate="2025-09-18"
+      />
+
       <hr />
 
       <h2>The traveler's dates, day by day</h2>
@@ -181,6 +200,22 @@ import Footer from "../../components/Footer.astro";
           </tbody>
         </table>
       </div>
+
+      <p>
+        Drag the date below to 31 October yourself, and watch the gap
+        between her two numbers at its widest.
+      </p>
+
+      <StayExplorer
+        caption="Her two trips"
+        trips={[
+          { label: "First stay", entryDate: "2026-04-30", exitDate: "2026-07-25" },
+          { label: "Second stay", entryDate: "2026-10-31", exitDate: "2027-01-28" },
+        ]}
+        timelineStart="2026-03-15"
+        timelineEnd="2027-02-15"
+        initialDate="2026-10-31"
+      />
 
       <p>
         On 31 October, her window reaches back to 5 May. Five days of her
