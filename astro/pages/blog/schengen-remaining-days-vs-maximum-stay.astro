@@ -218,22 +218,6 @@ import StayExplorer from "../../components/StayExplorer.astro";
       </div>
 
       <p>
-        Drag the date below to 31 October yourself, and watch the gap
-        between her two numbers at its widest.
-      </p>
-
-      <StayExplorer
-        caption="Her two trips"
-        trips={[
-          { label: "First stay", entryDate: "2026-04-30", exitDate: "2026-07-25" },
-          { label: "Second stay", entryDate: "2026-10-31", exitDate: "2027-01-28" },
-        ]}
-        timelineStart="2026-03-15"
-        timelineEnd="2027-02-15"
-        initialDate="2026-10-31"
-      />
-
-      <p>
         On 31 October, her window reaches back to 5 May. Five days of her
         first stay (30 April to 4 May) have already aged out, leaving 82,
         and{" "}
@@ -256,17 +240,16 @@ import StayExplorer from "../../components/StayExplorer.astro";
         7 remaining days and can legally stay for 90.
       </p>
 
-      <p>
-        The{" "}
-        <a
-          href="https://home-affairs.ec.europa.eu/document/download/c6b8be91-871c-4e5a-bf11-d260d4488020_en?filename=short_stay_schengen_calculator_user_manual_en.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Commission's user manual</a
-        > for its calculator gives a shortcut for cases like hers: an
-        uninterrupted absence of 90 days allows a new stay of up to 90 days.
-        She had been away for 97.
-      </p>
+      <StayExplorer
+        caption="Her two trips"
+        trips={[
+          { label: "First stay", entryDate: "2026-04-30", exitDate: "2026-07-25" },
+          { label: "Second stay", entryDate: "2026-10-31", exitDate: "2027-01-28" },
+        ]}
+        timelineStart="2026-03-15"
+        timelineEnd="2027-02-15"
+        initialDate="2026-10-31"
+      />
 
       <hr />
 
