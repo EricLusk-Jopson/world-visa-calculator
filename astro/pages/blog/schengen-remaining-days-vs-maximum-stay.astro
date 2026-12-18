@@ -57,7 +57,9 @@ import Footer from "../../components/Footer.astro";
       </p>
 
       <p>
-        After ruling out an EES miscount, she turned to Reddit, where
+        After ruling out{" "}
+        <a href="/blog/ees-says-your-trip-is-not-ok">an EES miscount</a>, she
+        turned to Reddit, where
         commenters pointed out that she and the officer were both right.
         Each of their numbers answered a different question, even though the
         gap between them was close to three months.
@@ -75,25 +77,27 @@ import Footer from "../../components/Footer.astro";
       <h2>Two numbers hide behind the "days left" label</h2>
 
       <p>
-        The 90/180 rule gives you an allowance of 90 days in any 180-day
+        The{" "}
+        <a href="/blog/the-schengen-90-180-rolling-window">90/180 rule</a>
+        gives you an <strong>allowance</strong> of 90 days in any 180-day
         period. To check it on a given day, you look back over the 180 days
-        ending on that day, which I'll call your window, and count every day
-        you spent in the Schengen Area. If the count is 90 or less, you're
-        compliant with the rule and allowed to enter. As your window moves
-        forward one day at a time, your oldest days eventually drop out of
-        it and return to your allowance.
+        ending on that day, which I'll call your <strong>window</strong>, and
+        count every day you spent in the Schengen Area. If the count is 90 or
+        less, you're compliant with the rule and allowed to enter. As your
+        window moves forward one day at a time, your oldest days eventually
+        drop out of it and return to your allowance.
       </p>
 
       <p>
-        Your <strong>remaining days</strong> are 90 minus the days you've
-        used in the window ending today. This number tells you how much of
-        your allowance is unused right now.
+        Your <strong>remaining days</strong> tell you how much of your
+        allowance is unused right now. It's 90 minus the days you've used in
+        the window ending today.
       </p>
 
       <p>
-        Your <strong>maximum stay</strong> is how many days in a row you can
-        stay from today before any 180-day window goes over 90. It tells you
-        your last legal day if you stay from today onward.
+        Your <strong>maximum stay</strong> tells you your last legal day if
+        you stay from today onward. It's how many days in a row you can stay
+        from today before any 180-day window goes over 90.
       </p>
 
       <p>
@@ -173,8 +177,10 @@ import Footer from "../../components/Footer.astro";
       <p>
         On 31 October, her window reaches back to 5 May. Five days of her
         first stay (30 April to 4 May) have already aged out, leaving 82,
-        and her entry day makes 83. Ninety minus 83 is 7, the number the
-        officer gave her.
+        and{" "}
+        <a href="/blog/does-your-entry-day-count-as-a-schengen-day"
+          >her entry day</a
+        > makes 83. Ninety minus 83 is 7, the number the officer gave her.
       </p>
 
       <p>
@@ -221,7 +227,11 @@ import Footer from "../../components/Footer.astro";
         many days the stay may be authorized for. If you entered her dates in
         either mode, you'd get her maximum stay: a last day of 28 January
         2027, or a stay of up to 90 days. Neither mode shows a
-        remaining-days figure on its own.
+        remaining-days figure on its own. Plenty of third-party calculators
+        blur this distinction, which is one of the reasons{" "}
+        <a href="/blog/why-schengen-calculators-give-different-results"
+          >two calculators can give you different answers</a
+        > for the same dates.
       </p>
 
       <p>
@@ -274,7 +284,7 @@ import Footer from "../../components/Footer.astro";
       <h2>Check your own dates</h2>
 
       <p>
-        I built EuroVisaCalculator to show both numbers for any date: the
+        I built <a href="/app">EuroVisaCalculator</a> to show both numbers for any date: the
         days used in your window and your last legal day (the "Latest exit"
         date) if you stay from that date.{" "}
         <a href="/app?v=2&n=You&t=7f47hi%3A0%3A1%2C7k87mp%3A0%3A1&p=JP&nosave"
@@ -304,8 +314,10 @@ import Footer from "../../components/Footer.astro";
       <h3>When are remaining days and maximum stay the same?</h3>
       <p>
         When none of your earlier days will age out during your stay. On a
-        first trip, or once 180 days have passed since your last exit, the
-        two numbers match.
+        first trip, or once{" "}
+        <a href="/blog/when-does-schengen-reset"
+          >180 days have passed since your last exit</a
+        >, the two numbers match.
       </p>
 
       <h3>Which number should I plan around?</h3>
