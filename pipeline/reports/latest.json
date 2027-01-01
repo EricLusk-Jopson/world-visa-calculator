@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:10:32.387Z",
+  "generatedAt": "2027-01-01T21:27:25.211Z",
   "regions": [
     {
       "region": "Schengen",
@@ -12,10 +12,9 @@
               "field": "direct"
             }
           ],
-          "status": "blocked",
-          "httpStatus": 202,
-          "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
-          "error": "HTTP 202 with no page: bot-protection challenge or site in degraded mode"
+          "status": "live",
+          "httpStatus": 200,
+          "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230"
         },
         {
           "url": "https://publications.europa.eu/resource/celex/02018R1806-20251230",
@@ -57,10 +56,9 @@
               "field": "direct"
             }
           ],
-          "status": "blocked",
-          "httpStatus": 202,
-          "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009R0810-20240628",
-          "error": "HTTP 202 with no page: bot-protection challenge or site in degraded mode"
+          "status": "live",
+          "httpStatus": 200,
+          "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009R0810-20240628"
         },
         {
           "url": "https://publications.europa.eu/resource/celex/02009R0810-20240628",
@@ -287,17 +285,9 @@
       "ruleChecks": [
         {
           "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor",
-          "previousUpdatedAt": "2026-10-08T08:00:54+01:00",
+          "previousUpdatedAt": "2026-12-10T15:00:12+00:00",
           "currentUpdatedAt": "2026-12-10T15:00:12+00:00",
-          "status": "both-changed",
-          "textDiffPreview": "  (k) is applying for entry clearance as a Diplomatic Visa Arrangement visitor, they must also meet the additional requirements at V15A.1. to V15A.4.\n+ Visa penalties\n+ V 4.1A1. If the applicant is a national of Eritrea, entry clearance must not be granted unless one of the exceptions in paragraph V 4.1A2. applies.\n+ V 4.1A2. Paragraph V 4.1A1. does not apply if the applicant otherwise meets the requirements of Appendix V: Visitor and one of the following applies: (a) The applicant is applying for a visit visa und\n+ (a) The applicant is applying for a visit visa under the provisions of the Windrush scheme; or\n+ (b) The applicant intends to come to the UK as an organ donor (provided the additional requirements at paragraphs V 8.1. to V 8.4. are also met); or\n+ (c) A court order requires the applicant to attend court proceedings in person in the UK; or\n+ (d) There are serious and compelling reasons why the applicant should be permitted to visit the UK; or\n+ (e) The applicant is a permanent resident of one of the following countries and intends to undertake one or more of the permitted business activities in paragraphs PA 4. to PA 10.3. of Appendix Visito\n+ (i) Australia; or\n+ (ii) Armenia; or\n+ (iii) Canada; or\n+ (iv) New Zealand; or\n+ (v) Switzerland; or\n+ (f) The applicant is travelling to the UK in connection with an event where His Majesty’s Government has provided binding guarantees or commitments relating to entry clearance and the decision maker i",
-          "linkChanges": [
-            {
-              "text": "Skip past table 1",
-              "currentHref": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor#table-skip-1",
-              "kind": "added"
-            }
-          ],
+          "status": "unchanged",
           "keys": [
             "standardVisitor"
           ],
@@ -546,10 +536,6 @@
             {
               "key": "mfaVisaInfo",
               "field": "direct"
-            },
-            {
-              "key": "eVisaSouthAfrica",
-              "field": "parent"
             }
           ],
           "status": "live",
@@ -583,18 +569,6 @@
           "status": "live",
           "httpStatus": 200,
           "finalUrl": "https://evisa.gov.tr/en"
-        },
-        {
-          "url": "https://dtvgroup.com.tr/en/",
-          "usedBy": [
-            {
-              "key": "eVisaSouthAfrica",
-              "field": "direct"
-            }
-          ],
-          "status": "live",
-          "httpStatus": 200,
-          "finalUrl": "https://dtvgroup.com.tr/en/"
         }
       ],
       "ruleChecks": [
@@ -602,21 +576,7 @@
           "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "both-changed",
-          "textDiffPreview": "  Somalia: Ordinary and official passport holders are required to have visa to enter Türkiye.\n- South Africa: Ordinary passport holders are required to have visa to enter Türkiye. They can obtain multiple entry sticker visas that allow a 90-day stay from Turkish representations abroad or multipl\n+ South Africa: Official passport holders are exempt from visa up to 30 days for each entry provided that they do not exceed 90 days in any 180-day period. Ordinary passport holders are required to have",
-          "linkChanges": [
-            {
-              "text": "Center for Strategic Research",
-              "previousHref": "http://sam.gov.tr/default.tr.mfa",
-              "currentHref": "http://sam.mfa.gov.tr/en",
-              "kind": "target-changed"
-            },
-            {
-              "text": "https://dtvgroup.com.tr",
-              "previousHref": "https://dtvgroup.com.tr/en/",
-              "kind": "removed"
-            }
-          ],
+          "status": "unchanged",
           "keys": [
             "mfaVisaInfo"
           ],
@@ -626,15 +586,7 @@
           "url": "https://www.mfa.gov.tr/consular-info.en.mfa",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "links-changed",
-          "linkChanges": [
-            {
-              "text": "Center for Strategic Research",
-              "previousHref": "http://sam.gov.tr/default.tr.mfa",
-              "currentHref": "http://sam.mfa.gov.tr/en",
-              "kind": "target-changed"
-            }
-          ],
+          "status": "unchanged",
           "keys": [
             "mfaVisaInfo"
           ],
@@ -3795,7 +3747,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/afghanistan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AF"
           ],
@@ -3805,7 +3758,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AF",
             "AL",
@@ -4010,7 +3964,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/albania",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AL"
           ],
@@ -4020,7 +3975,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/algeria",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "DZ"
           ],
@@ -4030,7 +3986,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/andorra",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AD"
           ],
@@ -4040,7 +3997,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/angola",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AO"
           ],
@@ -4050,7 +4008,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/antigua-and-barbuda",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AG"
           ],
@@ -4060,7 +4019,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/argentina",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AR"
           ],
@@ -4070,7 +4030,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/armenia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AM"
           ],
@@ -4080,7 +4041,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/aruba",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AW"
           ],
@@ -4090,7 +4052,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/australia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Visa regime\n- Citizens of Montenegro must own a visa in order to enter and stay in Australia. Australian citizens are allowed visa free-entrance entrance, and are thus able to stay in Montenegro for up to 90 days. \n+ Nationals of Australia may enter, pass through the territory of and stay in Montenegro up to 90 days, with a valid travel document, without a visa.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AU"
           ],
@@ -4100,7 +4063,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/austria",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AT"
           ],
@@ -4111,7 +4075,7 @@
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
           "status": "text-changed",
-          "textDiffPreview": "  VFS Center Baku\n- 96 E Nizami Street, Landmark I Building / second (2nd) floor Baku AZ1010, Republic of Azerbaijan\n+ Caspian Plaza44 Jafar Jabarli Street, Yasamal DistrictBaku, Azerbaijan",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AZ"
           ],
@@ -4121,7 +4085,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahamas",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BS"
           ],
@@ -4131,7 +4096,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bahrain",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BH"
           ],
@@ -4141,7 +4107,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bangladesh",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BD"
           ],
@@ -4151,7 +4118,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/barbados",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BB"
           ],
@@ -4161,7 +4129,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belarus",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Visa regime\n- Citizens of Belarus can, until October 31, 2026, in accordance with concluded international agreements on mutual travel of citizens, enter, pass through the territory, and stay in Montenegro for up to\n+ As of 1 November 2026, citizens of Belarus are required to obtain a visa to enter Montenegro.\n+ Visa applications can be submitted at the following VFS Centre:\n+ VFS Centre Minsk Bobruiskaya 6, Galileo Shopping Mall, 6th Floor, Minsk, Belarus Postal Code: 220006\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BY"
           ],
@@ -4171,7 +4140,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belgium",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BE"
           ],
@@ -4181,7 +4151,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belize",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BZ"
           ],
@@ -4191,7 +4162,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/benin",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BJ"
           ],
@@ -4201,7 +4173,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bhutan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Bhutan require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or c\n+ Contact: Embassy of the Republic of Serbia in New Delhi, Republic of India\n+ Address: 3/50 G Niti Marg, Chanakyapuri, 110021 New Delhi, India\n+ Tel: +91 11 2687 36 61; +91 11 2687 20 73\n+ E-mail: embassyofserbianewdelhi@hotmail.com\n+ Website: https://newdelhi.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "https://newdelhi.mfa.gov.rs",
+              "currentHref": "https://newdelhi.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "BT"
           ],
@@ -4211,7 +4191,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bolivia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BO"
           ],
@@ -4221,7 +4202,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bosnia-and-herzegovina",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BA"
           ],
@@ -4231,7 +4213,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/botswana",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BW"
           ],
@@ -4241,7 +4224,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brazil",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BR"
           ],
@@ -4251,7 +4235,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brunei",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BN"
           ],
@@ -4261,7 +4246,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bulgaria",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "BG"
           ],
@@ -4271,7 +4257,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burkina-faso",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens Burkina Faso require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic o\n+ Contact: the Embassy of the Republic of Serbia in Abuja, the Federal Republic of Nigeria\n+ Address: 11, Rio Negro Close, off Yedseram Street, Maitama District, Аbuja, Nigeria\n+ Phone: +234 / 805 9738141\n+ Email: mail@ambnig.com\n+ serbconsabuja@gmail.com\n+ Website: http://www.abuja.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.abuja.mfa.gov.rs",
+              "currentHref": "http://www.abuja.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "BF"
           ],
@@ -4281,7 +4275,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/burundi",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Burundi require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or \n+ Contact: the Embassy of the Republic of Serbia in Nairobi, the Republic of Kenya\n+ Address: Fortis Tower, Woodvale Grove, 6th floor, Nairobi\n+ Phone: + 254 794588515\n+ Email: srb.consular.kenya@mfa.rs\n+ Website: http://www.nairobi.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.nairobi.mfa.gov.rs",
+              "currentHref": "http://www.nairobi.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "BI"
           ],
@@ -4291,7 +4293,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cabo-verde",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CV"
           ],
@@ -4301,7 +4304,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cambodia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KH"
           ],
@@ -4311,7 +4315,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cameroon",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Cameroon require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or\n+ Contact: the Embassy of the Republic of Serbia in Abuja, the Federal Republic of Nigeria\n+ Address: 11, Rio Negro Close, off Yedseram Street, Maitama District, Аbuja, Nigeria\n+ Phone: +234 / 805 9738141\n+ Email: mail@ambnig.com\n+ serbconsabuja@gmail.com\n+ Website: http://www.abuja.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.abuja.mfa.gov.rs",
+              "currentHref": "http://www.abuja.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "CM"
           ],
@@ -4321,7 +4333,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/canada",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CA"
           ],
@@ -4331,7 +4344,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cayman-islands",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KY"
           ],
@@ -4341,7 +4355,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/central-african-republic",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of the Central African Republic require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to con\n+ Contact: the Embassy of the Republic of Serbia in Kinshasa, the Democratic Republic of the Congo\n+ Address: 112 Avenue de l`Etoile, Gombe, Kinshasa, Congo, Democratic Republic\n+ Phone: +243 97 1594988\n+ +243 99 1045488\n+ Email: serbambakin@gmail.com\n+ Website: http://www.kinshasa.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.kinshasa.mfa.gov.rs",
+              "currentHref": "http://www.kinshasa.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "CF"
           ],
@@ -4351,7 +4373,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chad",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Chad require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or con\n+ Contact: the Embassy of the Republic of Serbia in Kinshasa, the Democratic Republic of the Congo\n+ Address: 112 Avenue de l`Etoile, Gombe, Kinshasa, Congo, Democratic Republic\n+ Phone: +243 97 1594988\n+ +243 99 1045488\n+ Email: serbambakin@gmail.com\n+ Website: http://www.kinshasa.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.kinshasa.mfa.gov.rs",
+              "currentHref": "http://www.kinshasa.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "TD"
           ],
@@ -4361,7 +4391,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chile",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CL"
           ],
@@ -4371,7 +4402,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/china",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CN"
           ],
@@ -4381,7 +4413,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/colombia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CO"
           ],
@@ -4391,7 +4424,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-democratic-republic-of-the",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CD"
           ],
@@ -4401,7 +4435,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/congo-republic",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Nationals of the Republic of Congo are required to obtain a visa to enter Montenegro.Visas may be obtained from diplomatic and consular posts of Montenegro. If you are unable to reach a diplomatic or \n+ Contact: the Embassy of the Republic of Serbia in Kinshasa, the Democratic Republic of the Congo\n+ Address: 112 Avenue de l`Etoile, Gombe, Kinshasa, Congo, Democratic Republic\n+ Phone: +243 97 1594988\n+ +243 99 1045488\n+ Email: serbambakin@gmail.com\n+ Website: http://www.kinshasa.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.kinshasa.mfa.gov.rs",
+              "currentHref": "http://www.kinshasa.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "CG"
           ],
@@ -4411,7 +4453,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/costa-rica",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CR"
           ],
@@ -4421,7 +4464,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/croatia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "HR"
           ],
@@ -4431,7 +4475,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cuba",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CU"
           ],
@@ -4441,7 +4486,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cyprus",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CY"
           ],
@@ -4451,7 +4497,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/czech-republic",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CZ"
           ],
@@ -4461,7 +4508,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/denmark",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "DK"
           ],
@@ -4471,7 +4519,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/djibouti",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "DJ"
           ],
@@ -4481,7 +4530,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominica",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "DM"
           ],
@@ -4491,7 +4541,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/dominican-republic",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "DO"
           ],
@@ -4501,7 +4552,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ecuador",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of the Republic of Ecuador can apply for a Montenegrin visa at the Embassy of Montenegro in the Republic of Argentina in Buenos Aires.\n+ Contact: Embassy of Montenegro in the Republic of Argentina\n+ City:Buenos Aires\n+ Address: Libertad 1173, Piso 1-A Capital federal\n+ Telephone:+5491148166701\n+ Email: argentina@mfa.gov.me\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "argentina@mfa.gov.me",
+              "currentHref": "mailto:argentina@mfa.gov.me",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "EC"
           ],
@@ -4511,7 +4570,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/egypt",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "EG"
           ],
@@ -4521,7 +4581,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/el-salvador",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SV"
           ],
@@ -4531,7 +4592,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/equatorial-guinea",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Equatorial Guinea require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a dipl\n+ Contact: the Embassy of the Republic of Serbia in Luanda, the Republic of Angola\n+ Address: Comandante Nzagi 25/27, Alvalade, Luanda, Republic of Angola\n+ Phone: (+244) 222321421\n+ (+244) 222327240\n+ (+244) 222320393\n+ Fax: (+244) 222321724\n+ Email: serbiaemb@netcabo.co.ao\n+ Website: http://www.luanda.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "serbiaemb@netcabo.co.ao",
+              "currentHref": "mailto:serbiaemb@netcabo.co.ao",
+              "kind": "added"
+            },
+            {
+              "text": "http://www.luanda.mfa.gov.rs",
+              "currentHref": "http://www.luanda.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "GQ"
           ],
@@ -4541,7 +4615,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/eritrea",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Visas may be obtained from diplomatic and consular posts of Montenegro. If you are unable to reach a diplomatic or consular post of Montenegro, you may apply for a visa at the nearest diplomatic or co\n+ Contact: the Embassy of the Republic of Serbia in Nairobi, the Republic of Kenya\n+ Address: Fortis Tower, Woodvale Grove, 6th floor, Nairobi\n+ Phone: + 254 794588515\n+ Email: srb.consular.kenya@mfa.rs\n+ Website: http://www.nairobi.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.nairobi.mfa.gov.rs",
+              "currentHref": "http://www.nairobi.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "ER"
           ],
@@ -4551,7 +4633,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/estonia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "EE"
           ],
@@ -4561,7 +4644,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ethiopia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "ET"
           ],
@@ -4571,7 +4655,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/fiji",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "FJ"
           ],
@@ -4581,7 +4666,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/finland",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "FI"
           ],
@@ -4591,7 +4677,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/france",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "FR"
           ],
@@ -4601,7 +4688,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gabon",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Visa regime\n- Citizens of Gabon require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or co\n+ Citizens of Gabon require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or co\n+ Contact: the Embassy of the Republic of Serbia in Luanda, the Republic of Angola\n+ Address: Comandante Nzagi 25/27, Alvalade, Luanda, Republic of Angola\n+ Phone: (+244) 222321421\n+ (+244) 222327240\n+ (+244) 222320393\n+ Fax: (+244) 222321724\n+ Email: serbiaemb@netcabo.co.ao\n+ Website: http://www.luanda.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "serbiaemb@netcabo.co.ao",
+              "currentHref": "mailto:serbiaemb@netcabo.co.ao",
+              "kind": "added"
+            },
+            {
+              "text": "http://www.luanda.mfa.gov.rs",
+              "currentHref": "http://www.luanda.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "GA"
           ],
@@ -4611,7 +4711,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/gambia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of The Gambia require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic \n+ Contact: the Embassy of the Republic of Serbia in Abuja, the Federal Republic of Nigeria\n+ Address: 11, Rio Negro Close, off Yedseram Street, Maitama District, Аbuja, Nigeria\n+ Phone: +234 / 805 9738141\n+ Email: mail@ambnig.com\n+ serbconsabuja@gmail.com\n+ Website: http://www.abuja.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.abuja.mfa.gov.rs",
+              "currentHref": "http://www.abuja.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "GM"
           ],
@@ -4621,7 +4729,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/georgia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GE"
           ],
@@ -4631,7 +4740,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/germany",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "DE"
           ],
@@ -4641,7 +4751,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ghana",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GH"
           ],
@@ -4651,7 +4762,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/greece",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GR"
           ],
@@ -4661,7 +4773,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/grenada",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GD"
           ],
@@ -4671,7 +4784,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guatemala",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GT"
           ],
@@ -4681,7 +4795,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GN"
           ],
@@ -4691,7 +4806,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guinea-bissau",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GW"
           ],
@@ -4701,7 +4817,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/guyana",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GY"
           ],
@@ -4711,7 +4828,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/haiti",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "HT"
           ],
@@ -4721,7 +4839,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/holy-see-and-sovereign-military-order-of-malta",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "VA"
           ],
@@ -4731,7 +4850,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/honduras",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "HN"
           ],
@@ -4741,7 +4861,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/hungary",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "HU"
           ],
@@ -4751,7 +4872,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iceland",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IS"
           ],
@@ -4761,7 +4883,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IN"
           ],
@@ -4771,7 +4894,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/indonesia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Visa regime\n- Nationals of Indonesia are required to obtain a visa to enter Montenegro.\n- Visas may be obtained from diplomatic and consular posts of Montenegro. If you are unable to reach a diplomatic or consular post of Montenegro, you may apply for a visa at the nearest diplomatic or co\n- Contact: the Embassy of the Republic of Serbia in Jakarta, the Republic of IndonesiaAddress: Jl. HOS Cokroaminoto 109, Menteng 10310, Jakarta Pusat, Indonesia Phone: + 6221 / 314-35-60+ 6221 / 314-37-\n+ Citizens of Indonesia are required to obtain a visa to enter Montenegro. The competent authorities for visa issuance are the diplomatic and consular missions of Montenegro.\n+ Visa applications can also be submitted at the following VFS Centre:\n+ VFS Centre Jakarta3rd Floor, L3-09, Kuningan City Mall, Jl. Prof. Dr. Satrio Kav 18, Setiabudi, Kuningan, Jakarta Selatan, Indonesia 12940.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "embjakarta@serbian-embassy.org",
+              "previousHref": "mailto:embjakarta@serbian-embassy.org",
+              "kind": "removed"
+            },
+            {
+              "text": "http://www.jakarta.mfa.gov.rs",
+              "previousHref": "http://www.jakarta.mfa.gov.rs/",
+              "kind": "removed"
+            }
+          ],
           "keys": [
             "ID"
           ],
@@ -4781,7 +4917,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iran",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IR"
           ],
@@ -4791,7 +4928,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iraq",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IQ"
           ],
@@ -4801,7 +4939,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ireland",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IE"
           ],
@@ -4811,7 +4950,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/israel",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IL"
           ],
@@ -4821,7 +4961,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/italy",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "IT"
           ],
@@ -4831,7 +4972,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ivory-coast-cote-divoire",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CI"
           ],
@@ -4841,7 +4983,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jamaica",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "JM"
           ],
@@ -4851,7 +4994,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/japan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "JP"
           ],
@@ -4861,7 +5005,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/jordan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Visa regime\n- Nationals of Jordan are required to obtain a visa to enter Montenegro.\n- Visas may be obtained from diplomatic and consular posts of Montenegro. If you are unable to reach a diplomatic or consular post of Montenegro, you may apply for a visa at the Embassy of the Republic \n- Contact: the Embassy of Bosnia and Hercegovina in Amman, the Hashemite Kingdom of JordanAddress: Sweifieh, Said al-Mufti str. No. 67, P.O.Box 850836 Amman 11185, Jordan Phone: + (962 6) 58 56 921Fax: \n+ Citizens of Jordan are required to obtain a visa to enter Montenegro.\n+ The competent authorities for visa issuance are the diplomatic and consular missions of Montenegro.\n+ Visa applications can also be submitted at the following VFS Centre:\n+ VFS Centre AmmanAbdul Raheem Al-Haj Moh'd St., Galleria Mall, Building No. 56, 1st Floor, Sweifieh, Amman.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "amman@bhembassyjo.com",
+              "previousHref": "mailto:amman@bhembassyjo.com",
+              "kind": "removed"
+            }
+          ],
           "keys": [
             "JO"
           ],
@@ -4871,7 +5023,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kazakhstan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KZ"
           ],
@@ -4881,7 +5034,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kenya",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KE"
           ],
@@ -4891,7 +5045,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kiribati",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KI"
           ],
@@ -4901,7 +5056,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-democratic-peoples-republic-of-north-korea",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KP"
           ],
@@ -4911,7 +5067,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-republic-of-south-korea",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KR"
           ],
@@ -4921,7 +5078,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kosovo",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "XK"
           ],
@@ -4931,7 +5089,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kuwait",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Visa regime\n- Citizens of Kuwait must possess a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular representations of Montenegro. If you are unable to contact a dip\n+ Citizens of Kuwait are required to obtain a visa to enter Montenegro.\n+ The competent authorities for visa issuance are the diplomatic and consular missions of Montenegro.\n+ Visa applications can be submitted at the following VFS Centre:\n+ VFS Centre Kuwait CityOula Tower, Level 4, Khalid Bin Al Walid Street, Sharq, Kuwait City\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KW"
           ],
@@ -4941,7 +5100,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kyrgyzstan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KG"
           ],
@@ -4951,7 +5111,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/laos",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LA"
           ],
@@ -4961,7 +5122,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/latvia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LV"
           ],
@@ -4971,7 +5133,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lebanon",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LB"
           ],
@@ -4981,7 +5144,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lesotho",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Lesotho require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or \n+ Contact: the Embassy of the Republic of Serbia in Pretoria, the Republic of South Africa\n+ Address: 163, Marais Street, Brooklyn 0181 P.O. Box 13026, Hatfield 0028, Pretoria South Africa\n+ Phone: + 2712 460 56 26; + 2712 460 61 03\n+ Fax: + 2712 460 60 03\n+ Email: info@srbembassy.org.za\n+ Site: www.pretoria.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "info@srbembassy.org.za",
+              "currentHref": "mailto:info@srbembassy.org.za",
+              "kind": "added"
+            },
+            {
+              "text": "www.pretoria.mfa.gov.rs",
+              "currentHref": "http://www.pretoria.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "LS"
           ],
@@ -4991,7 +5167,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liberia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Vizni režim\n- Državljanima Liberije potrebna je viza za ulazak u Crnu Goru. Za izdavanje vize nadležna su diplomatsko-konzularna predstavništva Crne Gore. Ukoliko nijeste u mogućnosti da se obratite diplomatsko-kon\n+ Citizens of Liberia are required to obtain a visa to enter Montenegro. Visas are issued by the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or consular mis\n+ Contact: the Embassy of the Republic of Serbia in Abuja, the Federal Republic of Nigeria\n+ Address: 11, Rio Negro Close, off Yedseram Street, Maitama District, Аbuja, Nigeria\n+ Phone: +234 / 805 9738141\n+ Email: mail@ambnig.com\n+ serbconsabuja@gmail.com\n+ Website: http://www.abuja.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.abuja.mfa.gov.rs",
+              "currentHref": "http://www.abuja.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "LR"
           ],
@@ -5001,7 +5185,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/libya",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LY"
           ],
@@ -5011,7 +5196,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liechtenstein",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LI"
           ],
@@ -5021,7 +5207,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lithuania",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LT"
           ],
@@ -5031,7 +5218,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/luxembourg",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LU"
           ],
@@ -5041,7 +5229,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/madagascar",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MG"
           ],
@@ -5051,7 +5240,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malawi",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MW"
           ],
@@ -5061,7 +5251,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malaysia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MY"
           ],
@@ -5071,7 +5262,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/maldives",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MV"
           ],
@@ -5081,7 +5273,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mali",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Mali require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or con\n+ Contact: Embassy of the Republic of Serbia in the People's Democratic Republic of Algeria\n+ City: Algiers\n+ Address: 42, Rue des Frères Benali Abdellah (ex Rue Parmentier), B.P. 366, Hydra, Algiers, Algeria\n+ Phone: +213 23 47 41 50; +213 23 47 41 51\n+ Emergency phone: +213 770 30 12 65\n+ Fax: +213 23 47 41 47\n+ E-mail: ambasada@ambserbie-alger.com\n+ Website: https://alger.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "ambasada@ambserbie-alger.com",
+              "currentHref": "mailto:ambasada@ambserbie-alger.com",
+              "kind": "added"
+            },
+            {
+              "text": "https://alger.mfa.gov.rs",
+              "currentHref": "https://alger.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "ML"
           ],
@@ -5091,7 +5296,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malta",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MT"
           ],
@@ -5101,7 +5307,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/marshall-islands",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MH"
           ],
@@ -5111,7 +5318,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritania",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MR"
           ],
@@ -5121,7 +5329,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mauritius",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MU"
           ],
@@ -5131,7 +5340,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mexico",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MX"
           ],
@@ -5141,7 +5351,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/micronesia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "FM"
           ],
@@ -5151,7 +5362,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/moldova",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MD"
           ],
@@ -5161,7 +5373,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/monaco",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MC"
           ],
@@ -5171,7 +5384,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mongolia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MN"
           ],
@@ -5181,7 +5395,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/morocco",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MA"
           ],
@@ -5191,7 +5406,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mozambique",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Mozambique\n+ Citizens of Mozambique are required to obtain a visa to enter Montenegro.\n+ Montenegro’s diplomatic and consular missions are responsible for issuing visas. If you are unable to contact a diplomatic or consular mission of Montenegro, you may contact the nearest diplomatic or \n+ Contact details: Embassy of the Republic of Serbia in Pretoria, Republic of South Africa\n+ Address: 163 Marais Street, Brooklyn 0181, P.O. Box 13026, Hatfield 0028, Pretoria, South Africa\n+ Telephone:\n+ +27 12 460 56 26\n+ +27 12 460 61 03\n+ Fax: +27 12 460 60 03\n+ E-mail: info@srbembassy.org.za\n+ Website: www.pretoria.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "www.pretoria.mfa.gov.rs",
+              "currentHref": "http://www.pretoria.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "MZ"
           ],
@@ -5201,7 +5424,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/myanmar",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MM"
           ],
@@ -5211,7 +5435,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/namibia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NA"
           ],
@@ -5221,7 +5446,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nauru",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NR"
           ],
@@ -5231,7 +5457,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nepal",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NP"
           ],
@@ -5241,7 +5468,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/netherlands",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NL"
           ],
@@ -5251,7 +5479,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/new-zealand",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NZ"
           ],
@@ -5261,7 +5490,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nicaragua",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NI"
           ],
@@ -5271,7 +5501,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/niger",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Niger require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or co\n+ Contact: the Embassy of the Republic of Serbia in Abuja, the Federal Republic of Nigeria\n+ Address: 11, Rio Negro Close, off Yedseram Street, Maitama District, Аbuja, Nigeria\n+ Phone: +234 / 805 9738141\n+ Email: mail@ambnig.com\n+ serbconsabuja@gmail.com\n+ Website: http://www.abuja.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.abuja.mfa.gov.rs",
+              "currentHref": "http://www.abuja.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "NE"
           ],
@@ -5281,7 +5519,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/nigeria",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NG"
           ],
@@ -5291,7 +5530,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/north-macedonia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "MK"
           ],
@@ -5301,7 +5541,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/norway",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "NO"
           ],
@@ -5311,7 +5552,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/oman",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "OM"
           ],
@@ -5321,7 +5563,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/pakistan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Islamic Republic of Pakistan\n+ Visa regime\n+ The diplomatic and consular missions of Montenegro are responsible for issuing visas. If you are unable to contact a diplomatic or consular mission of Montenegro, you may contact the nearest diplomati\n+ Contact: Embassy of Montenegro in Beijing, People's Republic of China\n+ Address: 3-1-12, San Li Tun Diplomatic Compound, Beijing 10060, China\n+ Telephone:\n+ +86 10 6532 7610\n+ +86 10 6532 7662\n+ Fax: +86 10 6532 7690\n+ E-mail: china@mfa.gov.me\n+ Contact: Embassy of Montenegro in the United Arab Emirates\n+ City: Abu Dhabi\n+ Address: Villa 1, Building 69, Rabdan St. 29, Al Mushrif, Abu Dhabi, P.O. Box 95083\n+ Telephone:\n+ +971 2 441 8901\n+ +971 56 277 0174 (Emergency calls only for Montenegrin citizens)\n+ Fax: +971 2 441 8900\n+ E-mail: montenegrouae@mfa.gov.me\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "china@mfa.gov.me",
+              "currentHref": "mailto:china@mfa.gov.me",
+              "kind": "added"
+            },
+            {
+              "text": "montenegrouae@mfa.gov.me",
+              "currentHref": "mailto:montenegrouae@mfa.gov.me",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "PK"
           ],
@@ -5331,7 +5586,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palau",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PW"
           ],
@@ -5341,7 +5597,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/palestine",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PS"
           ],
@@ -5351,7 +5608,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/panama",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PA"
           ],
@@ -5361,7 +5619,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/papua-new-guinea",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PG"
           ],
@@ -5371,7 +5630,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/paraguay",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PY"
           ],
@@ -5381,7 +5641,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/peru",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PE"
           ],
@@ -5391,7 +5652,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/philippines",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Nationals of Philippines are required to obtain a visa to enter Montenegro.\n- Visas may be obtained from diplomatic and consular posts of Montenegro.\n+ Visas may be obtained from diplomatic and consular posts of Montenegro.Visa applications can be submitted at the following VFS Centre:\n+ VFS Centre Makati CityGround Floor, Makati Circuit Corporate Tower Two, AP Reyes Street, Brgy Carmona, Theater Drive, Circuit, Makati City\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PH"
           ],
@@ -5401,7 +5663,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/poland",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PL"
           ],
@@ -5411,7 +5674,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/portugal",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Nationals of the Portuguese Republic may enter, cross the territory and stay in Montenegro up to 90 days without visa, with valid travel document.\n- Nationals of the Portuguese Republic may enter, cross the territory and stay in Montenegro up to 30 days without visa, with valid Identity Card isued by relevant authority of the Hellenic Republic\n+ Nationals of the Portuguese Republic may enter, cross the territory and stay in Montenegro up to 30 days without visa, with valid Identity Card isued by relevant authority of the Portuguese Republic\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "PT"
           ],
@@ -5421,7 +5685,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/qatar",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "QA"
           ],
@@ -5431,7 +5696,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/romania",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "RO"
           ],
@@ -5441,7 +5707,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "RU"
           ],
@@ -5451,7 +5718,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/rwanda",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Rwanda require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or c\n+ Contact: the Embassy of the Republic of Serbia in Nairobi, the Republic of Kenya\n+ Address: Fortis Tower, Woodvale Grove, 6th floor, Nairobi\n+ Phone: + 254 794588515\n+ Email: srb.consular.kenya@mfa.rs\n+ Website: http://www.nairobi.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.nairobi.mfa.gov.rs",
+              "currentHref": "http://www.nairobi.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "RW"
           ],
@@ -5461,7 +5736,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-kitts-and-nevis",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KN"
           ],
@@ -5471,7 +5747,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-lucia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LC"
           ],
@@ -5481,7 +5758,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saint-vincent-and-the-grenadines",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "VC"
           ],
@@ -5491,7 +5769,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/samoa",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "WS"
           ],
@@ -5501,7 +5780,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/san-marino",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SM"
           ],
@@ -5511,7 +5791,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sao-tome-and-principe-2",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of São Tomé and Príncipe require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a \n+ Contact: the Embassy of the Republic of Serbia in Luanda, the Republic of Angola\n+ Address: Comandante Nzagi 25/27, Alvalade, Luanda, Republic of Angola\n+ Phone: (+244) 222321421\n+ (+244) 222327240\n+ (+244) 222320393\n+ Fax: (+244) 222321724\n+ Email: serbiaemb@netcabo.co.ao\n+ Website: http://www.luanda.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "serbiaemb@netcabo.co.ao",
+              "currentHref": "mailto:serbiaemb@netcabo.co.ao",
+              "kind": "added"
+            },
+            {
+              "text": "http://www.luanda.mfa.gov.rs",
+              "currentHref": "http://www.luanda.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "ST"
           ],
@@ -5521,7 +5814,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/saudi-arabia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SA"
           ],
@@ -5531,7 +5825,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/senegal",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SN"
           ],
@@ -5541,7 +5836,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/serbia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "RS"
           ],
@@ -5551,7 +5847,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/seychelles",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SC"
           ],
@@ -5561,7 +5858,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sierra-leone",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Sierra Leone require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomati\n+ Contact: the Embassy of the Republic of Serbia in Abuja, the Federal Republic of Nigeria\n+ Address: 11, Rio Negro Close, off Yedseram Street, Maitama District, Аbuja, Nigeria\n+ Phone: +234 / 805 9738141\n+ Email: mail@ambnig.com\n+ serbconsabuja@gmail.com\n+ Website: http://www.abuja.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.abuja.mfa.gov.rs",
+              "currentHref": "http://www.abuja.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "SL"
           ],
@@ -5571,7 +5876,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/singapore",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SG"
           ],
@@ -5581,7 +5887,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovakia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SK"
           ],
@@ -5591,7 +5898,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovenia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SI"
           ],
@@ -5601,7 +5909,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/solomon-islands",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SB"
           ],
@@ -5611,7 +5920,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/somalia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Somalia require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or \n+ Contact: the Embassy of the Republic of Serbia in Nairobi, the Republic of Kenya\n+ Address: Fortis Tower, Woodvale Grove, 6th floor, Nairobi\n+ Phone: + 254 794588515\n+ Email: srb.consular.kenya@mfa.rs\n+ Website: http://www.nairobi.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.nairobi.mfa.gov.rs",
+              "currentHref": "http://www.nairobi.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "SO"
           ],
@@ -5621,7 +5938,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/south-africa",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "ZA"
           ],
@@ -5631,7 +5949,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/spain",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Nationals of the Kingdom of Spain may enter, cross the territory and stay in Montenegro up to 90 days without visa, with valid travel document.\n- Nationals of the Kingdom of Spain may enter, cross the territory and stay in Montenegro up to 30 days without visa, with valid Identity Card isued by relevant authority of the Hellenic Republic.\n+ Nationals of the Kingdom of Spain may enter, cross the territory and stay in Montenegro up to 30 days without visa, with valid Identity Card isued by relevant authority of the Kingdom of Spain.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "ES"
           ],
@@ -5641,7 +5960,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sri-lanka",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "LK"
           ],
@@ -5651,7 +5971,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sudan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Sudan require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or co\n+ Contact: the Embassy of the Republic of Serbia in Cairo, the Arab Republic of Egypt\n+ Address: 33, Al Mansour Mohamed St. Zamalek, Cairo, Egypt\n+ Phone: + 202 / 2735-40-61,\n+ + 202 / 2736-54-94,\n+ + 202 / 2736-70-94\n+ Fax: + 202 / 2735-39-13\n+ E-mail: serbia@serbiaeg.com\n+ konzul@serbiaeg.com\n+ Sajt: http://www.cairo.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.cairo.mfa.gov.rs",
+              "currentHref": "http://www.cairo.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "SD"
           ],
@@ -5661,7 +5989,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/suriname",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SR"
           ],
@@ -5671,7 +6000,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/swaziland-eswatini",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SZ"
           ],
@@ -5681,7 +6011,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sweden",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SE"
           ],
@@ -5691,7 +6022,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/switzerland",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "CH"
           ],
@@ -5701,7 +6033,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/syria",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "SY"
           ],
@@ -5711,7 +6044,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tajikistan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Nationals of Tajikistan are required to obtain a visa to enter Montenegro. Visas may be obtained from diplomatic and consular posts of Montenegro.\n+ Embassy of Montenegro in Russian Federation\n+ City:Moscow\n+ Address:Mytnaya 3, office 23-25, ulaz 2, 119049 Moskva\n+ Phone:+7 499 230 18 76\n+ +7 499 230 18 65\n+ Fax:+7 499 230 18 86\n+ E-mail: russianfederation@mfa.gov.me\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TJ"
           ],
@@ -5721,7 +6055,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tanzania",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Tanzania require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or\n+ Contact: the Embassy of the Republic of Serbia in Nairobi, the Republic of Kenya\n+ Address: Fortis Tower, Woodvale Grove, 6th floor, Nairobi\n+ Phone: + 254 794588515\n+ Email: srb.consular.kenya@mfa.rs\n+ Website: http://www.nairobi.mfa.gov.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "http://www.nairobi.mfa.gov.rs",
+              "currentHref": "http://www.nairobi.mfa.gov.rs/",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "TZ"
           ],
@@ -5731,7 +6073,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/thailand",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Visa regime\n- Nationals of Thailand are required to obtain a visa to enter Montenegro.\n- Visas may be obtained from diplomatic and consular posts of Montenegro.\n+ Citizens of Thailand are required to obtain a visa to enter Montenegro.\n+ The competent authorities for visa issuance are the diplomatic and consular missions of Montenegro.\n+ Visa applications can also be submitted at the following VFS Centre:\n+ VFS Centre BangkokUnit 404, The Plaza, 4th Floor, Chamchuri Square Building, Phayathai Road, Wang Mai, Pathumwan, Bangkok 10330, Thailand.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TH"
           ],
@@ -5741,7 +6084,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/timor-leste",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TL"
           ],
@@ -5751,7 +6095,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/togo",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TG"
           ],
@@ -5761,7 +6106,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tonga",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TO"
           ],
@@ -5771,7 +6117,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/trinidad-and-tobago",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TT"
           ],
@@ -5781,7 +6128,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tunisia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TN"
           ],
@@ -5791,7 +6139,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Address: Mustafa Kemal Mah. Dumlupinar Blvd, MAHALLI Business Center, Market Floor 274/4, No: 11-22, 06530, Ankara\n+ VFS Centre Istanbul Şişli\n+ Esentepe Mahallesi, Büyükdere Caddesi No:127, Astoria AVM, Floor B1, 34394 Şişli, Istanbul, Türkiye.\n+ VFS Centre Istanbul Altunizade\n+ Altunizade Mahallesi, Mahir İz Caddesi No:13/2, Ofton Plaza B Block, Üsküdar, Istanbul, Türkiye.\n+ VFS Centre Ankara\n+ İşçi Blokları Mahallesi, Muhsin Yazıcıoğlu Caddesi No:57/A, Çankaya, Ankara 06530, Türkiye.\n+ VFS Centre Gaziantep\n+ Değirmicem Mahallesi, 16046 Nolu Sokak, Kaplama İş Merkezi Sitesi No:1/B, Şehitkamil, Gaziantep, Türkiye.\n+ VFS Centre Trabzon\n+ Pazarkapı Mahallesi, Devlet Sahil Yolu Caddesi No:85/63, Trabzon Ticaret ve Sanayi Odası, Ortahisar, Trabzon, Türkiye.\n+ VFS Centre Diyarbakır\n+ Yenişehir Mahallesi, Dr. Yusuf Azizoğlu Caddesi No:9/2, Sanayi Mektebi, Yenişehir, Diyarbakır, Türkiye.\n+ VFS Centre Bursa\n+ Kükürtlü Mahallesi, Kükürtlü Caddesi, Sedef Apartment No:3/2B, Osmangazi, Bursa, Türkiye.\n+ VFS Centre Edirne\n+ Cumhuriyet Caddesi, Kuvayi Milliye Bulvarı No:26, Twin Life Sitesi No:25, Edirne, Türkiye.\n+ VFS Centre Antalya\n+ Çaybaşı Mahallesi, Cebesoy Caddesi, Doğu Garajı Kültür ve Ticaret Merkezi No:75, Muratpaşa, Antalya, Türkiye.\n+ VFS Centre Izmir\n+ Çınarlı Mahallesi, Ozan Abay Caddesi No:8, 1st Floor, Ege Perla AVM, Konak, Izmir, Türkiye.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TR"
           ],
@@ -5801,7 +6150,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkmenistan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  Nationals of Turkmenistan are required to obtain a visa to enter Montenegro. Visas may be obtained from diplomatic and consular posts of Montenegro.\n+ Embassy of Montenegro in Russian Federation\n+ City:Moscow\n+ Address:Mytnaya 3, office 23-25, ulaz 2, 119049 Moskva\n+ Phone:+7 499 230 18 76\n+ +7 499 230 18 65\n+ Fax:+7 499 230 18 86\n+ E-mail: russianfederation@mfa.gov.me\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TM"
           ],
@@ -5811,7 +6161,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/tuvalu",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "TV"
           ],
@@ -5821,7 +6172,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uganda",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "UG"
           ],
@@ -5831,7 +6183,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ukraine",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "UA"
           ],
@@ -5841,7 +6194,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/union-of-the-comoros-and-swatziland-in-eswatini",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "KM"
           ],
@@ -5851,7 +6205,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-arab-emirates",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "AE"
           ],
@@ -5861,7 +6216,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "GB"
           ],
@@ -5871,7 +6227,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-states-of-america",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "US"
           ],
@@ -5881,7 +6238,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uruguay",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "UY"
           ],
@@ -5891,7 +6249,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/uzbekistan",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "UZ"
           ],
@@ -5901,7 +6260,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vanuatu",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Vanuatu are required to possess a visa for Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro.\n+ Embassy of the Republic of Serbia in Canberra\n+ Address: 4 Bulwarra Close, O'Malley, ACT 2606, Canberra, Australia\n+ Tel: +61 2 6290 2630; +61 2 6290 2948\n+ Emergency Contact: +61 2 6290 2630; +61 2 6290 2948\n+ E-mail: srb.emb.australia@mfa.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "srb.emb.australia@mfa.rs",
+              "currentHref": "mailto:srb.emb.australia@mfa.rs",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "VU"
           ],
@@ -5911,7 +6278,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/venezuela",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "VE"
           ],
@@ -5921,7 +6289,20 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vietnam",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Visa regime\n- Nationals of Vietnam are required to obtain a visa to enter Montenegro.\n- Visas may be obtained from diplomatic and consular posts of Montenegro. If you are unable to reach a diplomatic or consular post of Montenegro, you may apply for a visa at the nearest diplomatic or co\n- Contact: the Embassy of the Republic of Serbia in Jakarta, the Republic of IndonesiaAddress: Jl. HOS Cokroaminoto 109, Menteng 10310, Jakarta Pusat, IndonesiaPhone: + 6221 / 314-35-60+ 6221 / 314-37-2\n+ Citizens of Vietnam are required to obtain a visa to enter Montenegro.\n+ The competent authorities for visa issuance are the diplomatic and consular missions of Montenegro.\n+ Visa applications can also be submitted at the following VFS Centre:\n+ VFS Centre HanoiOcean Park Building, #207, 2nd Floor, No. 1 Dao Duy Anh Street, Kim Lien Ward, Hanoi, Vietnam.\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "embjakarta@serbian-embassy.org",
+              "previousHref": "mailto:embjakarta@serbian-embassy.org",
+              "kind": "removed"
+            },
+            {
+              "text": "http://www.jakarta.mfa.gov.rs",
+              "previousHref": "http://www.jakarta.mfa.gov.rs/",
+              "kind": "removed"
+            }
+          ],
           "keys": [
             "VN"
           ],
@@ -5931,7 +6312,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/yemen",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "YE"
           ],
@@ -5941,7 +6323,15 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zambia",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "both-changed",
+          "textDiffPreview": "  Citizens of Zambia require a visa to enter Montenegro. The issuance of visas is the responsibility of the diplomatic and consular missions of Montenegro. If you are unable to contact a diplomatic or c\n+ Embassy of the Republic of Serbia in the Republic of Zambia\n+ Address: 5216, Diplomatic Triangle, off Independence Avenue, Lusaka, Zambia\n+ Telephone: +260 211 250 235\n+ Mobile phone: +260 977 173 244\n+ Fax: +260 211 253 889\n+ E-mail: srb.emb.zambia@mfa.rs\n  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
+          "linkChanges": [
+            {
+              "text": "srb.emb.zambia@mfa.rs",
+              "currentHref": "mailto:srb.emb.zambia@mfa.rs",
+              "kind": "added"
+            }
+          ],
           "keys": [
             "ZM"
           ],
@@ -5951,7 +6341,8 @@
           "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/zimbabwe",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  English\n- ©Copyright 2026. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.\n+ ©Copyright 2027. Government of MontenegroOpšti uslovi korišćenjaThis site is protected by reCAPTCHA and applies Googleprivacy policyandterms of serice.",
           "keys": [
             "ZW"
           ],
@@ -10772,7 +11163,8 @@
           "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sveta-lucija",
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
-          "status": "unchanged",
+          "status": "text-changed",
+          "textDiffPreview": "  For holders of ordinary passports and other travel documents:\n- No visas required for visits up to 90 days within period of 180 days\n+ Visas required",
           "keys": [
             "LC"
           ],
@@ -21804,7 +22196,7 @@
           "previousUpdatedAt": null,
           "currentUpdatedAt": null,
           "status": "text-changed",
-          "textDiffPreview": "  - Visa requirements are waived for holders of diplomatic and official passports, as well as for holders of Chinese travel documents for public affairs (“passport for public affairs”).\n- - China has decided to extend the unilateral visa-free policy for North Macedonia until 24:00 on December 31, 2026. During this period, holders of ordinary passports from North Macedonia may enter Chi\n+ - China has decided to extend the unilateral visa-free policy for North Macedonia until 24:00 on December 31, 2028. During this period, holders of ordinary passports from North Macedonia may enter Chi",
+          "textDiffPreview": "  - Visa requirements are waived for holders of diplomatic and official passports, as well as for holders of Chinese travel documents for public affairs (“passport for public affairs”).\n- - China has decided to extend the unilateral visa-free policy for North Macedonia until 24:00 on December 31, 2028. During this period, holders of ordinary passports from North Macedonia may enter Chi",
           "keys": [
             "CN"
           ],
@@ -28890,10 +29282,9 @@
               "field": "direct"
             }
           ],
-          "status": "blocked",
-          "httpStatus": 202,
-          "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
-          "error": "HTTP 202 with no page: bot-protection challenge or site in degraded mode"
+          "status": "live",
+          "httpStatus": 200,
+          "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230"
         },
         {
           "url": "https://publications.europa.eu/resource/celex/02018R1806-20251230",
@@ -29188,12 +29579,12 @@
   ],
   "skippedRegions": [],
   "summary": {
-    "totalLinksChecked": 996,
+    "totalLinksChecked": 995,
     "brokenLinks": 0,
     "redirectedLinks": 0,
-    "blockedLinks": 12,
+    "blockedLinks": 10,
     "sourcesChecked": 968,
-    "sourcesChanged": 5,
+    "sourcesChanged": 199,
     "sourcesFirstRun": 0,
     "sourcesFetchError": 0
   }

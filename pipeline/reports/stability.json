@@ -1,3201 +1,3201 @@
 {
- "generatedAt": "2026-12-18T19:10:32.387Z",
+ "generatedAt": "2027-01-01T21:27:25.211Z",
  "sources": {
   "Armenia.bilateralList": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Armenia.visaFreeList": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Belarus.bilateral": {
    "since": "2026-11-06",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Belarus.europe": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AF": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.AZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BB": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BF": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BJ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BS": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.BZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CF": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CV": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.CZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.DE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.DJ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.DK": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.DM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.DO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.DZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.EC": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.EE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.EG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ER": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ES": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ET": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.FI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.FJ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.FM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.FR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GB": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GQ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.GY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.HN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.HR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.HT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.HU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ID": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IQ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IS": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.IT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.JM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.JO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.JP": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KP": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.KZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LB": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LC": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LK": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LS": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LV": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.LY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MC": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ME": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MK": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ML": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MV": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MX": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.MZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NP": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.NZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.OM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PK": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PS": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.PY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.QA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.RO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.RS": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.RU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.RW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SB": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SC": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SI": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SK": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ST": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SV": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.SZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TD": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TH": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TJ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TL": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TO": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TR": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TT": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TV": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.TZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.UA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.UG": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.US": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.UY": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.UZ": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.VA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.VC": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.VE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.VN": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.VU": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.WS": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.XK": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.YE": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ZA": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ZM": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Bosnia.ZW": {
    "since": "2026-12-04",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Georgia.visaList": {
    "since": "2026-10-23",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Ireland.statutoryInstrument": {
    "since": "2026-10-14",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Kosovo.visaExempt": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Montenegro.AD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AF": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.AZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BB": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BF": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BJ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BS": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.BZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CF": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CV": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.CZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.DE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.DJ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.DK": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.DM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.DO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.DZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.EC": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.EE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.EG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ER": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ES": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ET": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.FI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.FJ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.FM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.FR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GB": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GQ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.GY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.HN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.HR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.HT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.HU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ID": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IQ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IS": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.IT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.JM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.JO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.JP": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KP": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.KZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LB": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LC": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LK": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LS": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LV": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.LY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MC": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MK": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ML": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MV": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MX": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.MZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NP": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NR": {
-   "since": "2026-11-20",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.NZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.OM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PK": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PS": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.PY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.QA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.RO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.RS": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.RU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.RW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SB": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SC": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SI": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SK": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ST": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SV": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.SZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TD": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TH": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TJ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TL": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TO": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TR": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TT": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TV": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.TZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.UA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.UG": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.US": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.UY": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.UZ": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.VA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.VC": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.VE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.VN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.VU": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.WS": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.XK": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.YE": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ZA": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ZM": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Montenegro.ZW": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AF": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.AZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BF": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.BZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CF": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CN": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.CZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.DE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.DJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.DK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.DM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.DO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.DZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.EC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.EE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.EG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ER": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ES": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ET": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.FI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.FJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.FM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.FR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GQ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.GY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.HK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.HN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.HR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.HT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.HU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ID": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IQ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.IT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.JM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.JO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.JP": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KP": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.KZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.LY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ME": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ML": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MX": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.MZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NP": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.NZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.OM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.PY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.QA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.RO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.RS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.RU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.RW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ST": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.SZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.TZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.UA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.UG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.US": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.UY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.UZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.VA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.VC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.VE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.VN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.VU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.WS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.XK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.YE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ZA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ZM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "NorthMacedonia.ZW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AF": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.AZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BF": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.BZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CF": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.CZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.DE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.DJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.DK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.DM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.DO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.DZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.EC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.EE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.EG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ER": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ES": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ET": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.FI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.FJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.FM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.FR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GQ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.GY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.HK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.HN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.HR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.HT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.HU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ID": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IQ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.IT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.JM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.JO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.JP": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KP": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.KZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LC": {
-   "since": "2026-10-18",
-   "through": "2026-12-18"
+   "since": "2027-01-01",
+   "through": "2027-01-01"
   },
   "Serbia.LI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.LY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ME": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ML": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MX": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.MZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NP": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.NZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.OM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.PY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.QA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.RO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.RU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.RW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SB": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SI": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SK": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ST": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.SZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TD": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TH": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TJ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TL": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TO": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TR": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TT": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TV": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.TZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.UA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.UG": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.US": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.UY": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.UZ": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.VA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.VC": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.VE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.VN": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.VU": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.WS": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.YE": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ZA": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ZM": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Serbia.ZW": {
    "since": "2026-10-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "Turkiye.mfaVisaInfo": {
    "since": "2026-12-18",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "UK.carriersList": {
    "since": "2026-10-14",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "UK.ctaGuidance": {
    "since": "2026-10-14",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "UK.etaApplication": {
    "since": "2026-10-14",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "UK.etaNationalList": {
    "since": "2026-10-14",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "UK.standardVisitor": {
    "since": "2026-10-20",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   },
   "UK.visaNationalList": {
    "since": "2026-10-14",
-   "through": "2026-12-18"
+   "through": "2027-01-01"
   }
  }
 }
